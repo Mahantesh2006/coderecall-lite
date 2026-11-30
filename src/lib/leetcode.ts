@@ -171,7 +171,49 @@ export async function fetchRecentAcceptedSubmissions(
   const allSubmissions: LeetCodeSubmission[] = [];
   const minTs = sinceTimestamp ? (Number(sinceTimestamp) > 1e11 ? Math.floor(Number(sinceTimestamp) / 1000) : Number(sinceTimestamp)) : 0;
 
-  // 1. If session cookie is available, query problemsetQuestionList with status: "AC" for full catalog of solved problems
+  // 1. Always fetch recentAcSubmissionList first to capture real submissions, IDs, languages, and runtime metrics
+  try {
+    const fetchLimit = limit > 0 ? Math.min(Math.max(limit, 20), 100) : 100;
+    const data = await leetcodeGraphQL<{
+      recentAcSubmissionList: LeetCodeSubmission[];
+    }>(
+      `query ($username: String!, $limit: Int!) {
+        recentAcSubmissionList(username: $username, limit: $limit) {
+          id
+          title
+          titleSlug
+          timestamp
+          statusDisplay
+          lang
+          runtime
+          memory
+        }
+      }`,
+      { username, limit: fetchLimit },
+      session,
+      csrf
+    );
+
+    const recent = (data.recentAcSubmissionList ?? [])
+      .filter((s) => s.statusDisplay === 'Accepted' || String(s.statusDisplay) === '10')
+      .map((s) => ({
+        id: String(s.id),
+        title: s.title,
+        titleSlug: s.titleSlug || s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+        timestamp: String(s.timestamp),
+        statusDisplay: 'Accepted',
+        lang: s.lang || 'cpp',
+        runtime: s.runtime,
+        memory: s.memory,
+      }));
+
+    allSubmissions.push(...recent);
+    console.log(`[leetcode] Fetched ${recent.length} recent accepted submissions for ${username}`);
+  } catch (err) {
+    console.warn('[leetcode] Failed to fetch recentAcSubmissionList:', err);
+  }
+
+  // 2. If session cookie is available, query problemsetQuestionList with status: "AC" to get all 109 solved questions
   if (session) {
     try {
       let skip = 0;
@@ -224,6 +266,7 @@ export async function fetchRecentAcceptedSubmissions(
         totalAc = pListData.problemsetQuestionList?.total || 0;
 
         for (const q of qList) {
+          if (!q.titleSlug || q.titleSlug === 'leetcode-problem') continue;
           acQuestions.push({
             id: `sub-lc-${q.frontendQuestionId}`,
             title: q.title,
@@ -244,163 +287,28 @@ export async function fetchRecentAcceptedSubmissions(
     } catch (err) {
       console.warn('[leetcode] problemsetQuestionList query error:', err);
     }
-
-    try {
-      let offset = initialOffset;
-      const pageSize = 20;
-      let hasNext = true;
-      const maxSubmissionsToFetch = limit > 0 ? limit : 500;
-
-      while (hasNext && allSubmissions.length < maxSubmissionsToFetch) {
-        const subListData = await leetcodeGraphQL<{
-          submissionList: {
-            lastKey?: string | null;
-            hasNext: boolean;
-            submissions: Array<{
-              id: string;
-              statusDisplay: string;
-              lang: string;
-              runtime?: string;
-              timestamp: string;
-              memory?: string;
-              url?: string;
-              title?: string;
-              titleSlug?: string;
-            }>;
-          } | null;
-        }>(
-          `query Submissions($offset: Int!, $limit: Int!, $lastKey: String, $questionSlug: String) {
-            submissionList(offset: $offset, limit: $limit, lastKey: $lastKey, questionSlug: $questionSlug) {
-              lastKey
-              hasNext
-              submissions {
-                id
-                statusDisplay
-                lang
-                runtime
-                timestamp
-                url
-                memory
-              }
-            }
-          }`,
-          { offset, limit: pageSize, lastKey: null, questionSlug: null },
-          session,
-          csrf,
-          'Submissions'
-        );
-
-        const list = subListData.submissionList?.submissions || [];
-        const accepted = list
-          .filter((s) => s.statusDisplay === 'Accepted' || String(s.statusDisplay) === '10')
-          .map((s) => {
-            const urlSlug = s.url?.match(/\/problems\/([^/]+)/)?.[1] || '';
-            const titleSlug = s.titleSlug || urlSlug || (s.title ? s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-') : '');
-            const title = s.title || (urlSlug ? urlSlug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) : 'LeetCode Problem');
-            return {
-              id: String(s.id),
-              title,
-              titleSlug,
-              timestamp: String(s.timestamp),
-              statusDisplay: 'Accepted',
-              lang: s.lang,
-              runtime: s.runtime,
-              memory: s.memory,
-            };
-          });
-
-        allSubmissions.push(...accepted);
-
-        // Check if we've reached past the cursor timestamp
-        const oldestInPage = accepted[accepted.length - 1];
-        if (minTs > 0 && oldestInPage && Number(oldestInPage.timestamp) <= minTs) {
-          hasNext = false;
-        } else if (!subListData.submissionList?.hasNext || list.length === 0) {
-          hasNext = false;
-        } else {
-          offset += pageSize;
-        }
-      }
-
-      if (allSubmissions.length > 0) {
-        // Sort so real submissions with numeric IDs take priority over catalog items, then newest first
-        allSubmissions.sort((a, b) => {
-          const aIsReal = !String(a.id).startsWith('sub-lc-');
-          const bIsReal = !String(b.id).startsWith('sub-lc-');
-          if (aIsReal && !bIsReal) return -1;
-          if (!aIsReal && bIsReal) return 1;
-          return (Number(b.timestamp) - Number(a.timestamp)) || (Number(b.id) - Number(a.id));
-        });
-
-        const filtered = minTs > 0 ? allSubmissions.filter((s) => Number(s.timestamp) > minTs) : allSubmissions;
-
-        const seenSlugs = new Set<string>();
-        const unique = filtered.filter((s) => {
-          const key = s.titleSlug.toLowerCase().trim();
-          if (seenSlugs.has(key)) return false;
-          seenSlugs.add(key);
-          return true;
-        });
-
-        return unique.slice(0, limit);
-      }
-    } catch (err) {
-      console.warn('[leetcode] Session-based submissionList query failed, falling back to public recentAcSubmissionList:', err);
-    }
   }
 
-  // 2. Fallback to public recentAcSubmissionList
-  try {
-    const fetchLimit = limit > 0 ? Math.min(Math.max(limit, 15), 100) : 20;
-    const data = await leetcodeGraphQL<{
-      recentAcSubmissionList: LeetCodeSubmission[];
-    }>(
-      `query ($username: String!, $limit: Int!) {
-        recentAcSubmissionList(username: $username, limit: $limit) {
-          id
-          title
-          titleSlug
-          timestamp
-          statusDisplay
-          lang
-          runtime
-          memory
-        }
-      }`,
-      { username, limit: fetchLimit }
-    );
+  // Sort so real submissions with numeric IDs take priority over catalog items, then newest first
+  allSubmissions.sort((a, b) => {
+    const aIsReal = !String(a.id).startsWith('sub-lc-');
+    const bIsReal = !String(b.id).startsWith('sub-lc-');
+    if (aIsReal && !bIsReal) return -1;
+    if (!aIsReal && bIsReal) return 1;
+    return (Number(b.timestamp) - Number(a.timestamp)) || (Number(b.id) - Number(a.id));
+  });
 
-    const subs = (data.recentAcSubmissionList ?? [])
-      .filter((s) => s.statusDisplay === 'Accepted' || String(s.statusDisplay) === '10')
-      .map((s) => ({
-        id: String(s.id),
-        title: s.title,
-        titleSlug: s.titleSlug || s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-        timestamp: String(s.timestamp),
-        statusDisplay: 'Accepted',
-        lang: s.lang,
-        runtime: s.runtime,
-        memory: s.memory,
-      }));
+  const filtered = minTs > 0 ? allSubmissions.filter((s) => Number(s.timestamp) > minTs) : allSubmissions;
 
-    // Sort strictly by newest timestamp & ID descending
-    subs.sort((a, b) => (Number(b.timestamp) - Number(a.timestamp)) || (Number(b.id) - Number(a.id)));
+  const seenSlugs = new Set<string>();
+  const unique = filtered.filter((s) => {
+    const key = (s.titleSlug || '').toLowerCase().trim();
+    if (!key || key === 'leetcode-problem' || seenSlugs.has(key)) return false;
+    seenSlugs.add(key);
+    return true;
+  });
 
-    const filtered = minTs > 0 ? subs.filter((s) => Number(s.timestamp) > minTs) : subs;
-
-    const seenSlugs = new Set<string>();
-    const unique = filtered.filter((s) => {
-      const key = s.titleSlug.toLowerCase().trim();
-      if (seenSlugs.has(key)) return false;
-      seenSlugs.add(key);
-      return true;
-    });
-
-    return unique.slice(0, limit);
-  } catch (err) {
-    console.error('[leetcode] Failed to fetch recentAcSubmissionList:', err);
-    return [];
-  }
+  return unique.slice(0, limit);
 }
 
 export function parseConstraints(content?: string): string[] {
