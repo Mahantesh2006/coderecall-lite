@@ -27,6 +27,10 @@ export function parseLeetCodeCookies(runtimeSession?: string, runtimeCsrf?: stri
     csrf = csrf.replace(/^csrftoken=/i, '').trim();
   }
 
+  // Strip enclosing quotes or brackets if user accidentally included them
+  session = session.replace(/^["'{\[(<]+|["'}\])>]+$/g, '').trim();
+  csrf = csrf.replace(/^["'{\[(<]+|["'}\])>]+$/g, '').trim();
+
   return { session, csrf };
 }
 
