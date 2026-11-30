@@ -1,0 +1,314 @@
+[
+  {
+    "id": "20472",
+    "name": "Dynamic Programming",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-dynamic-programming-data-structures-and-algorithm-tutorials/"
+  },
+  {
+    "id": "20474",
+    "name": "Count without consecutive 1s",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-binary-strings-without-consecutive-1s/"
+  },
+  {
+    "id": "20475",
+    "name": "Weighted Climbing Stairs",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-to-reach-the-top-of-the-floor-by-climbing-stairs/"
+  },
+  {
+    "id": "20478",
+    "name": "Max Segments",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-the-number-of-segments-of-length-p-q-and-r/"
+  },
+  {
+    "id": "20480",
+    "name": "Possible Decodings",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-possible-decodings-given-digit-sequence/"
+  },
+  {
+    "id": "20482",
+    "name": "Derangements",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-derangements-permutation-such-that-no-element-appears-in-its-original-position/"
+  },
+  {
+    "id": "20484",
+    "name": "Minimum cost Path",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/min-cost-path-dp-6/"
+  },
+  {
+    "id": "20488",
+    "name": "Largest Square Submatrix with All 1s",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-size-sub-matrix-with-all-1s-in-a-binary-matrix/"
+  },
+  {
+    "id": "20489",
+    "name": "Partition Subset",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/partition-problem-dp-18/"
+  },
+  {
+    "id": "20490",
+    "name": "Subset Sum",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/subset-sum-problem-dp-25/"
+  },
+  {
+    "id": "20491",
+    "name": "Subset Count With Sum",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-of-subsets-with-sum-equal-to-x/"
+  },
+  {
+    "id": "20493",
+    "name": "0/1 Knapsack",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/0-1-knapsack-problem-dp-10/"
+  },
+  {
+    "id": "20495",
+    "name": "Rod Cutting",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/cutting-a-rod-dp-13/"
+  },
+  {
+    "id": "20496",
+    "name": "Unique Paths in a Grid",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/unique-paths-in-a-grid-with-obstacles/"
+  },
+  {
+    "id": "20497",
+    "name": "Maximum path sum in matrix",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-longest-path-in-a-matrix-with-given-constraints/"
+  },
+  {
+    "id": "20498",
+    "name": "Longest Increasing Path",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-increasing-path-matrix/"
+  },
+  {
+    "id": "20504",
+    "name": "Buy and Sell with Cooldown",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximizing-stock-profit-with-cooldown/"
+  },
+  {
+    "id": "20505",
+    "name": "Buy and Sell - Max 2 Transactions Allowed",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-profit-by-buying-and-selling-a-share-at-most-twice/"
+  },
+  {
+    "id": "20506",
+    "name": "Buy and Sell - k Transactions",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-profit-by-buying-and-selling-a-share-at-most-k-times/"
+  },
+  {
+    "id": "20507",
+    "name": "Buy and Sell with Transaction Fee",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-profit-after-buying-and-selling-the-stocks-with-transaction-fees/"
+  },
+  {
+    "id": "20509",
+    "name": "Number of LISs",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-of-longest-increasing-subsequences/"
+  },
+  {
+    "id": "20510",
+    "name": "Longest Bitonic",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-bitonic-subsequence-dp-15/"
+  },
+  {
+    "id": "20511",
+    "name": "Largest Divisible",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-divisible-subset-array/"
+  },
+  {
+    "id": "20513",
+    "name": "Maximum envelopes",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-number-of-envelopes-that-can-be-put-inside-other-bigger-envelopes/"
+  },
+  {
+    "id": "20517",
+    "name": "Boolean Parenthesization",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/boolean-parenthesization-problem-dp-37/"
+  },
+  {
+    "id": "20519",
+    "name": "Egg Dropping",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/egg-dropping-puzzle-dp-11/"
+  },
+  {
+    "id": "20520",
+    "name": "Optimal Strategy",
+    "topic": "Dynamic Programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/optimal-strategy-for-a-game-dp-31/"
+  },
+  {
+    "id": "20527",
+    "name": "Implement Trie",
+    "topic": "Trie",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/trie-insert-and-search/"
+  },
+  {
+    "id": "20529",
+    "name": "Count of distinct substrings",
+    "topic": "Trie",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-of-distinct-substring-in-a-string/"
+  },
+  {
+    "id": "20530",
+    "name": "Duplicates in Binary Matrix",
+    "topic": "Trie",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-duplicate-rows-binary-matrix/"
+  },
+  {
+    "id": "20531",
+    "name": "Max XOR of Two",
+    "topic": "Trie",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-xor-of-two-numbers-in-an-array/"
+  },
+  {
+    "id": "20532",
+    "name": "Maximum XOR Queries",
+    "topic": "Trie",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-xor-queries-with-an-element-from-array/"
+  },
+  {
+    "id": "20533",
+    "name": "Pairs with XOR less than K",
+    "topic": "Trie",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-pairs-having-bitwise-xor-less-than-k-from-given-array/"
+  },
+  {
+    "id": "20535",
+    "name": "Palindrome Pairs",
+    "topic": "Trie",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/palindrome-pair-in-an-array-of-words-or-strings/"
+  },
+  {
+    "id": "20536",
+    "name": "Substring",
+    "topic": "String Matching",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-string-substring-another/"
+  },
+  {
+    "id": "20537",
+    "name": "Rabin-Karp",
+    "topic": "String Matching",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/rabin-karp-algorithm-for-pattern-searching/"
+  },
+  {
+    "id": "20538",
+    "name": "KMP",
+    "topic": "String Matching",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kmp-algorithm-for-pattern-searching/"
+  },
+  {
+    "id": "20539",
+    "name": "Z algorithm",
+    "topic": "String Matching",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/z-algorithm-linear-time-pattern-searching-algorithm/"
+  },
+  {
+    "id": "20540",
+    "name": "Longest Prefix Suffix",
+    "topic": "String Matching",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-prefix-also-suffix/"
+  },
+  {
+    "id": "20541",
+    "name": "Manacher's Algorithm",
+    "topic": "String Matching",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/manachers-algorithm-linear-time-longest-palindromic-substring-part-1/"
+  },
+  {
+    "id": "20544",
+    "name": "Palindrome Substring Queries",
+    "topic": "String Matching",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/palindrome-substring-queries/"
+  },
+  {
+    "id": "20545",
+    "name": "Min Repeats for Substring",
+    "topic": "String Matching",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-of-times-a-has-to-be-repeated-such-that-b-is-a-substring-of-it/"
+  },
+  {
+    "id": "20546",
+    "name": "Segment Tree",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-segment-trees-2/"
+  },
+  {
+    "id": "20547",
+    "name": "Min-Max Range Queries",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/min-max-range-queries-array/"
+  },
+  {
+    "id": "20548",
+    "name": "Range LCM Queries",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/range-lcm-queries/"
+  },
+  {
+    "id": "20549",
+    "name": "XOR of a given range",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/segment-tree-xor-given-range/"
+  },
+  {
+    "id": "20550",
+    "name": "Lazy Propagation",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lazy-propagation-in-segment-tree/"
+  },
+  {
+    "id": "20551",
+    "name": "Flipping Sign",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/flipping-sign-problem-lazy-propagation-segment-tree/"
+  },
+  {
+    "id": "20552",
+    "name": "Build a segment tree for N-ary rooted tree",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/build-a-segment-tree-for-n-ary-rooted-tree/"
+  },
+  {
+    "id": "20553",
+    "name": "Maximum of all subarrays of size K using Segment Tree",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-of-all-subarrays-of-size-k-using-segment-tree/"
+  },
+  {
+    "id": "20554",
+    "name": "Fenwick Tree",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/binary-indexed-tree-or-fenwick-tree-2/"
+  },
+  {
+    "id": "20555",
+    "name": "Sum and Update Queries on 3D Matrix",
+    "topic": "Range Query",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-and-update-queries-on-3d-matrix-in-logn-time/"
+  }
+]

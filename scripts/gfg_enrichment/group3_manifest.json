@@ -1,0 +1,641 @@
+[
+  {
+    "id": 20154,
+    "topic": "Bit Manipulation",
+    "subcategory": "Theory",
+    "title": "Bitwise",
+    "slug": "bitwise",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-bitwise-algorithms-data-structures-and-algorithms-tutorial/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20155,
+    "topic": "Bit Manipulation",
+    "subcategory": "Easy",
+    "title": "Swap without Third",
+    "slug": "swap-without-third",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/swap-two-numbers/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20156,
+    "topic": "Bit Manipulation",
+    "subcategory": "Easy",
+    "title": "Kth Set Bit",
+    "slug": "kth-set-bit",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-whether-k-th-bit-set-not/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20157,
+    "topic": "Bit Manipulation",
+    "subcategory": "Easy",
+    "title": "Only set bit",
+    "slug": "only-set-bit",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-position-of-the-only-set-bit/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20159,
+    "topic": "Bit Manipulation",
+    "subcategory": "Easy",
+    "title": "Sort by Set bits",
+    "slug": "sort-by-set-bits",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-array-according-count-set-bits/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20160,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Power of 4",
+    "slug": "power-of-4",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-whether-a-given-number-is-a-power-of-4-or-not/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20161,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Binary is palindrome",
+    "slug": "binary-is-palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-binary-representation-number-palindrome/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20162,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Rotate Bits",
+    "slug": "rotate-bits",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/rotate-bits-of-an-integer/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20163,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Swap Odd Even",
+    "slug": "swap-odd-even",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/swap-all-odd-and-even-bits/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20164,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Count Set",
+    "slug": "count-set",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-set-bits-in-an-integer/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20165,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Count Total Set",
+    "slug": "count-total-set",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-total-set-bits-in-all-numbers-from-1-to-n/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20166,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Iterative Power",
+    "slug": "iterative-power",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-an-iterative-olog-y-function-for-powx-y/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20167,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Max Consecutive 1s",
+    "slug": "max-consecutive-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-consecutive-ones-or-zeros-in-a-binary-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20168,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Missing",
+    "slug": "missing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-missing-number/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20169,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "One Odd",
+    "slug": "one-odd",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-number-occurring-odd-number-of-times/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20170,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Two Odds",
+    "slug": "two-odds",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-two-numbers-with-odd-occurences-in-an-unsorted-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20171,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Palindrome Permutation",
+    "slug": "palindrome-permutation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-characters-given-string-can-rearranged-form-palindrome/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20172,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Missing & Repeating",
+    "slug": "missing-repeating",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-a-repeating-and-a-missing-number/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20173,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Unique Numbers II",
+    "slug": "unique-numbers-ii",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-two-non-repeating-elements-in-an-array-of-repeating-elements/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20174,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "n-bit Gray Codes",
+    "slug": "n-bit-gray-codes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/generate-n-bit-gray-codes/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20175,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Hamming Distance",
+    "slug": "hamming-distance",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/total-hamming-distance/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20176,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Sum of Pair XORs",
+    "slug": "sum-of-pair-xors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-xor-pairs-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20177,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Sum of Subset XORs",
+    "slug": "sum-of-subset-xors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-xor-possible-subsets/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20178,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Subarray XORs",
+    "slug": "subarray-xors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/xor-subarray-xors/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20179,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Is Valid Suduko",
+    "slug": "is-valid-suduko",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-given-sudoku-board-configuration-is-valid-or-not/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20181,
+    "topic": "Bit Manipulation",
+    "subcategory": "Subsets",
+    "title": "Subsequences",
+    "slug": "subsequences",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-subsequences-string/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20182,
+    "topic": "Hashing",
+    "subcategory": "Theory",
+    "title": "Hashing",
+    "slug": "hashing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-hashing-2/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20183,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Linear Probing",
+    "slug": "linear-probing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implementing-hash-table-open-addressing-linear-probing-cpp/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20184,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Separate Chaining",
+    "slug": "separate-chaining",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/c-program-hashing-chaining/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20185,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Quadratic Probing",
+    "slug": "quadratic-probing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/quadratic-probing-in-hashing/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20186,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Distinct in Array",
+    "slug": "distinct-in-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-distinct-elements-given-integer-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20187,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Is Subset",
+    "slug": "is-subset",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-whether-an-array-is-subset-of-another-array-set-1/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20188,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Union",
+    "slug": "union",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/union-of-two-arrays/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20189,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Intersection",
+    "slug": "intersection",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/intersection-of-two-arrays/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20190,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "2 Sum",
+    "slug": "2-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-pair-with-given-sum-exists-in-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20191,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Fizz Buzz",
+    "slug": "fizz-buzz",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/fizz-buzz-implementation/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20192,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Pair Sums Divisible by k",
+    "slug": "pair-sums-divisible-by-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-an-array-can-be-divided-into-pairs-whose-sum-is-divisible-by-k/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20195,
+    "topic": "Hashing",
+    "subcategory": "Hashing for Frequency",
+    "title": "Count Frequencies",
+    "slug": "count-frequencies",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/counting-frequencies-of-array-elements/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20196,
+    "topic": "Hashing",
+    "subcategory": "Hashing for Frequency",
+    "title": "Most Frequent",
+    "slug": "most-frequent",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/frequent-element-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20197,
+    "topic": "Hashing",
+    "subcategory": "Hashing for Frequency",
+    "title": "Max Subsets",
+    "slug": "max-subsets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-subsets-distinct-elements/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20198,
+    "topic": "Hashing",
+    "subcategory": "Hashing for Frequency",
+    "title": "Anagrams",
+    "slug": "anagrams",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-whether-two-strings-are-anagram-of-each-other/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20199,
+    "topic": "Hashing",
+    "subcategory": "Subsequence",
+    "title": "Longest Consecutive Subsequence",
+    "slug": "longest-consecutive-subsequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-consecutive-subsequence/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20200,
+    "topic": "Hashing",
+    "subcategory": "Subsequence",
+    "title": "Consecutive Subsequence",
+    "slug": "consecutive-subsequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-minimum-number-subsets-subsequences-consecutive-numbers/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20245,
+    "topic": "Prefix Sum",
+    "subcategory": "Theory",
+    "title": "Prefix Sum",
+    "slug": "prefix-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/understanding-prefix-sums/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20246,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Prefix Sum Array",
+    "slug": "prefix-sum-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/prefix-sum-array-implementation-applications-competitive-programming/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20247,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Prefix Sum on 2D",
+    "slug": "prefix-sum-on-2d",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/prefix-sum-2d-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20248,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Range Queries",
+    "slug": "range-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/range-sum-queries-without-updates/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20249,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Equilibrium Index",
+    "slug": "equilibrium-index",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/equilibrium-index-of-an-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20250,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Mean of range",
+    "slug": "mean-of-range",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/mean-range-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20251,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Split array",
+    "slug": "split-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/split-array-two-equal-sum-subarrays/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20252,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Largest Submatrix",
+    "slug": "largest-submatrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-rectangular-sub-matrix-whose-sum-0/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20253,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Max sum rectangle",
+    "slug": "max-sum-rectangle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-sum-rectangle-in-a-2d-matrix/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20255,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix / Suffix Transformation",
+    "title": "Original Array",
+    "slug": "original-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-original-array-from-given-prefix-sum-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20256,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix / Suffix Transformation",
+    "title": "Longest Span",
+    "slug": "longest-span",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-span-sum-two-binary-arrays/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20257,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "Diff Array",
+    "slug": "diff-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/difference-array-range-update-query-o1/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20258,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "2D Diff",
+    "slug": "2d-diff",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/two-dimensional-difference-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20259,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "Max occurring in ranges",
+    "slug": "max-occurring-in-ranges",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-occurred-integer-n-ranges/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20260,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "Compute before Matrix",
+    "slug": "compute-before-matrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/compute-before-matrix/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20261,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "Point Counts from Intervals",
+    "slug": "point-counts-from-intervals",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/computing-point-counts-from-a-set-of-intervals/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20262,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Subarray with 0 sum",
+    "slug": "subarray-with-0-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-if-there-is-a-subarray-with-0-sum/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20263,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Largest with 0 sum",
+    "slug": "largest-with-0-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-largest-subarray-with-0-sum/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20264,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Largest with Equal 0s and 1s",
+    "slug": "largest-with-equal-0s-and-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-subarray-with-equal-number-of-0s-and-1s/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20265,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Largest with sum divisible by k",
+    "slug": "largest-with-sum-divisible-by-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-subarray-sum-divisible-k/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20266,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Longest with Sum K",
+    "slug": "longest-with-sum-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-sub-array-sum-k/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20267,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Count with Sum Divisible By K",
+    "slug": "count-with-sum-divisible-by-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-sub-arrays-sum-divisible-k/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20268,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Count having Sum K",
+    "slug": "count-having-sum-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-subarrays-sum-exactly-equal-k/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20269,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Count with given XOR",
+    "slug": "count-with-given-xor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-subarrays-given-xor/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20521,
+    "topic": "Number Theory",
+    "subcategory": "Easy",
+    "title": "nCr",
+    "slug": "ncr",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-calculate-value-ncr/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20522,
+    "topic": "Number Theory",
+    "subcategory": "Easy",
+    "title": "Euler's Totient",
+    "slug": "euler-s-totient",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/eulers-totient-function/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20525,
+    "topic": "Number Theory",
+    "subcategory": "Medium",
+    "title": "Modular Exponentiation",
+    "slug": "modular-exponentiation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/modular-exponentiation-power-in-modular-arithmetic/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20526,
+    "topic": "Number Theory",
+    "subcategory": "Hard",
+    "title": "Segmented Sieve",
+    "slug": "segmented-sieve",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/segmented-sieve/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  }
+]

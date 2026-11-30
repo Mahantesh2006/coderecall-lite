@@ -1,0 +1,389 @@
+[
+  {
+    "id": 20011,
+    "topic": "Fundamentals",
+    "subcategory": "Complexity Analysis",
+    "title": "Big \u2013 \u2126",
+    "slug": "big",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/analysis-of-algorithms-big-omega-notation/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20016,
+    "topic": "Mathematics",
+    "subcategory": "Easy Maths",
+    "title": "Even or Odd",
+    "slug": "even-or-odd",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-whether-given-number-even-odd/",
+    "codeSnippet": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Solution {\npublic:\n    string evenOrOdd(long long n) {\n        return (n % 2 == 0) ?"
+  },
+  {
+    "id": 20017,
+    "topic": "Mathematics",
+    "subcategory": "Easy Maths",
+    "title": "Sum of Naturals",
+    "slug": "sum-of-naturals",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-find-sum-first-n-natural-numbers/",
+    "codeSnippet": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long findSum(long long n) {\n        // O(1) mathematical formula\n        r"
+  },
+  {
+    "id": 20018,
+    "topic": "Mathematics",
+    "subcategory": "Easy Maths",
+    "title": "Closest Number",
+    "slug": "closest-number",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-number-closest-n-divisible-m/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20019,
+    "topic": "Mathematics",
+    "subcategory": "Easy Maths",
+    "title": "Sum of Consecutive",
+    "slug": "sum-of-consecutive",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/express-number-sum-consecutive-numbers/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20031,
+    "topic": "Mathematics",
+    "subcategory": "Medium Maths",
+    "title": "Count Digits",
+    "slug": "count-digits",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-count-digits-integer-3-different-methods/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20032,
+    "topic": "Mathematics",
+    "subcategory": "Medium Maths",
+    "title": "Prime Testing",
+    "slug": "prime-testing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-for-prime-number/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20034,
+    "topic": "Mathematics",
+    "subcategory": "Medium Maths",
+    "title": "Trailing Zeros",
+    "slug": "trailing-zeros",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-trailing-zeroes-factorial-number/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20035,
+    "topic": "Mathematics",
+    "subcategory": "Medium Maths",
+    "title": "Prime Factors",
+    "slug": "prime-factors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-all-prime-factors-of-a-given-number/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20036,
+    "topic": "Mathematics",
+    "subcategory": "Medium Maths",
+    "title": "All Divisors",
+    "slug": "all-divisors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-all-factors-of-a-natural-number/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20040,
+    "topic": "Mathematics",
+    "subcategory": "Hard",
+    "title": "Non-Attacking Knights",
+    "slug": "non-attacking-knights",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-ways-to-place-knights-moving-in-l-shape-in-chessboard/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20042,
+    "topic": "Mathematics",
+    "subcategory": "Hard",
+    "title": "Water Jug",
+    "slug": "water-jug",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/two-water-jug-puzzle/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20020,
+    "topic": "Pattern Printing",
+    "subcategory": "Easy Pattern",
+    "title": "Solid Rectangle",
+    "slug": "solid-rectangle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-solid-rectangle-star-pattern/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20021,
+    "topic": "Pattern Printing",
+    "subcategory": "Easy Pattern",
+    "title": "Floyd's Triangle",
+    "slug": "floyd-s-triangle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-to-print-floyds-triangle/",
+    "codeSnippet": "#include <iostream>\nusing namespace std;\n\nvoid printPattern(int n) {\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= i; j++) {\n       "
+  },
+  {
+    "id": 20022,
+    "topic": "Pattern Printing",
+    "subcategory": "Easy Pattern",
+    "title": "Program To Print Right Half Pyramid Pattern Star Pattern",
+    "slug": "program-to-print-right-half-pyramid-pattern-star-pattern",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-to-print-right-half-pyramid-pattern-star-pattern/",
+    "codeSnippet": "#include <iostream>\nusing namespace std;\n\nvoid printPattern(int n) {\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= i; j++) {\n       "
+  },
+  {
+    "id": 20023,
+    "topic": "Pattern Printing",
+    "subcategory": "Easy Pattern",
+    "title": "Hollow rectangle",
+    "slug": "hollow-rectangle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-to-print-hollow-rectangle-or-square-star-patterns/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20029,
+    "topic": "Pattern Printing",
+    "subcategory": "Medium Pattern",
+    "title": "Pyramid",
+    "slug": "pyramid",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/printing-pyramid-patterns/",
+    "codeSnippet": "#include <iostream>\nusing namespace std;\n\nvoid printPattern(int n) {\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= i; j++) {\n       "
+  },
+  {
+    "id": 20030,
+    "topic": "Pattern Printing",
+    "subcategory": "Medium Pattern",
+    "title": "Hollow Diamond",
+    "slug": "hollow-diamond",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/hollow-diamond-pattern/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20037,
+    "topic": "Pattern Printing",
+    "subcategory": "Hard",
+    "title": "Butterfly",
+    "slug": "butterfly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-to-print-butterfly-pattern-star-pattern/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20014,
+    "topic": "Recursion",
+    "subcategory": "Theory",
+    "title": "Recursion",
+    "slug": "recursion",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-recursion-2/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20015,
+    "topic": "Recursion",
+    "subcategory": "Theory",
+    "title": "Analysis of Recursion",
+    "slug": "analysis-of-recursion",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/how-to-analyse-complexity-of-recurrence-relation/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20024,
+    "topic": "Recursion",
+    "subcategory": "Easy Recursion",
+    "title": "Print 1 to n",
+    "slug": "print-1-to-n",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-1-to-n-without-using-loops/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20025,
+    "topic": "Recursion",
+    "subcategory": "Easy Recursion",
+    "title": "Print n to 1",
+    "slug": "print-n-to-1",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-n-to-1-without-loop/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20026,
+    "topic": "Recursion",
+    "subcategory": "Easy Recursion",
+    "title": "Factorial",
+    "slug": "factorial",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-for-factorial-of-a-number/",
+    "codeSnippet": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long factorial(int n) {\n        long long res = 1;\n        for (int i = 2;"
+  },
+  {
+    "id": 20027,
+    "topic": "Recursion",
+    "subcategory": "Easy Recursion",
+    "title": "GCD",
+    "slug": "gcd",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-to-find-gcd-or-hcf-of-two-numbers/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20028,
+    "topic": "Recursion",
+    "subcategory": "Easy Recursion",
+    "title": "Power",
+    "slug": "power",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-c-program-to-calculate-powxn/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20039,
+    "topic": "Recursion",
+    "subcategory": "Hard",
+    "title": "Tower of Hanoi",
+    "slug": "tower-of-hanoi",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/c-program-for-tower-of-hanoi/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20041,
+    "topic": "Recursion",
+    "subcategory": "Hard",
+    "title": "Josephus",
+    "slug": "josephus",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/josephus-problem/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20044,
+    "topic": "Strings",
+    "subcategory": "Theory",
+    "title": "String",
+    "slug": "string",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-strings-data-structure-and-algorithm-tutorials/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20056,
+    "topic": "Strings",
+    "subcategory": "Easy String",
+    "title": "Same Strings",
+    "slug": "same-strings",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-to-check-if-two-strings-are-same-or-not/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20057,
+    "topic": "Strings",
+    "subcategory": "Easy String",
+    "title": "Palindrome",
+    "slug": "palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/palindrome-string/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20058,
+    "topic": "Strings",
+    "subcategory": "Easy String",
+    "title": "Toggle Case",
+    "slug": "toggle-case",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/convert-alternate-characters-string-upper-case/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20059,
+    "topic": "Strings",
+    "subcategory": "Easy String",
+    "title": "Remove Occurrences",
+    "slug": "remove-occurrences",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-all-occurrences-of-a-character-in-a-string/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20060,
+    "topic": "Strings",
+    "subcategory": "Easy String",
+    "title": "Remove Spaces",
+    "slug": "remove-spaces",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-spaces-from-a-given-string/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20061,
+    "topic": "Strings",
+    "subcategory": "Easy String",
+    "title": "Check Subsequence",
+    "slug": "check-subsequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-two-strings-find-first-string-subsequence-second/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20062,
+    "topic": "Strings",
+    "subcategory": "Easy String",
+    "title": "First Non-Repeating",
+    "slug": "first-non-repeating",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-a-string-find-its-first-non-repeating-character/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20063,
+    "topic": "Strings",
+    "subcategory": "Easy String",
+    "title": "Pangram",
+    "slug": "pangram",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/pangram-checking/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20072,
+    "topic": "Strings",
+    "subcategory": "Medium String",
+    "title": "Implement atoi",
+    "slug": "implement-atoi",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-your-own-atoi/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20073,
+    "topic": "Strings",
+    "subcategory": "Medium String",
+    "title": "URLify",
+    "slug": "urlify",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/urlify-a-given-string-replace-spaces/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20074,
+    "topic": "Strings",
+    "subcategory": "Medium String",
+    "title": "Multiply Large Numbers",
+    "slug": "multiply-large-numbers",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/multiply-large-numbers-represented-as-strings/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20087,
+    "topic": "Strings",
+    "subcategory": "Hard",
+    "title": "Next Smallest Palindrome",
+    "slug": "next-smallest-palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-a-number-find-next-smallest-palindrome-larger-than-this-number/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20088,
+    "topic": "Strings",
+    "subcategory": "Hard",
+    "title": "Lexicographic Rank",
+    "slug": "lexicographic-rank",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lexicographic-rank-of-a-string/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20089,
+    "topic": "Strings",
+    "subcategory": "Hard",
+    "title": "Text Justification",
+    "slug": "text-justification",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/justify-the-given-text-based-on-the-given-width-of-each-line/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  }
+]

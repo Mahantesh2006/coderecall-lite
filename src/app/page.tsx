@@ -1,0 +1,148 @@
+'use client';
+
+export const dynamic = 'force-dynamic';
+
+import React, { useState, useEffect, useCallback } from 'react';
+import CleanNavbar from '@/components/CleanNavbar';
+import CleanStatsRow from '@/components/CleanStatsRow';
+import CleanProblemTable from '@/components/CleanProblemTable';
+import CleanProblemDetailModal from '@/components/CleanProblemDetailModal';
+import { Problem } from '@/lib/types';
+import { problemStore } from '@/lib/store';
+import { enhanceProblemWithKnownSolution } from '@/lib/problemLibrary';
+import { Loader2 } from 'lucide-react';
+
+export default function DashboardPage() {
+  const [problems, setProblems] = useState<Problem[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [username, setUsername] = useState('Mahantesh2006');
+  const [selectedProblem, setSelectedProblem] = useState<Problem | null>(null);
+  const [isSyncing, setIsSyncing] = useState(false);
+  const [syncStatus, setSyncStatus] = useState<{ message: string; ok: boolean | null } | null>(null);
+
+  // Load problems from API & Local storage
+  const loadData = useCallback(async () => {
+    try {
+      const res = await fetch('/api/problems');
+      if (res.ok) {
+        const json = await res.json();
+        if (json.success && Array.isArray(json.data)) {
+          // Keep strictly LeetCode synced problems
+          const syncedOnly = json.data
+            .map(enhanceProblemWithKnownSolution)
+            .filter((p: Problem) => p.source === 'leetcode' || p.submissionId || p.leetcodeUsername);
+          
+          setProblems(syncedOnly);
+          setIsLoading(false);
+          return;
+        }
+      }
+    } catch (err) {
+      console.warn('[DashboardPage] API load warning, falling back to local store:', err);
+    }
+
+    // Fallback to local store
+    const local = problemStore.getProblems()
+      .map(enhanceProblemWithKnownSolution)
+      .filter((p) => p.source === 'leetcode' || p.submissionId || p.leetcodeUsername);
+
+    setProblems(local);
+    setIsLoading(false);
+  }, []);
+
+  useEffect(() => {
+    loadData();
+    // Subscribe to store updates
+    const unsubscribe = problemStore.subscribe(loadData);
+    return () => unsubscribe();
+  }, [loadData]);
+
+  // Handle LeetCode Sync
+  const handleSync = async () => {
+    if (!username.trim() || isSyncing) return;
+    setIsSyncing(true);
+    setSyncStatus({ message: `Fetching recent accepted submissions for ${username}...`, ok: null });
+
+    try {
+      const res = await fetch('/api/leetcode/sync', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username: username.trim(), limit: 50 }),
+      });
+
+      const data = await res.json();
+      if (data.success) {
+        const count = data.syncedCount ?? data.problems?.length ?? 0;
+        setSyncStatus({
+          message: `Successfully synchronized ${count} problems for ${username}!`,
+          ok: true,
+        });
+        await loadData();
+      } else {
+        setSyncStatus({
+          message: data.error || 'Failed to sync with LeetCode. Check username or cookies.',
+          ok: false,
+        });
+      }
+    } catch (err: unknown) {
+      const msg = err instanceof Error ? err.message : 'Network error during sync';
+      setSyncStatus({ message: msg, ok: false });
+    } finally {
+      setIsSyncing(false);
+      // Auto clear success message after 5 seconds
+      setTimeout(() => {
+        setSyncStatus(null);
+      }, 6000);
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-slate-50 flex flex-col text-slate-900">
+      {/* Clean Navbar */}
+      <CleanNavbar
+        username={username}
+        onUsernameChange={setUsername}
+        onSync={handleSync}
+        isSyncing={isSyncing}
+        syncStatus={syncStatus}
+        totalCount={problems.length}
+      />
+
+      {/* Main Content Area */}
+      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        {isLoading ? (
+          <div className="py-24 flex flex-col items-center justify-center gap-3 text-slate-400">
+            <Loader2 className="w-8 h-8 animate-spin text-blue-600" />
+            <p className="text-sm font-medium text-slate-600">Loading your synced LeetCode problems...</p>
+          </div>
+        ) : (
+          <>
+            {/* Summary Statistics */}
+            <CleanStatsRow problems={problems} />
+
+            {/* Problems Table */}
+            <CleanProblemTable
+              problems={problems}
+              onSelectProblem={(p) => setSelectedProblem(p)}
+            />
+          </>
+        )}
+      </main>
+
+      {/* Problem Detail Modal */}
+      {selectedProblem && (
+        <CleanProblemDetailModal
+          problem={selectedProblem}
+          onClose={() => setSelectedProblem(null)}
+        />
+      )}
+
+      {/* Clean Footer */}
+      <footer className="border-t border-slate-200 bg-white py-6 mt-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-400">
+          LeetCode Sync Hub &bull; Synchronized via LeetCode GraphQL & Extension &bull; Clean White Theme
+        </div>
+      </footer>
+    </div>
+  );
+}

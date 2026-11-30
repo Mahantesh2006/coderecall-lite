@@ -1,0 +1,429 @@
+[
+  {
+    "topic": "Binary Tree",
+    "id": 20351,
+    "title": "Binary Tree",
+    "slug": "binary-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-tree-data-structure/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20352,
+    "title": "Inorder",
+    "slug": "inorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inorder-traversal-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20353,
+    "title": "Preorder",
+    "slug": "preorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/preorder-traversal-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20354,
+    "title": "Postorder",
+    "slug": "postorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/postorder-traversal-of-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20355,
+    "title": "Level Order",
+    "slug": "level-order",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/level-order-tree-traversal/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20356,
+    "title": "Size of Tree",
+    "slug": "size-of-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-c-program-to-calculate-size-of-a-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20357,
+    "title": "Depth of Tree",
+    "slug": "depth-of-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-maximum-depth-or-height-of-a-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20358,
+    "title": "Max Width",
+    "slug": "max-width",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-width-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20359,
+    "title": "Balance Check",
+    "slug": "balance-check",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/how-to-determine-if-a-binary-tree-is-balanced/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20360,
+    "title": "Identical Trees",
+    "slug": "identical-trees",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-c-code-to-determine-if-two-trees-are-identical/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20361,
+    "title": "Mirror Tree",
+    "slug": "mirror-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-two-trees-are-mirror/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20362,
+    "title": "Sum Tree",
+    "slug": "sum-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-a-given-binary-tree-is-sumtree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20363,
+    "title": "Left View",
+    "slug": "left-view",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-left-view-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20364,
+    "title": "Right View",
+    "slug": "right-view",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-right-view-binary-tree-2/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20365,
+    "title": "Path Sum",
+    "slug": "path-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/root-to-leaf-path-sum-equal-to-a-given-number/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20366,
+    "title": "Max Path Sum",
+    "slug": "max-path-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-maximum-path-sum-in-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20367,
+    "title": "Serialize and Deserialize",
+    "slug": "serialize-and-deserialize",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/serialize-deserialize-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20368,
+    "title": "Inorder",
+    "slug": "inorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inorder-tree-traversal-without-recursion/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20369,
+    "title": "Preorder",
+    "slug": "preorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/iterative-preorder-traversal/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20370,
+    "title": "Postorder",
+    "slug": "postorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/iterative-postorder-traversal-using-stack/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20371,
+    "title": "Morris Inorder",
+    "slug": "morris-inorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inorder-tree-traversal-without-recursion-and-without-stack/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20372,
+    "title": "Longest Sum",
+    "slug": "longest-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-nodes-longest-path-root-leaf-node/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20373,
+    "title": "Diameter",
+    "slug": "diameter",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/diameter-of-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20375,
+    "title": "Tree from Preorder and Inorder",
+    "slug": "tree-from-preorder-and-inorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/construct-tree-from-given-inorder-and-preorder-traversal/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20376,
+    "title": "Leaf at Same Level",
+    "slug": "leaf-at-same-level",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-leaves-level/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20377,
+    "title": "Connect at Same Level",
+    "slug": "connect-at-same-level",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/connect-nodes-at-same-level/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20378,
+    "title": "Nodes without siblings",
+    "slug": "nodes-without-siblings",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-nodes-dont-sibling-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20379,
+    "title": "Invert Tree",
+    "slug": "invert-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-an-efficient-c-function-to-convert-a-tree-into-its-mirror-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20380,
+    "title": "Flatten Tree",
+    "slug": "flatten-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/flatten-a-binary-tree-into-linked-list/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20381,
+    "title": "Max Diff Node & Ancestor",
+    "slug": "max-diff-node-ancestor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-difference-between-node-and-its-ancestor-in-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20382,
+    "title": "Vertical Traversal",
+    "slug": "vertical-traversal",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/vertical-order-traversal-of-binary-tree-using-map/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20383,
+    "title": "Bottom View",
+    "slug": "bottom-view",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/bottom-view-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20384,
+    "title": "Top View",
+    "slug": "top-view",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-nodes-top-view-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20386,
+    "title": "Spiral Level Order",
+    "slug": "spiral-level-order",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/level-order-traversal-in-spiral-form/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20387,
+    "title": "LCA",
+    "slug": "lca",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lowest-common-ancestor-binary-tree-set-1/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20388,
+    "title": "Distance K",
+    "slug": "distance-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-nodes-distance-k-given-node-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20389,
+    "title": "Distributed Candies",
+    "slug": "distributed-candies",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/distribute-candies-in-a-binary-tree/"
+  },
+  {
+    "topic": "Binary Tree",
+    "id": 20390,
+    "title": "Subtree",
+    "slug": "subtree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-a-binary-tree-is-subtree-of-another-binary-tree/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20393,
+    "title": "Insert",
+    "slug": "insert",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/insertion-in-binary-search-tree/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20394,
+    "title": "Delete",
+    "slug": "delete",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/deletion-in-binary-search-tree/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20395,
+    "title": "Ceil",
+    "slug": "ceil",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/floor-and-ceil-from-a-bst/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20396,
+    "title": "Floor",
+    "slug": "floor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/floor-in-binary-search-tree-bst/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20397,
+    "title": "Predecessor and Successor",
+    "slug": "predecessor-and-successor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inorder-predecessor-successor-given-key-bst/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20398,
+    "title": "Kth Smallest Element",
+    "slug": "kth-smallest-element",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-k-th-smallest-element-in-bst-order-statistics-in-bst/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20399,
+    "title": "2 Sum in BST",
+    "slug": "2-sum-in-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-pair-given-sum-bst/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20401,
+    "title": "Merge two BSTs",
+    "slug": "merge-two-bsts",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/merge-two-bsts-with-limited-extra-space/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20402,
+    "title": "Validate BST",
+    "slug": "validate-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/a-program-to-check-if-a-binary-tree-is-bst-or-not/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20403,
+    "title": "LCA",
+    "slug": "lca",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lowest-common-ancestor-in-a-binary-search-tree/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20404,
+    "title": "Recover BST",
+    "slug": "recover-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/fix-two-swapped-nodes-of-bst/"
+  },
+  {
+    "topic": "Binary Search Tree",
+    "id": 20405,
+    "title": "Largest BST Subtree",
+    "slug": "largest-bst-subtree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-bst-binary-tree-set-2/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20406,
+    "title": "Heap",
+    "slug": "heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/binary-heap/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20407,
+    "title": "Check for Heap",
+    "slug": "check-for-heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/how-to-check-if-a-given-array-represents-a-binary-heap/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20409,
+    "title": "kth Largest",
+    "slug": "kth-largest",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kth-largest-element-in-an-array/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20410,
+    "title": "K Largests",
+    "slug": "k-largests",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/k-largestor-smallest-elements-in-an-array/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20411,
+    "title": "Height of a Heap",
+    "slug": "height-of-a-heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/height-complete-binary-tree-heap-n-nodes/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20412,
+    "title": "Connect n ropes",
+    "slug": "connect-n-ropes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/connect-n-ropes-minimum-cost/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20414,
+    "title": "BST to Min Heap",
+    "slug": "bst-to-min-heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/convert-bst-min-heap/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20415,
+    "title": "K Max sum combinations",
+    "slug": "k-max-sum-combinations",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/k-maximum-sum-combinations-two-arrays/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20416,
+    "title": "Median in a stream",
+    "slug": "median-in-a-stream",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/median-of-stream-of-integers-running-integers/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20417,
+    "title": "K\u2019th largest in a stream",
+    "slug": "k-th-largest-in-a-stream",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kth-largest-element-in-a-stream/"
+  },
+  {
+    "topic": "Heap",
+    "id": 20420,
+    "title": "The Skyline Problem",
+    "slug": "the-skyline-problem",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/the-skyline-problem-using-divide-and-conquer-algorithm/"
+  }
+]

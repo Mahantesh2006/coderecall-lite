@@ -1,0 +1,488 @@
+[
+  {
+    "id": 20472,
+    "topic": "Dynamic Programming",
+    "subcategory": "Theory",
+    "title": "Dynamic Programming",
+    "slug": "dynamic-programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-dynamic-programming-data-structures-and-algorithm-tutorials/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20474,
+    "topic": "Dynamic Programming",
+    "subcategory": "1-D DP",
+    "title": "Count without consecutive 1s",
+    "slug": "count-without-consecutive-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-binary-strings-without-consecutive-1s/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20475,
+    "topic": "Dynamic Programming",
+    "subcategory": "1-D DP",
+    "title": "Weighted Climbing Stairs",
+    "slug": "weighted-climbing-stairs",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-to-reach-the-top-of-the-floor-by-climbing-stairs/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20478,
+    "topic": "Dynamic Programming",
+    "subcategory": "1-D DP",
+    "title": "Max Segments",
+    "slug": "max-segments",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-the-number-of-segments-of-length-p-q-and-r/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20480,
+    "topic": "Dynamic Programming",
+    "subcategory": "1-D DP",
+    "title": "Possible Decodings",
+    "slug": "possible-decodings",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-possible-decodings-given-digit-sequence/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20482,
+    "topic": "Dynamic Programming",
+    "subcategory": "1-D DP",
+    "title": "Derangements",
+    "slug": "derangements",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-derangements-permutation-such-that-no-element-appears-in-its-original-position/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20484,
+    "topic": "Dynamic Programming",
+    "subcategory": "2-D DP",
+    "title": "Minimum cost Path",
+    "slug": "minimum-cost-path",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/min-cost-path-dp-6/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20488,
+    "topic": "Dynamic Programming",
+    "subcategory": "2-D DP",
+    "title": "Largest Square Submatrix with All 1s",
+    "slug": "largest-square-submatrix-with-all-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-size-sub-matrix-with-all-1s-in-a-binary-matrix/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20489,
+    "topic": "Dynamic Programming",
+    "subcategory": "SubSequence",
+    "title": "Partition Subset",
+    "slug": "partition-subset",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/partition-problem-dp-18/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20490,
+    "topic": "Dynamic Programming",
+    "subcategory": "SubSequence",
+    "title": "Subset Sum",
+    "slug": "subset-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/subset-sum-problem-dp-25/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20491,
+    "topic": "Dynamic Programming",
+    "subcategory": "SubSequence",
+    "title": "Subset Count With Sum",
+    "slug": "subset-count-with-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-of-subsets-with-sum-equal-to-x/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20493,
+    "topic": "Dynamic Programming",
+    "subcategory": "SubSequence",
+    "title": "0/1 Knapsack",
+    "slug": "0-1-knapsack",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/0-1-knapsack-problem-dp-10/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20495,
+    "topic": "Dynamic Programming",
+    "subcategory": "SubSequence",
+    "title": "Rod Cutting",
+    "slug": "rod-cutting",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/cutting-a-rod-dp-13/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20496,
+    "topic": "Dynamic Programming",
+    "subcategory": "Grid",
+    "title": "Unique Paths in a Grid",
+    "slug": "unique-paths-in-a-grid",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/unique-paths-in-a-grid-with-obstacles/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20497,
+    "topic": "Dynamic Programming",
+    "subcategory": "Grid",
+    "title": "Maximum path sum in matrix",
+    "slug": "maximum-path-sum-in-matrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-longest-path-in-a-matrix-with-given-constraints/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20498,
+    "topic": "Dynamic Programming",
+    "subcategory": "Grid",
+    "title": "Longest Increasing Path",
+    "slug": "longest-increasing-path",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-increasing-path-matrix/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20504,
+    "topic": "Dynamic Programming",
+    "subcategory": "Stock",
+    "title": "Buy and Sell with Cooldown",
+    "slug": "buy-and-sell-with-cooldown",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximizing-stock-profit-with-cooldown/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20505,
+    "topic": "Dynamic Programming",
+    "subcategory": "Stock",
+    "title": "Buy and Sell \u2013 Max 2 Transactions Allowed",
+    "slug": "buy-and-sell-max-2-transactions-allowed",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-profit-by-buying-and-selling-a-share-at-most-twice/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20506,
+    "topic": "Dynamic Programming",
+    "subcategory": "Stock",
+    "title": "Buy and Sell - k Transactions",
+    "slug": "buy-and-sell-k-transactions",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-profit-by-buying-and-selling-a-share-at-most-k-times/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20507,
+    "topic": "Dynamic Programming",
+    "subcategory": "Stock",
+    "title": "Buy and Sell with Transaction Fee",
+    "slug": "buy-and-sell-with-transaction-fee",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-profit-after-buying-and-selling-the-stocks-with-transaction-fees/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20509,
+    "topic": "Dynamic Programming",
+    "subcategory": "LIS",
+    "title": "Number of LISs",
+    "slug": "number-of-liss",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-of-longest-increasing-subsequences/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20510,
+    "topic": "Dynamic Programming",
+    "subcategory": "LIS",
+    "title": "Longest Bitonic",
+    "slug": "longest-bitonic",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-bitonic-subsequence-dp-15/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20511,
+    "topic": "Dynamic Programming",
+    "subcategory": "LIS",
+    "title": "Largest Divisible",
+    "slug": "largest-divisible",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-divisible-subset-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20513,
+    "topic": "Dynamic Programming",
+    "subcategory": "LIS",
+    "title": "Maximum envelopes",
+    "slug": "maximum-envelopes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-number-of-envelopes-that-can-be-put-inside-other-bigger-envelopes/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20517,
+    "topic": "Dynamic Programming",
+    "subcategory": "Partition",
+    "title": "Boolean Parenthesization",
+    "slug": "boolean-parenthesization",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/boolean-parenthesization-problem-dp-37/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20519,
+    "topic": "Dynamic Programming",
+    "subcategory": "Partition",
+    "title": "Egg Dropping",
+    "slug": "egg-dropping",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/egg-dropping-puzzle-dp-11/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20520,
+    "topic": "Dynamic Programming",
+    "subcategory": "Partition",
+    "title": "Optimal Strategy",
+    "slug": "optimal-strategy",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/optimal-strategy-for-a-game-dp-31/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20527,
+    "topic": "Trie",
+    "subcategory": "Implementation",
+    "title": "Implement Trie",
+    "slug": "implement-trie",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/trie-insert-and-search/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20529,
+    "topic": "Trie",
+    "subcategory": "Implementation",
+    "title": "Count of distinct substrings",
+    "slug": "count-of-distinct-substrings",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-of-distinct-substring-in-a-string/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20530,
+    "topic": "Trie",
+    "subcategory": "Bit Manipulation Trie",
+    "title": "Duplicates in Binary Matrix",
+    "slug": "duplicates-in-binary-matrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-duplicate-rows-binary-matrix/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20531,
+    "topic": "Trie",
+    "subcategory": "Bit Manipulation Trie",
+    "title": "Max XOR of Two",
+    "slug": "max-xor-of-two",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-xor-of-two-numbers-in-an-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20532,
+    "topic": "Trie",
+    "subcategory": "Bit Manipulation Trie",
+    "title": "Maximum XOR Queries",
+    "slug": "maximum-xor-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-xor-queries-with-an-element-from-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20533,
+    "topic": "Trie",
+    "subcategory": "Bit Manipulation Trie",
+    "title": "Pairs with XOR less than K",
+    "slug": "pairs-with-xor-less-than-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-pairs-having-bitwise-xor-less-than-k-from-given-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20534,
+    "topic": "Trie",
+    "subcategory": "Advanced Trie Application",
+    "title": "Search Suggestions System",
+    "slug": "search-suggestions-system",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/auto-complete-feature-using-trie/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nclass Solution {\npublic:\n    int search(const vector<int>& arr, int target) {\n        int "
+  },
+  {
+    "id": 20535,
+    "topic": "Trie",
+    "subcategory": "Advanced Trie Application",
+    "title": "Palindrome Pairs",
+    "slug": "palindrome-pairs",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/palindrome-pair-in-an-array-of-words-or-strings/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20536,
+    "topic": "String Matching",
+    "subcategory": "Theory",
+    "title": "Substring",
+    "slug": "substring",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-string-substring-another/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20537,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Rabin-Karp",
+    "slug": "rabin-karp",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/rabin-karp-algorithm-for-pattern-searching/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20538,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "KMP",
+    "slug": "kmp",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kmp-algorithm-for-pattern-searching/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20539,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Z algorithm",
+    "slug": "z-algorithm",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/z-algorithm-linear-time-pattern-searching-algorithm/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20540,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Longest Prefix Suffix",
+    "slug": "longest-prefix-suffix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-prefix-also-suffix/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20541,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Manacher's Algorithm",
+    "slug": "manacher-s-algorithm",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/manachers-algorithm-linear-time-longest-palindromic-substring-part-1/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20542,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Subarray Search",
+    "slug": "subarray-search",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-whether-an-array-is-subarray-of-another-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nclass Solution {\npublic:\n    int search(const vector<int>& arr, int target) {\n        int "
+  },
+  {
+    "id": 20544,
+    "topic": "String Matching",
+    "subcategory": "Hard",
+    "title": "Palindrome Substring Queries",
+    "slug": "palindrome-substring-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/palindrome-substring-queries/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20545,
+    "topic": "String Matching",
+    "subcategory": "Hard",
+    "title": "Min Repeats for Substring",
+    "slug": "min-repeats-for-substring",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-of-times-a-has-to-be-repeated-such-that-b-is-a-substring-of-it/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20546,
+    "topic": "Range Query",
+    "subcategory": "Basic Segment Tree Queries",
+    "title": "Segment Tree",
+    "slug": "segment-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-segment-trees-2/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20547,
+    "topic": "Range Query",
+    "subcategory": "Basic Segment Tree Queries",
+    "title": "Min-Max Range Queries",
+    "slug": "min-max-range-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/min-max-range-queries-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20548,
+    "topic": "Range Query",
+    "subcategory": "Basic Segment Tree Queries",
+    "title": "Range LCM Queries",
+    "slug": "range-lcm-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/range-lcm-queries/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20549,
+    "topic": "Range Query",
+    "subcategory": "Basic Segment Tree Queries",
+    "title": "XOR of a given range",
+    "slug": "xor-of-a-given-range",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/segment-tree-xor-given-range/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20550,
+    "topic": "Range Query",
+    "subcategory": "Segment Tree with Updates",
+    "title": "Lazy Propagation",
+    "slug": "lazy-propagation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lazy-propagation-in-segment-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20551,
+    "topic": "Range Query",
+    "subcategory": "Segment Tree with Updates",
+    "title": "Flipping Sign",
+    "slug": "flipping-sign",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/flipping-sign-problem-lazy-propagation-segment-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20552,
+    "topic": "Range Query",
+    "subcategory": "Segment Tree Applications",
+    "title": "Build a segment tree for N-ary rooted tree",
+    "slug": "build-a-segment-tree-for-n-ary-rooted-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/build-a-segment-tree-for-n-ary-rooted-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20553,
+    "topic": "Range Query",
+    "subcategory": "Segment Tree Applications",
+    "title": "Maximum of all subarrays of size K using Segment Tree",
+    "slug": "maximum-of-all-subarrays-of-size-k-using-segment-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-of-all-subarrays-of-size-k-using-segment-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20554,
+    "topic": "Range Query",
+    "subcategory": "Fenwick Tree",
+    "title": "Fenwick Tree",
+    "slug": "fenwick-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/binary-indexed-tree-or-fenwick-tree-2/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20555,
+    "topic": "Range Query",
+    "subcategory": "Fenwick Tree",
+    "title": "Sum and Update Queries on 3D Matrix",
+    "slug": "sum-and-update-queries-on-3d-matrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-and-update-queries-on-3d-matrix-in-logn-time/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  }
+]

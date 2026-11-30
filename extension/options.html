@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CodeRecall Interceptor Settings</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body { max-width: 600px; margin: 40px auto; padding: 24px; }
+    .card { padding: 24px; margin-bottom: 20px; }
+    h2 { font-size: 18px; margin-top: 0; color: #fff; display: flex; align-items: center; gap: 8px; }
+    .form-group { margin-bottom: 16px; }
+    label { display: block; font-size: 12px; font-weight: 700; color: #d1d5db; margin-bottom: 6px; }
+    input[type="text"], input[type="password"] {
+      width: 100%; box-sizing: border-box; padding: 10px; background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border); border-radius: 8px; color: #fff; font-size: 13px;
+    }
+    .checkbox-group { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #e5e7eb; }
+    .hint { font-size: 11px; color: #9ca3af; margin-top: 4px; }
+    .status { font-size: 12px; font-weight: 700; padding: 8px 12px; border-radius: 8px; margin-top: 12px; display: none; }
+    .status-success { background: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .status-error { background: rgba(244, 63, 94, 0.2); color: #f87171; border: 1px solid rgba(244, 63, 94, 0.3); }
+  </style>
+</head>
+<body>
+  <div className="card glass">
+    <h2>⚙️ CodeRecall Settings & Integration Sync</h2>
+
+    <form id="settingsForm">
+      <!-- Webhook API Endpoint -->
+      <div className="form-group">
+        <label for="webhookUrl">CodeRecall Web App Webhook URL</label>
+        <input type="text" id="webhookUrl" placeholder="https://code-recall-one.vercel.app/api/problems">
+        <div className="hint">Submissions will be pushed automatically to your Vercel serverless backend.</div>
+      </div>
+
+      <div className="form-group checkbox-group">
+        <input type="checkbox" id="autoSyncWebhook" checked>
+        <label for="autoSyncWebhook" style="margin-bottom: 0;">Auto-sync accepted submissions to Webhook</label>
+      </div>
+
+      <hr style="border: 0; border-top: 1px solid var(--border); margin: 20px 0;">
+
+      <!-- GitHub Integration -->
+      <div className="form-group">
+        <label for="githubRepo">GitHub Repository (owner/repo)</label>
+        <input type="text" id="githubRepo" placeholder="Mahantesh2006/CodeRecall">
+      </div>
+
+      <div className="form-group">
+        <label for="githubToken">GitHub Personal Access Token (PAT)</label>
+        <input type="password" id="githubToken" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx">
+        <div className="hint">Token requires `repo` scope permissions to commit solution files automatically.</div>
+      </div>
+
+      <div className="form-group checkbox-group">
+        <input type="checkbox" id="autoSyncGitHub">
+        <label for="autoSyncGitHub" style="margin-bottom: 0;">Auto-commit accepted solutions to GitHub repo</label>
+      </div>
+
+      <div id="statusAlert" className="status"></div>
+
+      <div style="display: flex; gap: 10px; margin-top: 24px;">
+        <button type="submit" className="btn btn-primary">💾 Save Settings</button>
+        <button type="button" id="testWebhookBtn" className="btn btn-secondary">⚡ Test Webhook Connection</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

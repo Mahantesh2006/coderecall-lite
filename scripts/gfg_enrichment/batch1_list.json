@@ -1,0 +1,359 @@
+[
+  {
+    "topic": "Searching",
+    "id": 20091,
+    "title": "Largest",
+    "slug": "largest",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-to-find-largest-element-in-an-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20092,
+    "title": "Second Largest",
+    "slug": "second-largest",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-second-largest-element-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20093,
+    "title": "Local Min & Max",
+    "slug": "local-min-max",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/track-the-trail/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20094,
+    "title": "Insertion Position",
+    "slug": "insertion-position",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/search-insert-position-of-k-in-a-sorted-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20097,
+    "title": "Single Element",
+    "slug": "single-element",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-element-that-appears-once-in-a-sorted-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20098,
+    "title": "Missing Natural",
+    "slug": "missing-natural",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-missing-number-in-a-sorted-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20099,
+    "title": "Count Occurrences",
+    "slug": "count-occurrences",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-of-occurrences-or-frequency-in-a-sorted-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20103,
+    "title": "K Closest",
+    "slug": "k-closest",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-k-closest-elements-given-value/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20105,
+    "title": "Peak",
+    "slug": "peak",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-a-peak-in-a-given-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20106,
+    "title": "Peak in 2D",
+    "slug": "peak-in-2d",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-peak-element-2d-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20107,
+    "title": "Range based Counts",
+    "slug": "range-based-counts",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/range-based-count-of-x-in-sorted-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20108,
+    "title": "Kth Missing",
+    "slug": "kth-missing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/k-th-missing-element-in-sorted-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20110,
+    "title": "Square Root",
+    "slug": "square-root",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/square-root-of-an-integer/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20111,
+    "title": "Nth Root",
+    "slug": "nth-root",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/n-th-root-number/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20112,
+    "title": "Check Power",
+    "slug": "check-power",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-a-number-is-power-of-another-number/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20113,
+    "title": "Pick K",
+    "slug": "pick-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-the-minimum-difference-between-any-element-pair-by-selecting-k-elements-from-given-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20114,
+    "title": "N trailing zeroes",
+    "slug": "n-trailing-zeroes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/smallest-number-least-n-trailing-zeroes-factorial/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20115,
+    "title": "Book Allocation",
+    "slug": "book-allocation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/allocate-minimum-number-pages/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20116,
+    "title": "Koko Eating Banana",
+    "slug": "koko-eating-banana",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/koko-eating-bananas/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20120,
+    "title": "M bouquets",
+    "slug": "m-bouquets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-days-to-make-m-bouquets/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20121,
+    "title": "kth in Multiplication Table",
+    "slug": "kth-in-multiplication-table",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kth-smallest-number-in-multiplication-table/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20122,
+    "title": "Maximize Median",
+    "slug": "maximize-median",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-median-after-doing-k-addition-operation-on-the-array/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20123,
+    "title": "Min Time for Orders",
+    "slug": "min-time-for-orders",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-time-to-fulfil-all-orders/"
+  },
+  {
+    "topic": "Searching",
+    "id": 20124,
+    "title": "Equalize Towers",
+    "slug": "equalize-towers",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-cost-operation-equalize-tower-heights/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20128,
+    "title": "Wave Form",
+    "slug": "wave-form",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-array-wave-form-2/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20130,
+    "title": "Min Diff Pair",
+    "slug": "min-diff-pair",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-difference-pair/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20131,
+    "title": "Merge Overlapping",
+    "slug": "merge-overlapping",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/merging-intervals/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20132,
+    "title": "Form Largest",
+    "slug": "form-largest",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-an-array-of-numbers-arrange-the-numbers-to-form-the-biggest-number/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20133,
+    "title": "Tywin's War Strategy",
+    "slug": "tywin-s-war-strategy",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/tywin-s-war-strategy/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20134,
+    "title": "Shop in Candy Store",
+    "slug": "shop-in-candy-store",
+    "articleUrl": "https://www.geeksforgeeks.org/problems/shop-in-candy-store1145/1"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20135,
+    "title": "Candy Cost",
+    "slug": "candy-cost",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-maximum-amount-buy-n-candies/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20136,
+    "title": "Meeting Rooms",
+    "slug": "meeting-rooms",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/meeting-rooms-check-if-a-person-can-attend-all-meetings/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20137,
+    "title": "Insert Merge Intervals",
+    "slug": "insert-merge-intervals",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/insert-in-sorted-and-non-overlapping-interval-array/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20138,
+    "title": "Minimize Moves",
+    "slug": "minimize-moves",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-the-number-of-moves-required-to-seat-each-passenger-in-a-chair/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20139,
+    "title": "Max sum of i*arr[i]",
+    "slug": "max-sum-of-i-arr-i",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-sum-iarri-among-rotations-given-array/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20142,
+    "title": "Zeroes to End",
+    "slug": "zeroes-to-end",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/move-zeroes-end-array/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20147,
+    "title": "Merge Without Extra Space",
+    "slug": "merge-without-extra-space",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/merge-two-sorted-arrays-o1-extra-space/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20148,
+    "title": "Minimum Platforms",
+    "slug": "minimum-platforms",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-platforms-required-railwaybus-station/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20149,
+    "title": "Inversion count",
+    "slug": "inversion-count",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inversion-count-in-array-using-merge-sort/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20150,
+    "title": "Surpasser Count",
+    "slug": "surpasser-count",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-surpasser-count-of-each-element-in-array/"
+  },
+  {
+    "topic": "Sorting",
+    "id": 20152,
+    "title": "Minimum Missing Positive",
+    "slug": "minimum-missing-positive",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-smallest-positive-number-missing-from-an-unsorted-array/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20201,
+    "title": "Two-Pointer",
+    "slug": "two-pointer",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/two-pointers-technique/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20203,
+    "title": "Smallest Subarray",
+    "slug": "smallest-subarray",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-length-subarray-sum-greater-given-value/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20204,
+    "title": "Unique Elements",
+    "slug": "unique-elements",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-duplicates-sorted-array/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20205,
+    "title": "Sentence Palindrome",
+    "slug": "sentence-palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sentence-palindrome-palindrome-removing-spaces-dots-etc/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20208,
+    "title": "Closest Pair from 2",
+    "slug": "closest-pair-from-2",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-two-sorted-arrays-number-x-find-pair-whose-sum-closest-x/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20210,
+    "title": "Common in 3",
+    "slug": "common-in-3",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-common-elements-three-sorted-arrays/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20211,
+    "title": "Reverse Words",
+    "slug": "reverse-words",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-words-in-a-given-string/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20212,
+    "title": "Policemen catch thieves",
+    "slug": "policemen-catch-thieves",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/policemen-catch-thieves/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20214,
+    "title": "Closest Triplet",
+    "slug": "closest-triplet",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-a-triplet-in-an-array-whose-sum-is-closest-to-a-given-number/"
+  },
+  {
+    "topic": "Two-Pointer",
+    "id": 20215,
+    "title": "Count Triplets",
+    "slug": "count-triplets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/3-sum-count-triplets-with-given-sum-in-sorted-array/"
+  }
+]

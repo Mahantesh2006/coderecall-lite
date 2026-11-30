@@ -1,0 +1,1609 @@
+{
+  "20011": {
+    "id": 20011,
+    "name": "Big – Ω (Omega) Notation",
+    "statement": "Big-Omega (Ω) notation is an asymptotic notation used in algorithmic analysis to describe the asymptotic lower bound of an algorithm's execution time or memory. Formally, f(n) = Ω(g(n)) if there exist positive constants c and n0 such that 0 <= c * g(n) <= f(n) for all n >= n0. Analyze and verify the best-case execution bounds for common algorithms such as linear search, insertion sort, and quicksort.",
+    "examples": [
+      {
+        "input": "Algorithm: Linear Search on array of size n with target at first index.",
+        "output": "Time Bound: Ω(1)",
+        "explanation": "In the best case scenario, the searched element is found at the very first position arr[0], completing in constant time."
+      },
+      {
+        "input": "Algorithm: Insertion Sort on already sorted array of size n.",
+        "output": "Time Bound: Ω(n)",
+        "explanation": "When the array is already sorted, the inner loop breaks immediately in 1 comparison per element, taking linear time total."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Asymptotic Lower Bound Analysis",
+        "type": "Optimal Approach",
+        "title": "Formal Mathematical Lower Bound Verification",
+        "tag": "OPTIMAL",
+        "intuition": "Big-Omega defines the theoretical floor: an algorithm cannot run faster than its Big-Omega bound for inputs of size n >= n0.",
+        "algorithmSteps": [
+          "1. Express the running time T(n) as a function of input size n.",
+          "2. Identify the lowest growth rate function g(n) such that T(n) >= c * g(n) for large n.",
+          "3. Conclude that T(n) = Ω(g(n)), guaranteeing the lower performance threshold."
+        ],
+        "timeComplexity": "O(1) analytical computation",
+        "spaceComplexity": "O(1) auxiliary space",
+        "code": {
+          "cpp": "// Demonstration of Big-Omega lower bound in Linear Search\n#include <iostream>\n#include <vector>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Best case: target at index 0 -> Omega(1) operations\n    int linearSearchBestCase(const vector<int>& arr, int target) {\n        if (!arr.empty() && arr[0] == target) return 0; // Omega(1)\n        for (int i = 0; i < (int)arr.size(); i++) {\n            if (arr[i] == target) return i;\n        }\n        return -1;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {10, 20, 30, 40};\n    cout << \"Best case index: \" << sol.linearSearchBestCase(arr, 10) << \"\\n\"; // 0\n    return 0;\n}",
+          "java": "import java.util.*;\n\npublic class Solution {\n    // Best case lower bound: target is the very first element -> Omega(1)\n    public static int linearSearchBestCase(int[] arr, int target) {\n        if (arr.length > 0 && arr[0] == target) return 0;\n        for (int i = 0; i < arr.length; i++) {\n            if (arr[i] == target) return i;\n        }\n        return -1;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {10, 20, 30, 40};\n        System.out.println(\"Best case index: \" + linearSearchBestCase(arr, 10)); // 0\n    }\n}",
+          "python": "class Solution:\n    def linear_search_best_case(self, arr: list[int], target: int) -> int:\n        # Best case: Omega(1) execution\n        if arr and arr[0] == target:\n            return 0\n        for idx, val in enumerate(arr):\n            if val == target:\n                return idx\n        return -1\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Best case index:\", sol.linear_search_best_case([10, 20, 30, 40], 10))",
+          "typescript": "function linearSearchBestCase(arr: number[], target: number): number {\n    if (arr.length > 0 && arr[0] === target) return 0;\n    for (let i = 0; i < arr.length; i++) {\n        if (arr[i] === target) return i;\n    }\n    return -1;\n}\n\nconsole.log(\"Best case index:\", linearSearchBestCase([10, 20, 30, 40], 10));"
+        }
+      }
+    ]
+  },
+  "20014": {
+    "id": 20014,
+    "name": "Introduction to Recursion",
+    "statement": "Recursion is a programming technique in which a function calls itself directly or indirectly to break down complex problems into simpler subproblems. Master the structure of recursive functions: defining base cases to terminate execution, and recursive steps to progress toward the base condition. Understand execution call stacks and space overhead.",
+    "examples": [
+      {
+        "input": "n = 5 (Compute sum of numbers 1 to 5 recursively)",
+        "output": "15",
+        "explanation": "sum(5) = 5 + sum(4) = 5 + 4 + sum(3) = ... = 15."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Call Stack Recursion Paradigm",
+        "type": "Optimal Approach",
+        "title": "Base Case + Self-Reduction Relation",
+        "tag": "OPTIMAL",
+        "intuition": "Every recursive function requires a base condition to halt call stack recursion and prevent stack overflow (segmentation fault).",
+        "algorithmSteps": [
+          "1. Base condition: if n <= 0, return 0.",
+          "2. Recursive step: return n + sum(n - 1)."
+        ],
+        "timeComplexity": "O(N) — N function calls on the call stack.",
+        "spaceComplexity": "O(N) — Call stack depth of N frames.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    int recursiveSum(int n) {\n        if (n <= 0) return 0; // Base condition\n        return n + recursiveSum(n - 1); // Self-reduction\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.recursiveSum(5) << \"\\n\"; // 15\n    return 0;\n}",
+          "java": "public class Solution {\n    public static int recursiveSum(int n) {\n        if (n <= 0) return 0;\n        return n + recursiveSum(n - 1);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(recursiveSum(5)); // 15\n    }\n}",
+          "python": "class Solution:\n    def recursive_sum(self, n: int) -> int:\n        if n <= 0:\n            return 0\n        return n + self.recursive_sum(n - 1)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.recursive_sum(5)) # 15",
+          "typescript": "function recursiveSum(n: number): number {\n    if (n <= 0) return 0;\n    return n + recursiveSum(n - 1);\n}\n\nconsole.log(recursiveSum(5)); // 15"
+        }
+      }
+    ]
+  },
+  "20015": {
+    "id": 20015,
+    "name": "Analysis of Recursion & Recurrence Relations",
+    "statement": "Analyze the time and space complexity of recursive algorithms by formulating recurrence relations T(n) and solving them using recursion trees, substitution method, or the Master Theorem.",
+    "examples": [
+      {
+        "input": "Recurrence: T(n) = 2*T(n/2) + O(n) (Merge Sort)",
+        "output": "Time Complexity: O(n log n)",
+        "explanation": "By Master Theorem Case 2 (a = 2, b = 2, f(n) = n), log_b(a) = log2(2) = 1, hence T(n) = O(n log n)."
+      },
+      {
+        "input": "Recurrence: T(n) = T(n - 1) + O(1) (Linear decrement)",
+        "output": "Time Complexity: O(n)",
+        "explanation": "Expands to 1 + 1 + ... + 1 (n times) = O(n)."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Recurrence Master Theorem & Tree Method",
+        "type": "Optimal Approach",
+        "title": "Analytical Recurrence Evaluation",
+        "tag": "OPTIMAL",
+        "intuition": "Draw the recursion tree. Compute the cost at each level, calculate tree depth, and sum total work across all levels.",
+        "algorithmSteps": [
+          "1. Formulate recurrence relation T(n) = a * T(n/b) + f(n).",
+          "2. Compare f(n) with n^(log_b(a)).",
+          "3. Apply Master Theorem case or sum across levels of recursion tree."
+        ],
+        "timeComplexity": "O(1) analytical calculation",
+        "spaceComplexity": "O(1) auxiliary space",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\n// Demonstration of binary divide-and-conquer recursion\nint binaryRecurse(int n) {\n    if (n <= 1) return 1;\n    // T(n) = 2*T(n/2) + O(1) -> O(n) total calls\n    return binaryRecurse(n / 2) + binaryRecurse(n / 2);\n}\n\nint main() {\n    cout << \"Binary tree recursion nodes for n=8: \" << binaryRecurse(8) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    public static int binaryRecurse(int n) {\n        if (n <= 1) return 1;\n        return binaryRecurse(n / 2) + binaryRecurse(n / 2);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(\"Binary tree recursion nodes: \" + binaryRecurse(8));\n    }\n}",
+          "python": "def binary_recurse(n: int) -> int:\n    if n <= 1:\n        return 1\n    return binary_recurse(n // 2) + binary_recurse(n // 2)\n\nif __name__ == \"__main__\":\n    print(\"Binary tree recursion nodes:\", binary_recurse(8))",
+          "typescript": "function binaryRecurse(n: number): number {\n    if (n <= 1) return 1;\n    return binaryRecurse(Math.floor(n / 2)) + binaryRecurse(Math.floor(n / 2));\n}\n\nconsole.log(\"Binary tree recursion nodes:\", binaryRecurse(8));"
+        }
+      }
+    ]
+  },
+  "20016": {
+    "id": 20016,
+    "name": "Check Whether Given Number is Even or Odd",
+    "statement": "Given an integer n, determine whether the number is even or odd. An even number is divisible by 2 without remainder (n % 2 == 0), while an odd number leaves a remainder of 1 or -1.",
+    "examples": [
+      {
+        "input": "n = 15",
+        "output": "Odd",
+        "explanation": "15 is not divisible by 2; 15 % 2 = 1, hence odd."
+      },
+      {
+        "input": "n = 42",
+        "output": "Even",
+        "explanation": "42 is divisible by 2 with zero remainder, hence even."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Bitwise AND Parity Check",
+        "type": "Optimal Approach",
+        "title": "Single CPU Cycle Bitwise Check",
+        "tag": "OPTIMAL",
+        "intuition": "In 2s-complement binary representation, the least significant bit (LSB) is 0 for all even numbers and 1 for all odd numbers. Evaluating (n & 1) avoids division/modulo operations.",
+        "algorithmSteps": [
+          "1. Evaluate (n & 1).",
+          "2. If the bit is set (1), return \"Odd\".",
+          "3. Otherwise, return \"Even\"."
+        ],
+        "timeComplexity": "O(1) — Single bitwise machine instruction.",
+        "spaceComplexity": "O(1) — Zero auxiliary space.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Solution {\npublic:\n    string evenOrOdd(long long n) {\n        return (n & 1) ? \"Odd\" : \"Even\";\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.evenOrOdd(15) << \"\\n\"; // Odd\n    cout << sol.evenOrOdd(42) << \"\\n\"; // Even\n    return 0;\n}",
+          "java": "public class Solution {\n    public static String evenOrOdd(long n) {\n        return (n & 1) == 1 ? \"Odd\" : \"Even\";\n    }\n\n    public static void main(String[] args) {\n        System.out.println(evenOrOdd(15)); // Odd\n        System.out.println(evenOrOdd(42)); // Even\n    }\n}",
+          "python": "class Solution:\n    def even_or_odd(self, n: int) -> str:\n        return \"Odd\" if (n & 1) else \"Even\"\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.even_or_odd(15)) # Odd\n    print(sol.even_or_odd(42)) # Even",
+          "typescript": "function evenOrOdd(n: number): string {\n    return (n & 1) ? \"Odd\" : \"Even\";\n}\n\nconsole.log(evenOrOdd(15)); // Odd\nconsole.log(evenOrOdd(42)); // Even"
+        }
+      }
+    ]
+  },
+  "20017": {
+    "id": 20017,
+    "name": "Sum of First n Natural Numbers",
+    "statement": "Given an integer n, calculate the sum of the first n positive natural numbers (1 + 2 + 3 + ... + n).",
+    "examples": [
+      {
+        "input": "n = 5",
+        "output": "15",
+        "explanation": "Sum = 1 + 2 + 3 + 4 + 5 = 15."
+      },
+      {
+        "input": "n = 10",
+        "output": "55",
+        "explanation": "Sum = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Gauss Formula Approach",
+        "type": "Optimal Approach",
+        "title": "Closed-Form O(1) Mathematical Formula",
+        "tag": "OPTIMAL",
+        "intuition": "Carl Friedrich Gauss proved that the sum of the first n natural numbers is given by the algebraic closed form n * (n + 1) / 2.",
+        "algorithmSteps": [
+          "1. Cast n to a 64-bit integer to avoid integer overflow.",
+          "2. Compute (n * (n + 1)) / 2.",
+          "3. Return the product."
+        ],
+        "timeComplexity": "O(1) — Constant time arithmetic operations.",
+        "spaceComplexity": "O(1) — Constant auxiliary memory.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long findSum(long long n) {\n        return (n * (n + 1)) / 2;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.findSum(5) << \"\\n\";  // 15\n    cout << sol.findSum(10) << \"\\n\"; // 55\n    return 0;\n}",
+          "java": "public class Solution {\n    public static long findSum(long n) {\n        return (n * (n + 1)) / 2;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(findSum(5));  // 15\n        System.out.println(findSum(10)); // 55\n    }\n}",
+          "python": "class Solution:\n    def find_sum(self, n: int) -> int:\n        return (n * (n + 1)) // 2\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.find_sum(5))  # 15\n    print(sol.find_sum(10)) # 55",
+          "typescript": "function findSum(n: number): number {\n    return Math.floor((n * (n + 1)) / 2);\n}\n\nconsole.log(findSum(5));  // 15\nconsole.log(findSum(10)); // 55"
+        }
+      }
+    ]
+  },
+  "20018": {
+    "id": 20018,
+    "name": "Find Number Closest to n and Divisible by m",
+    "statement": "Given two integers n and m (where m != 0), find the number closest to n that is divisible by m. If there are two equidistant multiples, choose the one with the maximum absolute value.",
+    "examples": [
+      {
+        "input": "n = 13, m = 4",
+        "output": "12",
+        "explanation": "Multiples of 4 are 12 and 16. |13 - 12| = 1 and |13 - 16| = 3. 12 is closer to 13."
+      },
+      {
+        "input": "n = -15, m = 6",
+        "output": "-18",
+        "explanation": "Multiples of 6 around -15 are -12 and -18. Both have distance 3. We pick -18 as |-18| > |-12|."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Mathematical Quotient Rounding",
+        "type": "Optimal Approach",
+        "title": "Exact Quotient Rounding Algorithm",
+        "tag": "OPTIMAL",
+        "intuition": "Let q = n / m. The two candidate multiples are c1 = m * q and c2 = (n * m > 0) ? m * (q + 1) : m * (q - 1). Compare absolute differences to n.",
+        "algorithmSteps": [
+          "1. Compute base quotient q = n / m.",
+          "2. Candidate 1 is c1 = m * q.",
+          "3. Candidate 2 is c2 = (n * m > 0) ? m * (q + 1) : m * (q - 1).",
+          "4. Return the candidate with smaller |n - candidate|; break ties by picking the candidate with larger absolute value."
+        ],
+        "timeComplexity": "O(1) — Direct arithmetic.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <cmath>\nusing namespace std;\n\nclass Solution {\npublic:\n    int closestNumber(int n, int m) {\n        int q = n / m;\n        int n1 = m * q;\n        int n2 = (n * m > 0) ? (m * (q + 1)) : (m * (q - 1));\n        if (abs(n - n1) < abs(n - n2)) return n1;\n        if (abs(n - n2) < abs(n - n1)) return n2;\n        return (abs(n1) > abs(n2)) ? n1 : n2;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.closestNumber(13, 4) << \"\\n\";   // 12\n    cout << sol.closestNumber(-15, 6) << \"\\n\";  // -18\n    return 0;\n}",
+          "java": "public class Solution {\n    public static int closestNumber(int n, int m) {\n        int q = n / m;\n        int n1 = m * q;\n        int n2 = (n * m > 0) ? (m * (q + 1)) : (m * (q - 1));\n        if (Math.abs(n - n1) < Math.abs(n - n2)) return n1;\n        if (Math.abs(n - n2) < Math.abs(n - n1)) return n2;\n        return (Math.abs(n1) > Math.abs(n2)) ? n1 : n2;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(closestNumber(13, 4));  // 12\n        System.out.println(closestNumber(-15, 6)); // -18\n    }\n}",
+          "python": "class Solution:\n    def closest_number(self, n: int, m: int) -> int:\n        q = int(n / m)\n        n1 = m * q\n        n2 = m * (q + 1) if (n * m > 0) else m * (q - 1)\n        if abs(n - n1) < abs(n - n2):\n            return n1\n        if abs(n - n2) < abs(n - n1):\n            return n2\n        return n1 if abs(n1) > abs(n2) else n2\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.closest_number(13, 4))   # 12\n    print(sol.closest_number(-15, 6))  # -18",
+          "typescript": "function closestNumber(n: number, m: number): number {\n    const q = Math.trunc(n / m);\n    const n1 = m * q;\n    const n2 = (n * m > 0) ? m * (q + 1) : m * (q - 1);\n    if (Math.abs(n - n1) < Math.abs(n - n2)) return n1;\n    if (Math.abs(n - n2) < Math.abs(n - n1)) return n2;\n    return (Math.abs(n1) > Math.abs(n2)) ? n1 : n2;\n}\n\nconsole.log(closestNumber(13, 4));  // 12\nconsole.log(closestNumber(-15, 6)); // -18"
+        }
+      }
+    ]
+  },
+  "20019": {
+    "id": 20019,
+    "name": "Express Number as Sum of Consecutive Numbers",
+    "statement": "Given a positive integer N, find the count of ways it can be represented as the sum of two or more consecutive positive integers.",
+    "examples": [
+      {
+        "input": "N = 15",
+        "output": "3",
+        "explanation": "15 can be expressed as: (1+2+3+4+5), (4+5+6), and (7+8)."
+      },
+      {
+        "input": "N = 10",
+        "output": "1",
+        "explanation": "10 can be expressed as: (1+2+3+4)."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Arithmetic Progression Factorization",
+        "type": "Optimal Approach",
+        "title": "Formula N = k*a + k*(k-1)/2",
+        "tag": "OPTIMAL",
+        "intuition": "Sum of k consecutive integers starting from a is: a + (a+1) + ... + (a+k-1) = k*a + k*(k-1)/2. For integer a >= 1, (N - k*(k-1)/2) must be positive and divisible by k.",
+        "algorithmSteps": [
+          "1. Initialize count = 0 and k = 2 (for at least 2 consecutive numbers).",
+          "2. While k * (k - 1) / 2 < N:",
+          "3.   Check if (N - k * (k - 1) / 2) is divisible by k.",
+          "4.   If yes, increment count.",
+          "5.   Increment k.",
+          "6. Return count."
+        ],
+        "timeComplexity": "O(sqrt(N)) — k grows up to sqrt(2N).",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    int countConsecutive(long long N) {\n        int count = 0;\n        for (long long k = 2; k * (k - 1) / 2 < N; k++) {\n            long long rem = N - k * (k - 1) / 2;\n            if (rem % k == 0) count++;\n        }\n        return count;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.countConsecutive(15) << \"\\n\"; // 3\n    cout << sol.countConsecutive(10) << \"\\n\"; // 1\n    return 0;\n}",
+          "java": "public class Solution {\n    public static int countConsecutive(long N) {\n        int count = 0;\n        for (long k = 2; k * (k - 1) / 2 < N; k++) {\n            long rem = N - k * (k - 1) / 2;\n            if (rem % k == 0) count++;\n        }\n        return count;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(countConsecutive(15)); // 3\n        System.out.println(countConsecutive(10)); // 1\n    }\n}",
+          "python": "class Solution:\n    def count_consecutive(self, N: int) -> int:\n        count = 0\n        k = 2\n        while k * (k - 1) // 2 < N:\n            rem = N - k * (k - 1) // 2\n            if rem % k == 0:\n                count += 1\n            k += 1\n        return count\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.count_consecutive(15)) # 3\n    print(sol.count_consecutive(10)) # 1",
+          "typescript": "function countConsecutive(N: number): number {\n    let count = 0;\n    let k = 2;\n    while (Math.floor(k * (k - 1) / 2) < N) {\n        const rem = N - Math.floor(k * (k - 1) / 2);\n        if (rem % k === 0) count++;\n        k++;\n    }\n    return count;\n}\n\nconsole.log(countConsecutive(15)); // 3\nconsole.log(countConsecutive(10)); // 1"
+        }
+      }
+    ]
+  },
+  "20020": {
+    "id": 20020,
+    "name": "Print Solid Rectangle Star Pattern",
+    "statement": "Given integer dimensions rows (r) and columns (c), print a solid rectangular grid of stars (*) having r rows and c columns.",
+    "examples": [
+      {
+        "input": "r = 3, c = 5",
+        "output": "*****\\n*****\\n*****",
+        "explanation": "Prints 3 rows, with each row containing 5 consecutive asterisks."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Nested Loops Pattern Printing",
+        "type": "Optimal Approach",
+        "title": "Two Nested Iterations",
+        "tag": "OPTIMAL",
+        "intuition": "Outer loop iterates r times for each row; inner loop iterates c times printing a star.",
+        "algorithmSteps": [
+          "1. Loop i from 1 to r.",
+          "2. Loop j from 1 to c, print \"*\".",
+          "3. Print newline."
+        ],
+        "timeComplexity": "O(r * c) — Visited once per star.",
+        "spaceComplexity": "O(1) — In-place.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nvoid printSolidRectangle(int r, int c) {\n    for (int i = 0; i < r; i++) {\n        for (int j = 0; j < c; j++) cout << \"*\";\n        cout << \"\\n\";\n    }\n}\n\nint main() {\n    printSolidRectangle(3, 5);\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void printSolidRectangle(int r, int c) {\n        for (int i = 0; i < r; i++) {\n            for (int j = 0; j < c; j++) System.out.print(\"*\");\n            System.out.println();\n        }\n    }\n\n    public static void main(String[] args) {\n        printSolidRectangle(3, 5);\n    }\n}",
+          "python": "def print_solid_rectangle(r: int, c: int) -> None:\n    for _ in range(r):\n        print(\"*\" * c)\n\nif __name__ == \"__main__\":\n    print_solid_rectangle(3, 5)",
+          "typescript": "function printSolidRectangle(r: number, c: number): void {\n    for (let i = 0; i < r; i++) {\n        console.log(\"*\".repeat(c));\n    }\n}\n\nprintSolidRectangle(3, 5);"
+        }
+      }
+    ]
+  },
+  "20021": {
+    "id": 20021,
+    "name": "Floyd's Triangle",
+    "statement": "Given an integer n, print Floyd's Triangle with n rows. Floyd's triangle is a right-angled triangular array of natural numbers, starting from 1 in the top-left and consecutively increasing by 1 on each entry.",
+    "examples": [
+      {
+        "input": "n = 4",
+        "output": "1\\n2 3\\n4 5 6\\n7 8 9 10",
+        "explanation": "Row 1 has 1 number, row 2 has 2 numbers, up to row 4 having 4 numbers (7 through 10)."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Consecutive Counter Simulation",
+        "type": "Optimal Approach",
+        "title": "Single Rolling Counter",
+        "tag": "OPTIMAL",
+        "intuition": "Maintain a running counter starting at 1. In row i (1 to n), print i numbers sequentially.",
+        "algorithmSteps": [
+          "1. Initialize val = 1.",
+          "2. Loop i from 1 to n.",
+          "3. Loop j from 1 to i: print val++, followed by a space.",
+          "4. Print newline."
+        ],
+        "timeComplexity": "O(n^2) — Total numbers printed = n*(n+1)/2.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nvoid printFloydsTriangle(int n) {\n    int val = 1;\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= i; j++) {\n            cout << val++ << \" \";\n        }\n        cout << \"\\n\";\n    }\n}\n\nint main() {\n    printFloydsTriangle(4);\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void printFloydsTriangle(int n) {\n        int val = 1;\n        for (int i = 1; i <= n; i++) {\n            for (int j = 1; j <= i; j++) {\n                System.out.print(val++ + \" \");\n            }\n            System.out.println();\n        }\n    }\n\n    public static void main(String[] args) {\n        printFloydsTriangle(4);\n    }\n}",
+          "python": "def print_floyds_triangle(n: int) -> None:\n    val = 1\n    for i in range(1, n + 1):\n        row = []\n        for _ in range(i):\n            row.append(str(val))\n            val += 1\n        print(\" \".join(row))\n\nif __name__ == \"__main__\":\n    print_floyds_triangle(4)",
+          "typescript": "function printFloydsTriangle(n: number): void {\n    let val = 1;\n    for (let i = 1; i <= n; i++) {\n        const row: number[] = [];\n        for (let j = 1; j <= i; j++) {\n            row.push(val++);\n        }\n        console.log(row.join(\" \"));\n    }\n}\n\nprintFloydsTriangle(4);"
+        }
+      }
+    ]
+  },
+  "20022": {
+    "id": 20022,
+    "name": "Print Right Half Pyramid Star Pattern",
+    "statement": "Given an integer n, print a right half pyramid star pattern with n rows, where the i-th row contains i asterisks (*).",
+    "examples": [
+      {
+        "input": "n = 5",
+        "output": "*\\n**\\n***\\n****\\n*****",
+        "explanation": "Row 1 has 1 star, row 2 has 2 stars, ..., row 5 has 5 stars."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Standard Loop Pattern",
+        "type": "Optimal Approach",
+        "title": "Row Index Iteration",
+        "tag": "OPTIMAL",
+        "intuition": "Each row i from 1 to n outputs exactly i stars.",
+        "algorithmSteps": [
+          "1. Loop i from 1 to n.",
+          "2. Print i stars on that line.",
+          "3. Print newline."
+        ],
+        "timeComplexity": "O(n^2) — Total stars = n*(n+1)/2.",
+        "spaceComplexity": "O(1) — Auxiliary.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nvoid printRightHalfPyramid(int n) {\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= i; j++) cout << \"*\";\n        cout << \"\\n\";\n    }\n}\n\nint main() {\n    printRightHalfPyramid(5);\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void printRightHalfPyramid(int n) {\n        for (int i = 1; i <= n; i++) {\n            for (int j = 1; j <= i; j++) System.out.print(\"*\");\n            System.out.println();\n        }\n    }\n\n    public static void main(String[] args) {\n        printRightHalfPyramid(5);\n    }\n}",
+          "python": "def print_right_half_pyramid(n: int) -> None:\n    for i in range(1, n + 1):\n        print(\"*\" * i)\n\nif __name__ == \"__main__\":\n    print_right_half_pyramid(5)",
+          "typescript": "function printRightHalfPyramid(n: number): void {\n    for (let i = 1; i <= n; i++) {\n        console.log(\"*\".repeat(i));\n    }\n}\n\nprintRightHalfPyramid(5);"
+        }
+      }
+    ]
+  },
+  "20023": {
+    "id": 20023,
+    "name": "Print Hollow Rectangle Star Pattern",
+    "statement": "Given integer dimensions rows (r) and columns (c), print a hollow rectangle pattern of asterisks (*) where only the outer boundary contains stars, and inner positions are blank spaces.",
+    "examples": [
+      {
+        "input": "r = 4, c = 5",
+        "output": "*****\\n*   *\\n*   *\\n*****",
+        "explanation": "Border rows (0 and 3) and border columns (0 and 4) contain \"*\", middle positions contain spaces."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Boundary Condition Check",
+        "type": "Optimal Approach",
+        "title": "Check (i == 0 || i == r-1 || j == 0 || j == c-1)",
+        "tag": "OPTIMAL",
+        "intuition": "At each coordinate (i, j), print a star if it is on any of the four borders; otherwise print a space.",
+        "algorithmSteps": [
+          "1. Loop i from 0 to r - 1.",
+          "2. Loop j from 0 to c - 1.",
+          "3. If i == 0 or i == r-1 or j == 0 or j == c-1, print \"*\"; else print \" \".",
+          "4. Print newline after each row."
+        ],
+        "timeComplexity": "O(r * c) — Traverses every cell.",
+        "spaceComplexity": "O(1) — In-place.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nvoid printHollowRectangle(int r, int c) {\n    for (int i = 0; i < r; i++) {\n        for (int j = 0; j < c; j++) {\n            if (i == 0 || i == r - 1 || j == 0 || j == c - 1) cout << \"*\";\n            else cout << \" \";\n        }\n        cout << \"\\n\";\n    }\n}\n\nint main() {\n    printHollowRectangle(4, 5);\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void printHollowRectangle(int r, int c) {\n        for (int i = 0; i < r; i++) {\n            for (int j = 0; j < c; j++) {\n                if (i == 0 || i == r - 1 || j == 0 || j == c - 1) System.out.print(\"*\");\n                else System.out.print(\" \");\n            }\n            System.out.println();\n        }\n    }\n\n    public static void main(String[] args) {\n        printHollowRectangle(4, 5);\n    }\n}",
+          "python": "def print_hollow_rectangle(r: int, c: int) -> None:\n    for i in range(r):\n        if i == 0 or i == r - 1:\n            print(\"*\" * c)\n        else:\n            print(\"*\" + \" \" * (c - 2) + \"*\")\n\nif __name__ == \"__main__\":\n    print_hollow_rectangle(4, 5)",
+          "typescript": "function printHollowRectangle(r: number, c: number): void {\n    for (let i = 0; i < r; i++) {\n        if (i === 0 || i === r - 1) console.log(\"*\".repeat(c));\n        else console.log(\"*\" + \" \".repeat(c - 2) + \"*\");\n    }\n}\n\nprintHollowRectangle(4, 5);"
+        }
+      }
+    ]
+  },
+  "20024": {
+    "id": 20024,
+    "name": "Print 1 to n Without Using Loops",
+    "statement": "Given an integer n, print numbers from 1 to n in ascending order without using any iterative loops (`for`, `while`, or `do-while`). Use recursion.",
+    "examples": [
+      {
+        "input": "n = 5",
+        "output": "1 2 3 4 5",
+        "explanation": "Prints numbers from 1 to 5 separated by spaces."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Head Recursion",
+        "type": "Optimal Approach",
+        "title": "Recursive Call Before Printing (Head Recursion)",
+        "tag": "OPTIMAL",
+        "intuition": "Call the function with (n - 1) before printing n. This ensures 1 to n - 1 are printed before n on stack unwind.",
+        "algorithmSteps": [
+          "1. If n <= 0, return (base case).",
+          "2. Recursively call print1ToN(n - 1).",
+          "3. Print n followed by space."
+        ],
+        "timeComplexity": "O(N) — N recursive calls.",
+        "spaceComplexity": "O(N) — Call stack depth of N.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    void print1ToN(int n) {\n        if (n <= 0) return;\n        print1ToN(n - 1);\n        cout << n << \" \";\n    }\n};\n\nint main() {\n    Solution sol;\n    sol.print1ToN(5);\n    cout << \"\\n\"; // 1 2 3 4 5\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void print1ToN(int n) {\n        if (n <= 0) return;\n        print1ToN(n - 1);\n        System.out.print(n + \" \");\n    }\n\n    public static void main(String[] args) {\n        print1ToN(5);\n        System.out.println();\n    }\n}",
+          "python": "class Solution:\n    def print_1_to_n(self, n: int) -> None:\n        if n <= 0:\n            return\n        self.print_1_to_n(n - 1)\n        print(n, end=\" \")\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    sol.print_1_to_n(5)\n    print()",
+          "typescript": "function print1ToN(n: number): void {\n    if (n <= 0) return;\n    print1ToN(n - 1);\n    process.stdout.write(n + \" \");\n}\n\nprint1ToN(5);\nconsole.log();"
+        }
+      }
+    ]
+  },
+  "20025": {
+    "id": 20025,
+    "name": "Print n to 1 Without Loop",
+    "statement": "Given an integer n, print numbers from n down to 1 in descending order without using any iterative loops (`for`, `while`, or `do-while`). Use recursion.",
+    "examples": [
+      {
+        "input": "n = 5",
+        "output": "5 4 3 2 1",
+        "explanation": "Prints numbers from 5 to 1 separated by spaces."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Tail Recursion",
+        "type": "Optimal Approach",
+        "title": "Print then Recurse (Tail Recursion)",
+        "tag": "OPTIMAL",
+        "intuition": "Print n first, then recursively call the function with (n - 1).",
+        "algorithmSteps": [
+          "1. If n <= 0, return (base case).",
+          "2. Print n followed by space.",
+          "3. Recursively call printNTo1(n - 1)."
+        ],
+        "timeComplexity": "O(N) — N recursive calls.",
+        "spaceComplexity": "O(N) — Call stack depth of N.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    void printNTo1(int n) {\n        if (n <= 0) return;\n        cout << n << \" \";\n        printNTo1(n - 1);\n    }\n};\n\nint main() {\n    Solution sol;\n    sol.printNTo1(5);\n    cout << \"\\n\"; // 5 4 3 2 1\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void printNTo1(int n) {\n        if (n <= 0) return;\n        System.out.print(n + \" \");\n        printNTo1(n - 1);\n    }\n\n    public static void main(String[] args) {\n        printNTo1(5);\n        System.out.println();\n    }\n}",
+          "python": "class Solution:\n    def print_n_to_1(self, n: int) -> None:\n        if n <= 0:\n            return\n        print(n, end=\" \")\n        self.print_n_to_1(n - 1)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    sol.print_n_to_1(5)\n    print()",
+          "typescript": "function printNTo1(n: number): void {\n    if (n <= 0) return;\n    process.stdout.write(n + \" \");\n    printNTo1(n - 1);\n}\n\nprintNTo1(5);\nconsole.log();"
+        }
+      }
+    ]
+  },
+  "20026": {
+    "id": 20026,
+    "name": "Factorial of a Given Number",
+    "statement": "Given an integer n (n >= 0), compute its factorial n! = 1 * 2 * 3 * ... * n. By definition, 0! = 1.",
+    "examples": [
+      {
+        "input": "n = 5",
+        "output": "120",
+        "explanation": "5! = 5 * 4 * 3 * 2 * 1 = 120."
+      },
+      {
+        "input": "n = 0",
+        "output": "1",
+        "explanation": "0! is 1 by mathematical convention."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Recursive Multiplication",
+        "type": "Optimal Approach",
+        "title": "n * factorial(n - 1)",
+        "tag": "OPTIMAL",
+        "intuition": "Factorial is defined recursively: 0! = 1 and n! = n * (n - 1)! for n > 0.",
+        "algorithmSteps": [
+          "1. If n <= 1, return 1.",
+          "2. Return n * factorial(n - 1)."
+        ],
+        "timeComplexity": "O(N) — N multiplications.",
+        "spaceComplexity": "O(N) — Call stack depth.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long factorial(int n) {\n        if (n <= 1) return 1;\n        return (long long)n * factorial(n - 1);\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.factorial(5) << \"\\n\"; // 120\n    cout << sol.factorial(0) << \"\\n\"; // 1\n    return 0;\n}",
+          "java": "public class Solution {\n    public static long factorial(int n) {\n        if (n <= 1) return 1;\n        return (long)n * factorial(n - 1);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(factorial(5)); // 120\n        System.out.println(factorial(0)); // 1\n    }\n}",
+          "python": "class Solution:\n    def factorial(self, n: int) -> int:\n        if n <= 1:\n            return 1\n        return n * self.factorial(n - 1)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.factorial(5)) # 120\n    print(sol.factorial(0)) # 1",
+          "typescript": "function factorial(n: number): number {\n    if (n <= 1) return 1;\n    return n * factorial(n - 1);\n}\n\nconsole.log(factorial(5)); // 120\nconsole.log(factorial(0)); // 1"
+        }
+      }
+    ]
+  },
+  "20027": {
+    "id": 20027,
+    "name": "GCD (Greatest Common Divisor)",
+    "statement": "Given two positive integers a and b, compute their Greatest Common Divisor (GCD), also known as the Highest Common Factor (HCF), using the Euclidean algorithm.",
+    "examples": [
+      {
+        "input": "a = 20, b = 28",
+        "output": "4",
+        "explanation": "Divisors of 20: 1, 2, 4, 5, 10, 20. Divisors of 28: 1, 2, 4, 7, 14, 28. Greatest common is 4."
+      },
+      {
+        "input": "a = 60, b = 36",
+        "output": "12",
+        "explanation": "12 is the largest integer dividing both 60 and 36."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Euclidean Algorithm",
+        "type": "Optimal Approach",
+        "title": "Euclid Modulo Reduction",
+        "tag": "OPTIMAL",
+        "intuition": "gcd(a, b) = gcd(b, a % b). The algorithm terminates when b == 0, where a is the GCD.",
+        "algorithmSteps": [
+          "1. If b == 0, return a.",
+          "2. Otherwise, recursively return gcd(b, a % b)."
+        ],
+        "timeComplexity": "O(log(min(a, b))) — Reduces by at least half every two steps (Lame's theorem).",
+        "spaceComplexity": "O(log(min(a, b))) — Recursive call stack depth.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long gcd(long long a, long long b) {\n        if (b == 0) return a;\n        return gcd(b, a % b);\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.gcd(20, 28) << \"\\n\"; // 4\n    cout << sol.gcd(60, 36) << \"\\n\"; // 12\n    return 0;\n}",
+          "java": "public class Solution {\n    public static long gcd(long a, long b) {\n        return b == 0 ? a : gcd(b, a % b);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(gcd(20, 28)); // 4\n        System.out.println(gcd(60, 36)); // 12\n    }\n}",
+          "python": "class Solution:\n    def gcd(self, a: int, b: int) -> int:\n        return a if b == 0 else self.gcd(b, a % b)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.gcd(20, 28)) # 4\n    print(sol.gcd(60, 36)) # 12",
+          "typescript": "function gcd(a: number, b: number): number {\n    return b === 0 ? a : gcd(b, a % b);\n}\n\nconsole.log(gcd(20, 28)); // 4\nconsole.log(gcd(60, 36)); // 12"
+        }
+      }
+    ]
+  },
+  "20028": {
+    "id": 20028,
+    "name": "Calculate pow(x, n)",
+    "statement": "Given a double x and an integer n, calculate x raised to the power n (i.e. x^n). Handle negative powers properly.",
+    "examples": [
+      {
+        "input": "x = 2.00000, n = 10",
+        "output": "1024.00000",
+        "explanation": "2^10 = 1024."
+      },
+      {
+        "input": "x = 2.00000, n = -2",
+        "output": "0.25000",
+        "explanation": "2^(-2) = 1 / (2^2) = 1/4 = 0.25."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Binary Exponentiation",
+        "type": "Optimal Approach",
+        "title": "Divide & Conquer O(log N)",
+        "tag": "OPTIMAL",
+        "intuition": "If n is even, x^n = (x * x)^(n / 2). If n is odd, x^n = x * x^(n - 1). This halves n in each step.",
+        "algorithmSteps": [
+          "1. If n < 0, set x = 1/x and n = -n.",
+          "2. Initialize ans = 1.0.",
+          "3. While n > 0: if n is odd, ans *= x; square x = x * x; halve n = n / 2.",
+          "4. Return ans."
+        ],
+        "timeComplexity": "O(log N) — Halves power each step.",
+        "spaceComplexity": "O(1) — Iterative binary exponentiation.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    double myPow(double x, long long n) {\n        if (n < 0) {\n            x = 1.0 / x;\n            n = -n;\n        }\n        double ans = 1.0;\n        while (n > 0) {\n            if (n & 1) ans *= x;\n            x *= x;\n            n >>= 1;\n        }\n        return ans;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.myPow(2.0, 10) << \"\\n\"; // 1024\n    cout << sol.myPow(2.0, -2) << \"\\n\"; // 0.25\n    return 0;\n}",
+          "java": "public class Solution {\n    public static double myPow(double x, long n) {\n        if (n < 0) {\n            x = 1.0 / x;\n            n = -n;\n        }\n        double ans = 1.0;\n        while (n > 0) {\n            if ((n & 1) == 1) ans *= x;\n            x *= x;\n            n >>= 1;\n        }\n        return ans;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(myPow(2.0, 10)); // 1024.0\n        System.out.println(myPow(2.0, -2)); // 0.25\n    }\n}",
+          "python": "class Solution:\n    def my_pow(self, x: float, n: int) -> float:\n        if n < 0:\n            x = 1.0 / x\n            n = -n\n        ans = 1.0\n        while n > 0:\n            if n & 1:\n                ans *= x\n            x *= x\n            n >>= 1\n        return ans\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.my_pow(2.0, 10)) # 1024.0\n    print(sol.my_pow(2.0, -2)) # 0.25",
+          "typescript": "function myPow(x: number, n: number): number {\n    let p = n;\n    if (p < 0) {\n        x = 1.0 / x;\n        p = -p;\n    }\n    let ans = 1.0;\n    while (p > 0) {\n        if (p % 2 === 1) ans *= x;\n        x *= x;\n        p = Math.floor(p / 2);\n    }\n    return ans;\n}\n\nconsole.log(myPow(2.0, 10)); // 1024\nconsole.log(myPow(2.0, -2)); // 0.25"
+        }
+      }
+    ]
+  },
+  "20029": {
+    "id": 20029,
+    "name": "Print Pyramid Star Pattern",
+    "statement": "Given an integer n, print a centered equilateral pyramid star pattern of height n. Each row i (from 1 to n) contains (n - i) leading spaces followed by (2*i - 1) asterisks (*).",
+    "examples": [
+      {
+        "input": "n = 3",
+        "output": "  *\\n ***\\n*****",
+        "explanation": "Row 1 has 2 spaces and 1 star. Row 2 has 1 space and 3 stars. Row 3 has 0 spaces and 5 stars."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Centered Spacing Formula",
+        "type": "Optimal Approach",
+        "title": "Formula: (n - i) spaces + (2*i - 1) stars",
+        "tag": "OPTIMAL",
+        "intuition": "For row i from 1 to n, the number of leading spaces is (n - i) and the number of stars is (2 * i - 1).",
+        "algorithmSteps": [
+          "1. Loop i from 1 to n.",
+          "2. Print (n - i) spaces.",
+          "3. Print (2 * i - 1) stars.",
+          "4. Print newline."
+        ],
+        "timeComplexity": "O(n^2) — Total characters printed is n^2.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nvoid printPyramid(int n) {\n    for (int i = 1; i <= n; i++) {\n        for (int s = 0; s < n - i; s++) cout << \" \";\n        for (int st = 0; st < 2 * i - 1; st++) cout << \"*\";\n        cout << \"\\n\";\n    }\n}\n\nint main() {\n    printPyramid(3);\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void printPyramid(int n) {\n        for (int i = 1; i <= n; i++) {\n            for (int s = 0; s < n - i; s++) System.out.print(\" \");\n            for (int st = 0; st < 2 * i - 1; st++) System.out.print(\"*\");\n            System.out.println();\n        }\n    }\n\n    public static void main(String[] args) {\n        printPyramid(3);\n    }\n}",
+          "python": "def print_pyramid(n: int) -> None:\n    for i in range(1, n + 1):\n        print(\" \" * (n - i) + \"*\" * (2 * i - 1))\n\nif __name__ == \"__main__\":\n    print_pyramid(3)",
+          "typescript": "function printPyramid(n: number): void {\n    for (let i = 1; i <= n; i++) {\n        console.log(\" \".repeat(n - i) + \"*\".repeat(2 * i - 1));\n    }\n}\n\nprintPyramid(3);"
+        }
+      }
+    ]
+  },
+  "20030": {
+    "id": 20030,
+    "name": "Print Hollow Diamond Star Pattern",
+    "statement": "Given an integer n, print a hollow diamond star pattern of 2*n rows. The top half and bottom half mirror each other, with stars at the borders and spaces inside.",
+    "examples": [
+      {
+        "input": "n = 3",
+        "output": "  *\\n * *\\n*   *\\n*   *\\n * *\\n  *",
+        "explanation": "Centered hollow diamond composed of upper expanding triangle and lower contracting triangle."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Two-Half Symmetry Printing",
+        "type": "Optimal Approach",
+        "title": "Upper Triangle then Lower Triangle",
+        "tag": "OPTIMAL",
+        "intuition": "Upper half (1 to n) prints leading spaces, first star, inner spaces, second star. Lower half (n to 1) mirrors it.",
+        "algorithmSteps": [
+          "1. Print upper half rows 1 to n with appropriate outer and inner spaces.",
+          "2. Print lower half rows n down to 1.",
+          "3. Handle single peak star when i == 1."
+        ],
+        "timeComplexity": "O(n^2) — Total characters printed.",
+        "spaceComplexity": "O(1) — In-place.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nvoid printHollowDiamond(int n) {\n    for (int i = 1; i <= n; i++) {\n        for (int s = 0; s < n - i; s++) cout << \" \";\n        cout << \"*\";\n        if (i > 1) {\n            for (int s = 0; s < 2 * i - 3; s++) cout << \" \";\n            cout << \"*\";\n        }\n        cout << \"\\n\";\n    }\n    for (int i = n; i >= 1; i--) {\n        for (int s = 0; s < n - i; s++) cout << \" \";\n        cout << \"*\";\n        if (i > 1) {\n            for (int s = 0; s < 2 * i - 3; s++) cout << \" \";\n            cout << \"*\";\n        }\n        cout << \"\\n\";\n    }\n}\n\nint main() {\n    printHollowDiamond(3);\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void printHollowDiamond(int n) {\n        for (int i = 1; i <= n; i++) {\n            for (int s = 0; s < n - i; s++) System.out.print(\" \");\n            System.out.print(\"*\");\n            if (i > 1) {\n                for (int s = 0; s < 2 * i - 3; s++) System.out.print(\" \");\n                System.out.print(\"*\");\n            }\n            System.out.println();\n        }\n        for (int i = n; i >= 1; i--) {\n            for (int s = 0; s < n - i; s++) System.out.print(\" \");\n            System.out.print(\"*\");\n            if (i > 1) {\n                for (int s = 0; s < 2 * i - 3; s++) System.out.print(\" \");\n                System.out.print(\"*\");\n            }\n            System.out.println();\n        }\n    }\n\n    public static void main(String[] args) {\n        printHollowDiamond(3);\n    }\n}",
+          "python": "def print_hollow_diamond(n: int) -> None:\n    for i in range(1, n + 1):\n        if i == 1:\n            print(\" \" * (n - 1) + \"*\")\n        else:\n            print(\" \" * (n - i) + \"*\" + \" \" * (2 * i - 3) + \"*\")\n    for i in range(n, 0, -1):\n        if i == 1:\n            print(\" \" * (n - 1) + \"*\")\n        else:\n            print(\" \" * (n - i) + \"*\" + \" \" * (2 * i - 3) + \"*\")\n\nif __name__ == \"__main__\":\n    print_hollow_diamond(3)",
+          "typescript": "function printHollowDiamond(n: number): void {\n    for (let i = 1; i <= n; i++) {\n        if (i === 1) console.log(\" \".repeat(n - 1) + \"*\");\n        else console.log(\" \".repeat(n - i) + \"*\" + \" \".repeat(2 * i - 3) + \"*\");\n    }\n    for (let i = n; i >= 1; i--) {\n        if (i === 1) console.log(\" \".repeat(n - 1) + \"*\");\n        else console.log(\" \".repeat(n - i) + \"*\" + \" \".repeat(2 * i - 3) + \"*\");\n    }\n}\n\nprintHollowDiamond(3);"
+        }
+      }
+    ]
+  },
+  "20031": {
+    "id": 20031,
+    "name": "Count Digits in an Integer",
+    "statement": "Given an integer n, count and return the total number of digits in n. If n is negative, disregard the negative sign.",
+    "examples": [
+      {
+        "input": "n = 1567",
+        "output": "4",
+        "explanation": "The number 1567 contains 4 distinct digits."
+      },
+      {
+        "input": "n = 0",
+        "output": "1",
+        "explanation": "The number 0 has exactly 1 digit."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Logarithmic Calculation",
+        "type": "Optimal Approach",
+        "title": "O(1) Log10 Approach",
+        "tag": "OPTIMAL",
+        "intuition": "For any positive integer n, the number of decimal digits is floor(log10(n)) + 1.",
+        "algorithmSteps": [
+          "1. If n == 0, return 1.",
+          "2. Take absolute value of n.",
+          "3. Return floor(log10(n)) + 1."
+        ],
+        "timeComplexity": "O(1) — Direct math log function.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <cmath>\nusing namespace std;\n\nclass Solution {\npublic:\n    int countDigits(long long n) {\n        if (n == 0) return 1;\n        return (int)log10(abs(n)) + 1;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.countDigits(1567) << \"\\n\"; // 4\n    cout << sol.countDigits(0) << \"\\n\";    // 1\n    return 0;\n}",
+          "java": "public class Solution {\n    public static int countDigits(long n) {\n        if (n == 0) return 1;\n        return (int)Math.log10(Math.abs(n)) + 1;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(countDigits(1567)); // 4\n        System.out.println(countDigits(0));    // 1\n    }\n}",
+          "python": "import math\n\nclass Solution:\n    def count_digits(self, n: int) -> int:\n        if n == 0:\n            return 1\n        return int(math.log10(abs(n))) + 1\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.count_digits(1567)) # 4\n    print(sol.count_digits(0))    # 1",
+          "typescript": "function countDigits(n: number): number {\n    if (n === 0) return 1;\n    return Math.floor(Math.log10(Math.abs(n))) + 1;\n}\n\nconsole.log(countDigits(1567)); // 4\nconsole.log(countDigits(0));    // 1"
+        }
+      }
+    ]
+  },
+  "20032": {
+    "id": 20032,
+    "name": "Prime Testing",
+    "statement": "Given a natural number n, determine whether n is a prime number. A prime number is a number strictly greater than 1 that has no positive divisors other than 1 and itself.",
+    "examples": [
+      {
+        "input": "n = 29",
+        "output": "true",
+        "explanation": "29 has no divisors other than 1 and 29, so it is prime."
+      },
+      {
+        "input": "n = 49",
+        "output": "false",
+        "explanation": "49 is divisible by 7 (7 * 7 = 49), so it is composite."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. O(sqrt(N)) Trial Division",
+        "type": "Optimal Approach",
+        "title": "Optimized 6k ± 1 Trial Division",
+        "tag": "OPTIMAL",
+        "intuition": "All primes greater than 3 can be expressed in the form 6k ± 1. After checking divisibility by 2 and 3, check factors of form (6k ± 1) up to sqrt(n).",
+        "algorithmSteps": [
+          "1. If n <= 1, return false. If n <= 3, return true.",
+          "2. If n % 2 == 0 or n % 3 == 0, return false.",
+          "3. For i = 5; i * i <= n; i += 6: check if n % i == 0 or n % (i + 2) == 0; return false if true.",
+          "4. Return true."
+        ],
+        "timeComplexity": "O(sqrt(N)) — At most sqrt(N)/3 trial divisions.",
+        "spaceComplexity": "O(1) — In-place.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isPrime(long long n) {\n        if (n <= 1) return false;\n        if (n <= 3) return true;\n        if (n % 2 == 0 || n % 3 == 0) return false;\n        for (long long i = 5; i * i <= n; i += 6) {\n            if (n % i == 0 || n % (i + 2) == 0) return false;\n        }\n        return true;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << boolalpha << sol.isPrime(29) << \"\\n\"; // true\n    cout << boolalpha << sol.isPrime(49) << \"\\n\"; // false\n    return 0;\n}",
+          "java": "public class Solution {\n    public static boolean isPrime(long n) {\n        if (n <= 1) return false;\n        if (n <= 3) return true;\n        if (n % 2 == 0 || n % 3 == 0) return false;\n        for (long i = 5; i * i <= n; i += 6) {\n            if (n % i == 0 || n % (i + 2) == 0) return false;\n        }\n        return true;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(isPrime(29)); // true\n        System.out.println(isPrime(49)); // false\n    }\n}",
+          "python": "class Solution:\n    def is_prime(self, n: int) -> bool:\n        if n <= 1:\n            return False\n        if n <= 3:\n            return True\n        if n % 2 == 0 or n % 3 == 0:\n            return False\n        i = 5\n        while i * i <= n:\n            if n % i == 0 or n % (i + 2) == 0:\n                return False\n            i += 6\n        return True\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.is_prime(29)) # True\n    print(sol.is_prime(49)) # False",
+          "typescript": "function isPrime(n: number): boolean {\n    if (n <= 1) return false;\n    if (n <= 3) return true;\n    if (n % 2 === 0 || n % 3 === 0) return false;\n    for (let i = 5; i * i <= n; i += 6) {\n        if (n % i === 0 || n % (i + 2) === 0) return false;\n    }\n    return true;\n}\n\nconsole.log(isPrime(29)); // true\nconsole.log(isPrime(49)); // false"
+        }
+      }
+    ]
+  },
+  "20034": {
+    "id": 20034,
+    "name": "Count Trailing Zeroes in Factorial of a Number",
+    "statement": "Given an integer n, calculate the number of trailing zeroes in n! (factorial of n). Trailing zeroes are created by prime factors 2 and 5. In factorial, factors of 2 are always more abundant than factors of 5, so the count of trailing zeroes equals the number of times 5 divides into n!.",
+    "examples": [
+      {
+        "input": "n = 5",
+        "output": "1",
+        "explanation": "5! = 120, which has exactly 1 trailing zero."
+      },
+      {
+        "input": "n = 28",
+        "output": "6",
+        "explanation": "Count of 5s in 28! = floor(28/5) + floor(28/25) = 5 + 1 = 6."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Legendre's Formula",
+        "type": "Optimal Approach",
+        "title": "Sum of Floor(n / 5^k)",
+        "tag": "OPTIMAL",
+        "intuition": "Legendre's formula computes the power of a prime p in n! as: sum(floor(n / p^k)) for k >= 1. Here p = 5.",
+        "algorithmSteps": [
+          "1. Initialize count = 0.",
+          "2. Divide n by 5, add n/5 to count, and update n = n / 5.",
+          "3. Repeat until n becomes 0.",
+          "4. Return count."
+        ],
+        "timeComplexity": "O(log5(n)) — Divides by 5 in each step.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    int trailingZeroes(int n) {\n        int count = 0;\n        while (n >= 5) {\n            count += n / 5;\n            n /= 5;\n        }\n        return count;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.trailingZeroes(5) << \"\\n\";  // 1\n    cout << sol.trailingZeroes(28) << \"\\n\"; // 6\n    return 0;\n}",
+          "java": "public class Solution {\n    public static int trailingZeroes(int n) {\n        int count = 0;\n        while (n >= 5) {\n            count += n / 5;\n            n /= 5;\n        }\n        return count;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(trailingZeroes(5));  // 1\n        System.out.println(trailingZeroes(28)); // 6\n    }\n}",
+          "python": "class Solution:\n    def trailing_zeroes(self, n: int) -> int:\n        count = 0\n        while n >= 5:\n            count += n // 5\n            n //= 5\n        return count\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.trailing_zeroes(5))  # 1\n    print(sol.trailing_zeroes(28)) # 6",
+          "typescript": "function trailingZeroes(n: number): number {\n    let count = 0;\n    while (n >= 5) {\n        count += Math.floor(n / 5);\n        n = Math.floor(n / 5);\n    }\n    return count;\n}\n\nconsole.log(trailingZeroes(5));  // 1\nconsole.log(trailingZeroes(28)); // 6"
+        }
+      }
+    ]
+  },
+  "20035": {
+    "id": 20035,
+    "name": "Print All Prime Factors of a Given Number",
+    "statement": "Given an integer n, find and return all prime factors of n in ascending order. If a prime factor divides n multiple times, include it that many times.",
+    "examples": [
+      {
+        "input": "n = 100",
+        "output": "[2, 2, 5, 5]",
+        "explanation": "Prime factorization of 100 = 2 * 2 * 5 * 5."
+      },
+      {
+        "input": "n = 315",
+        "output": "[3, 3, 5, 7]",
+        "explanation": "Prime factorization of 315 = 3 * 3 * 5 * 7."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. O(sqrt(N)) Prime Factorization",
+        "type": "Optimal Approach",
+        "title": "Trial Division up to sqrt(N)",
+        "tag": "OPTIMAL",
+        "intuition": "Extract all factors of 2. Then check odd numbers from 3 up to sqrt(n). If n remains > 2 at the end, it must be prime.",
+        "algorithmSteps": [
+          "1. While n % 2 == 0, append 2 and divide n by 2.",
+          "2. For odd i = 3; i * i <= n; i += 2: while n % i == 0, append i and divide n by i.",
+          "3. If remaining n > 2, append n.",
+          "4. Return the list of factors."
+        ],
+        "timeComplexity": "O(sqrt(N)) — Loops up to sqrt(N).",
+        "spaceComplexity": "O(log(N)) — For storing factors.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> primeFactors(int n) {\n        vector<int> factors;\n        while (n % 2 == 0) {\n            factors.push_back(2);\n            n /= 2;\n        }\n        for (int i = 3; i * i <= n; i += 2) {\n            while (n % i == 0) {\n                factors.push_back(i);\n                n /= i;\n            }\n        }\n        if (n > 2) factors.push_back(n);\n        return factors;\n    }\n};\n\nint main() {\n    Solution sol;\n    auto res = sol.primeFactors(100);\n    for (int x : res) cout << x << \" \";\n    cout << \"\\n\"; // 2 2 5 5\n    return 0;\n}",
+          "java": "import java.util.*;\n\npublic class Solution {\n    public static List<Integer> primeFactors(int n) {\n        List<Integer> factors = new ArrayList<>();\n        while (n % 2 == 0) {\n            factors.add(2);\n            n /= 2;\n        }\n        for (int i = 3; i * i <= n; i += 2) {\n            while (n % i == 0) {\n                factors.add(i);\n                n /= i;\n            }\n        }\n        if (n > 2) factors.add(n);\n        return factors;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(primeFactors(100)); // [2, 2, 5, 5]\n    }\n}",
+          "python": "class Solution:\n    def prime_factors(self, n: int) -> list[int]:\n        factors = []\n        while n % 2 == 0:\n            factors.append(2)\n            n //= 2\n        i = 3\n        while i * i <= n:\n            while n % i == 0:\n                factors.append(i)\n                n //= i\n            i += 2\n        if n > 2:\n            factors.append(n)\n        return factors\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.prime_factors(100)) # [2, 2, 5, 5]",
+          "typescript": "function primeFactors(n: number): number[] {\n    const factors: number[] = [];\n    while (n % 2 === 0) {\n        factors.push(2);\n        n = Math.floor(n / 2);\n    }\n    for (let i = 3; i * i <= n; i += 2) {\n        while (n % i === 0) {\n            factors.push(i);\n            n = Math.floor(n / i);\n        }\n    }\n    if (n > 2) factors.push(n);\n    return factors;\n}\n\nconsole.log(primeFactors(100)); // [2, 2, 5, 5]"
+        }
+      }
+    ]
+  },
+  "20036": {
+    "id": 20036,
+    "name": "Find All Divisors of a Natural Number",
+    "statement": "Given a natural number n, find all positive divisors of n and return them sorted in ascending order.",
+    "examples": [
+      {
+        "input": "n = 20",
+        "output": "[1, 2, 4, 5, 10, 20]",
+        "explanation": "The numbers that divide 20 without remainder are 1, 2, 4, 5, 10, 20."
+      },
+      {
+        "input": "n = 36",
+        "output": "[1, 2, 3, 4, 6, 9, 12, 18, 36]",
+        "explanation": "All positive divisors of 36 in ascending order."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. O(sqrt(N)) Divisor Pairing",
+        "type": "Optimal Approach",
+        "title": "Symmetric Divisor Pairing",
+        "tag": "OPTIMAL",
+        "intuition": "Divisors always appear in pairs: if i divides n, then n / i also divides n. Iterating up to sqrt(n) yields all divisors.",
+        "algorithmSteps": [
+          "1. Loop i from 1 to sqrt(n).",
+          "2. If n % i == 0, add i, and if i != n / i, also add n / i.",
+          "3. Sort the collected divisors and return."
+        ],
+        "timeComplexity": "O(sqrt(N) + D log D) — where D is the number of divisors.",
+        "spaceComplexity": "O(D) — Storage for divisors.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> allDivisors(int n) {\n        vector<int> divisors;\n        for (int i = 1; i * i <= n; i++) {\n            if (n % i == 0) {\n                divisors.push_back(i);\n                if (i * i != n) divisors.push_back(n / i);\n            }\n        }\n        sort(divisors.begin(), divisors.end());\n        return divisors;\n    }\n};\n\nint main() {\n    Solution sol;\n    auto res = sol.allDivisors(20);\n    for (int x : res) cout << x << \" \";\n    cout << \"\\n\"; // 1 2 4 5 10 20\n    return 0;\n}",
+          "java": "import java.util.*;\n\npublic class Solution {\n    public static List<Integer> allDivisors(int n) {\n        List<Integer> divisors = new ArrayList<>();\n        for (int i = 1; i * i <= n; i++) {\n            if (n % i == 0) {\n                divisors.add(i);\n                if (i * i != n) divisors.add(n / i);\n            }\n        }\n        Collections.sort(divisors);\n        return divisors;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(allDivisors(20)); // [1, 2, 4, 5, 10, 20]\n    }\n}",
+          "python": "class Solution:\n    def all_divisors(self, n: int) -> list[int]:\n        divisors = []\n        i = 1\n        while i * i <= n:\n            if n % i == 0:\n                divisors.append(i)\n                if i * i != n:\n                    divisors.append(n // i)\n            i += 1\n        divisors.sort()\n        return divisors\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.all_divisors(20)) # [1, 2, 4, 5, 10, 20]",
+          "typescript": "function allDivisors(n: number): number[] {\n    const divisors: number[] = [];\n    for (let i = 1; i * i <= n; i++) {\n        if (n % i === 0) {\n            divisors.push(i);\n            if (i * i !== n) divisors.push(Math.floor(n / i));\n        }\n    }\n    divisors.sort((a, b) => a - b);\n    return divisors;\n}\n\nconsole.log(allDivisors(20)); // [1, 2, 4, 5, 10, 20]"
+        }
+      }
+    ]
+  },
+  "20037": {
+    "id": 20037,
+    "name": "Print Butterfly Star Pattern",
+    "statement": "Given an integer n, print a butterfly star pattern of 2*n rows. In each row, stars appear on both wing edges, with spaces in the middle.",
+    "examples": [
+      {
+        "input": "n = 3",
+        "output": "*    *\\n**  **\\n******\\n******\\n**  **\\n*    *",
+        "explanation": "Top half expands wings outward; bottom half contracts wings."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Wing Expansion & Contraction",
+        "type": "Optimal Approach",
+        "title": "Stars + Spaces + Stars Symmetrical Pattern",
+        "tag": "OPTIMAL",
+        "intuition": "Row i has i stars, 2*(n-i) spaces, followed by i stars. Bottom half reverses this.",
+        "algorithmSteps": [
+          "1. Loop i from 1 to n: print i stars, 2*(n-i) spaces, i stars.",
+          "2. Loop i from n down to 1: print i stars, 2*(n-i) spaces, i stars."
+        ],
+        "timeComplexity": "O(n^2) — Total characters printed.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nvoid printButterfly(int n) {\n    for (int i = 1; i <= n; i++) {\n        for (int j = 1; j <= i; j++) cout << \"*\";\n        for (int s = 0; s < 2 * (n - i); s++) cout << \" \";\n        for (int j = 1; j <= i; j++) cout << \"*\";\n        cout << \"\\n\";\n    }\n    for (int i = n; i >= 1; i--) {\n        for (int j = 1; j <= i; j++) cout << \"*\";\n        for (int s = 0; s < 2 * (n - i); s++) cout << \" \";\n        for (int j = 1; j <= i; j++) cout << \"*\";\n        cout << \"\\n\";\n    }\n}\n\nint main() {\n    printButterfly(3);\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void printButterfly(int n) {\n        for (int i = 1; i <= n; i++) {\n            for (int j = 1; j <= i; j++) System.out.print(\"*\");\n            for (int s = 0; s < 2 * (n - i); s++) System.out.print(\" \");\n            for (int j = 1; j <= i; j++) System.out.print(\"*\");\n            System.out.println();\n        }\n        for (int i = n; i >= 1; i--) {\n            for (int j = 1; j <= i; j++) System.out.print(\"*\");\n            for (int s = 0; s < 2 * (n - i); s++) System.out.print(\" \");\n            for (int j = 1; j <= i; j++) System.out.print(\"*\");\n            System.out.println();\n        }\n    }\n\n    public static void main(String[] args) {\n        printButterfly(3);\n    }\n}",
+          "python": "def print_butterfly(n: int) -> None:\n    for i in range(1, n + 1):\n        print(\"*\" * i + \" \" * (2 * (n - i)) + \"*\" * i)\n    for i in range(n, 0, -1):\n        print(\"*\" * i + \" \" * (2 * (n - i)) + \"*\" * i)\n\nif __name__ == \"__main__\":\n    print_butterfly(3)",
+          "typescript": "function printButterfly(n: number): void {\n    for (let i = 1; i <= n; i++) {\n        console.log(\"*\".repeat(i) + \" \".repeat(2 * (n - i)) + \"*\".repeat(i));\n    }\n    for (let i = n; i >= 1; i--) {\n        console.log(\"*\".repeat(i) + \" \".repeat(2 * (n - i)) + \"*\".repeat(i));\n    }\n}\n\nprintButterfly(3);"
+        }
+      }
+    ]
+  },
+  "20039": {
+    "id": 20039,
+    "name": "Tower of Hanoi",
+    "statement": "The Tower of Hanoi is a classic mathematical puzzle consisting of 3 rods (from, to, aux) and n disks of distinct sizes. Initially all disks are stacked on the 'from' rod in decreasing size order. Transfer all n disks from the 'from' rod to the 'to' rod using the 'aux' rod such that only 1 disk is moved at a time and no disk may ever be placed on top of a smaller disk. Return total moves (2^n - 1).",
+    "examples": [
+      {
+        "input": "n = 3, from = 1, to = 3, aux = 2",
+        "output": "Total moves: 7",
+        "explanation": "Moves: move disk 1 from 1 to 3, 2 from 1 to 2, 1 from 3 to 2, 3 from 1 to 3, 1 from 2 to 1, 2 from 2 to 3, 1 from 1 to 3. Total 2^3 - 1 = 7."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Divide & Conquer Recursion",
+        "type": "Optimal Approach",
+        "title": "3-Step Recursive Strategy",
+        "tag": "OPTIMAL",
+        "intuition": "1. Move top n-1 disks from 'from' to 'aux'. 2. Move n-th disk from 'from' to 'to'. 3. Move n-1 disks from 'aux' to 'to'.",
+        "algorithmSteps": [
+          "1. If n == 0, return 0.",
+          "2. moves = solve(n - 1, from, aux, to).",
+          "3. Print/record move from rod to to rod; moves++.",
+          "4. moves += solve(n - 1, aux, to, from).",
+          "5. Return moves."
+        ],
+        "timeComplexity": "O(2^N) — Exactly 2^N - 1 moves.",
+        "spaceComplexity": "O(N) — Call stack depth of N.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long toh(int n, int from, int to, int aux) {\n        if (n == 0) return 0;\n        long long moves = toh(n - 1, from, aux, to);\n        moves++; // move disk n from -> to\n        moves += toh(n - 1, aux, to, from);\n        return moves;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << \"Total moves for 3 disks: \" << sol.toh(3, 1, 3, 2) << \"\\n\"; // 7\n    return 0;\n}",
+          "java": "public class Solution {\n    public static long toh(int n, int from, int to, int aux) {\n        if (n == 0) return 0;\n        long moves = toh(n - 1, from, aux, to);\n        moves++;\n        moves += toh(n - 1, aux, to, from);\n        return moves;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(\"Total moves: \" + toh(3, 1, 3, 2)); // 7\n    }\n}",
+          "python": "class Solution:\n    def toh(self, n: int, frm: int, to: int, aux: int) -> int:\n        if n == 0:\n            return 0\n        moves = self.toh(n - 1, frm, aux, to)\n        moves += 1\n        moves += self.toh(n - 1, aux, to, frm)\n        return moves\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Total moves:\", sol.toh(3, 1, 3, 2)) # 7",
+          "typescript": "function toh(n: number, from: number, to: number, aux: number): number {\n    if (n === 0) return 0;\n    let moves = toh(n - 1, from, aux, to);\n    moves++;\n    moves += toh(n - 1, aux, to, from);\n    return moves;\n}\n\nconsole.log(\"Total moves:\", toh(3, 1, 3, 2)); // 7"
+        }
+      }
+    ]
+  },
+  "20040": {
+    "id": 20040,
+    "name": "Count Ways to Place Non-Attacking Knights on an n x n Chessboard",
+    "statement": "Given an integer n, calculate the total number of ways to place two knights on an n x n chessboard such that they do not attack each other. Knights attack each other in an L-shape (2 squares in one direction and 1 in orthogonal direction).",
+    "examples": [
+      {
+        "input": "n = 3",
+        "output": "28",
+        "explanation": "Total ways to place 2 knights on 3x3 is C(9, 2) = 36. Number of attacking positions is 8. Non-attacking = 36 - 8 = 28."
+      },
+      {
+        "input": "n = 4",
+        "output": "96",
+        "explanation": "Total positions C(16, 2) = 120. Attacking knight pairs = 24. 120 - 24 = 96."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Combinatorial Closed Form",
+        "type": "Optimal Approach",
+        "title": "Formula: Total Pairs - 4 * (n - 1) * (n - 2)",
+        "tag": "OPTIMAL",
+        "intuition": "Total ways to place 2 knights on n^2 squares is C(n^2, 2) = n^2 * (n^2 - 1) / 2. Two knights attack each other inside every 2x3 and 3x2 block (2 attacking pairs per block). Number of 2x3 and 3x2 blocks is 2 * (n - 1) * (n - 2), so total attacking pairs is 4 * (n - 1) * (n - 2).",
+        "algorithmSteps": [
+          "1. Total pairs = n^2 * (n^2 - 1) / 2.",
+          "2. Attacking pairs = 4 * (n - 1) * (n - 2).",
+          "3. Return total pairs - attacking pairs."
+        ],
+        "timeComplexity": "O(1) — Direct arithmetic formula.",
+        "spaceComplexity": "O(1) — In-place.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    long long nonAttackingKnights(long long n) {\n        long long total = (n * n * (n * n - 1)) / 2;\n        long long attacking = 4 * (n - 1) * (n - 2);\n        return total - attacking;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.nonAttackingKnights(3) << \"\\n\"; // 28\n    cout << sol.nonAttackingKnights(4) << \"\\n\"; // 96\n    return 0;\n}",
+          "java": "public class Solution {\n    public static long nonAttackingKnights(long n) {\n        long total = (n * n * (n * n - 1)) / 2;\n        long attacking = 4 * (n - 1) * (n - 2);\n        return total - attacking;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(nonAttackingKnights(3)); // 28\n        System.out.println(nonAttackingKnights(4)); // 96\n    }\n}",
+          "python": "class Solution:\n    def non_attacking_knights(self, n: int) -> int:\n        total = (n * n * (n * n - 1)) // 2\n        attacking = 4 * (n - 1) * (n - 2)\n        return total - attacking\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.non_attacking_knights(3)) # 28\n    print(sol.non_attacking_knights(4)) # 96",
+          "typescript": "function nonAttackingKnights(n: number): number {\n    const total = Math.floor((n * n * (n * n - 1)) / 2);\n    const attacking = 4 * (n - 1) * (n - 2);\n    return total - attacking;\n}\n\nconsole.log(nonAttackingKnights(3)); // 28\nconsole.log(nonAttackingKnights(4)); // 96"
+        }
+      }
+    ]
+  },
+  "20041": {
+    "id": 20041,
+    "name": "Josephus Problem",
+    "statement": "There are n people standing in a circle numbered 1 to n. Starting with person 1, counting proceeds around the circle. In each step, the k-th person is eliminated, and counting resumes from the next person. The process repeats until only one survivor remains. Find the 1-based index of the survivor.",
+    "examples": [
+      {
+        "input": "n = 5, k = 2",
+        "output": "3",
+        "explanation": "Order of elimination: 2, 4, 1, 5. Person 3 survives."
+      },
+      {
+        "input": "n = 7, k = 3",
+        "output": "4",
+        "explanation": "Order of elimination: 3, 6, 2, 7, 5, 1. Person 4 survives."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. O(N) Recurrence Relation",
+        "type": "Optimal Approach",
+        "title": "J(n, k) = (J(n - 1, k) + k) % n",
+        "tag": "OPTIMAL",
+        "intuition": "After eliminating the first person, the remaining circle has n-1 people. The index shifts by k. In 0-based indexing: J(1, k) = 0, J(n, k) = (J(n-1, k) + k) % n. Add 1 for 1-based result.",
+        "algorithmSteps": [
+          "1. Initialize survivor = 0 (for n = 1).",
+          "2. Loop i from 2 to n: survivor = (survivor + k) % i.",
+          "3. Return survivor + 1 (1-based index)."
+        ],
+        "timeComplexity": "O(N) — Linear loop.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\nusing namespace std;\n\nclass Solution {\npublic:\n    int josephus(int n, int k) {\n        int survivor = 0; // 0-based for n=1\n        for (int i = 2; i <= n; i++) {\n            survivor = (survivor + k) % i;\n        }\n        return survivor + 1; // Convert to 1-based\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.josephus(5, 2) << \"\\n\"; // 3\n    cout << sol.josephus(7, 3) << \"\\n\"; // 4\n    return 0;\n}",
+          "java": "public class Solution {\n    public static int josephus(int n, int k) {\n        int survivor = 0;\n        for (int i = 2; i <= n; i++) {\n            survivor = (survivor + k) % i;\n        }\n        return survivor + 1;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(josephus(5, 2)); // 3\n        System.out.println(josephus(7, 3)); // 4\n    }\n}",
+          "python": "class Solution:\n    def josephus(self, n: int, k: int) -> int:\n        survivor = 0\n        for i in range(2, n + 1):\n            survivor = (survivor + k) % i\n        return survivor + 1\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.josephus(5, 2)) # 3\n    print(sol.josephus(7, 3)) # 4",
+          "typescript": "function josephus(n: number, k: number): number {\n    let survivor = 0;\n    for (let i = 2; i <= n; i++) {\n        survivor = (survivor + k) % i;\n    }\n    return survivor + 1;\n}\n\nconsole.log(josephus(5, 2)); // 3\nconsole.log(josephus(7, 3)); // 4"
+        }
+      }
+    ]
+  },
+  "20042": {
+    "id": 20042,
+    "name": "Two Water Jug Puzzle",
+    "statement": "You are given two jugs of capacity m and n liters. There is an infinite water supply. Determine the minimum number of operations required to measure exactly d liters of water using these two jugs. If it is impossible, return -1. In each step, you can: fill a jug, empty a jug, or pour water from one jug into another until either the source is empty or the destination is full.",
+    "examples": [
+      {
+        "input": "m = 3, n = 5, d = 4",
+        "output": "6",
+        "explanation": "Fill 5L jug, pour into 3L jug (leaving 2L in 5L jug), empty 3L, pour 2L into 3L jug, fill 5L jug, pour 1L into 3L jug -> exactly 4L remains in 5L jug."
+      },
+      {
+        "input": "m = 2, n = 6, d = 5",
+        "output": "-1",
+        "explanation": "gcd(2, 6) = 2. Since 5 is not divisible by 2, it is impossible to measure 5L."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Bezout's Identity & BFS Simulation",
+        "type": "Optimal Approach",
+        "title": "Number Theoretic GCD and Pouring Simulation",
+        "tag": "OPTIMAL",
+        "intuition": "According to Bezout's identity, d liters can be measured if and only if d <= max(m, n) and d is divisible by gcd(m, n). Simulate pouring from m to n and n to m, taking the minimum steps.",
+        "algorithmSteps": [
+          "1. If d > max(m, n) or d % gcd(m, n) != 0, return -1.",
+          "2. Simulate pouring from jug 1 to jug 2 until d liters is measured.",
+          "3. Simulate pouring from jug 2 to jug 1 until d liters is measured.",
+          "4. Return min(steps1, steps2)."
+        ],
+        "timeComplexity": "O(m + n) — Linear bounded by jug capacities.",
+        "spaceComplexity": "O(1) — Constant space.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <algorithm>\n#include <numeric>\nusing namespace std;\n\nclass Solution {\n    int pour(int fromCap, int toCap, int d) {\n        int from = fromCap;\n        int to = 0;\n        int step = 1;\n        while (from != d && to != d) {\n            int temp = min(from, toCap - to);\n            to += temp;\n            from -= temp;\n            step++;\n            if (from == d || to == d) break;\n            if (from == 0) { from = fromCap; step++; }\n            if (to == toCap) { to = 0; step++; }\n        }\n        return step;\n    }\npublic:\n    int minSteps(int m, int n, int d) {\n        if (m > n) swap(m, n);\n        if (d > n) return -1;\n        if (d % std::gcd(m, n) != 0) return -1;\n        return min(pour(n, m, d), pour(m, n, d));\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.minSteps(3, 5, 4) << \"\\n\"; // 6\n    cout << sol.minSteps(2, 6, 5) << \"\\n\"; // -1\n    return 0;\n}",
+          "java": "public class Solution {\n    private static int gcd(int a, int b) {\n        return b == 0 ? a : gcd(b, a % b);\n    }\n\n    private static int pour(int fromCap, int toCap, int d) {\n        int from = fromCap;\n        int to = 0;\n        int step = 1;\n        while (from != d && to != d) {\n            int temp = Math.min(from, toCap - to);\n            to += temp;\n            from -= temp;\n            step++;\n            if (from == d || to == d) break;\n            if (from == 0) { from = fromCap; step++; }\n            if (to == toCap) { to = 0; step++; }\n        }\n        return step;\n    }\n\n    public static int minSteps(int m, int n, int d) {\n        if (m > n) { int t = m; m = n; n = t; }\n        if (d > n) return -1;\n        if (d % gcd(m, n) != 0) return -1;\n        return Math.min(pour(n, m, d), pour(m, n, d));\n    }\n\n    public static void main(String[] args) {\n        System.out.println(minSteps(3, 5, 4)); // 6\n        System.out.println(minSteps(2, 6, 5)); // -1\n    }\n}",
+          "python": "import math\n\nclass Solution:\n    def pour(self, from_cap: int, to_cap: int, d: int) -> int:\n        frm = from_cap\n        to = 0\n        step = 1\n        while frm != d and to != d:\n            temp = min(frm, to_cap - to)\n            to += temp\n            frm -= temp\n            step += 1\n            if frm == d or to == d:\n                break\n            if frm == 0:\n                frm = from_cap\n                step += 1\n            if to == to_cap:\n                to = 0\n                step += 1\n        return step\n\n    def min_steps(self, m: int, n: int, d: int) -> int:\n        if m > n:\n            m, n = n, m\n        if d > n or d % math.gcd(m, n) != 0:\n            return -1\n        return min(self.pour(n, m, d), self.pour(m, n, d))\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.min_steps(3, 5, 4)) # 6\n    print(sol.min_steps(2, 6, 5)) # -1",
+          "typescript": "function gcd(a: number, b: number): number {\n    return b === 0 ? a : gcd(b, a % b);\n}\n\nfunction pour(fromCap: number, toCap: number, d: number): number {\n    let from = fromCap;\n    let to = 0;\n    let step = 1;\n    while (from !== d && to !== d) {\n        const temp = Math.min(from, toCap - to);\n        to += temp;\n        from -= temp;\n        step++;\n        if (from === d || to === d) break;\n        if (from === 0) { from = fromCap; step++; }\n        if (to === toCap) { to = 0; step++; }\n    }\n    return step;\n}\n\nfunction minSteps(m: number, n: number, d: number): number {\n    if (m > n) [m, n] = [n, m];\n    if (d > n || d % gcd(m, n) !== 0) return -1;\n    return Math.min(pour(n, m, d), pour(m, n, d));\n}\n\nconsole.log(minSteps(3, 5, 4)); // 6\nconsole.log(minSteps(2, 6, 5)); // -1"
+        }
+      }
+    ]
+  },
+  "20044": {
+    "id": 20044,
+    "name": "Introduction to Strings",
+    "statement": "A String is a sequence of characters stored in contiguous memory locations, typically terminated by a null character '\\0' in C/C++ or managed as an immutable UTF-16 object in Java/Python/JS. Master string representations, dynamic resizing, immutability, concatenation performance, and common operations.",
+    "examples": [
+      {
+        "input": "s = \"GeeksforGeeks\"",
+        "output": "Length: 13, First: 'G', Last: 's'",
+        "explanation": "Inspects string character length and boundary indices."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Basic String Traversal",
+        "type": "Optimal Approach",
+        "title": "Sequential Traversal & Operations",
+        "tag": "OPTIMAL",
+        "intuition": "Strings can be indexed in O(1) time and traversed sequentially in O(N) time.",
+        "algorithmSteps": [
+          "1. Read characters sequentially from index 0 to length - 1.",
+          "2. Demonstrate character count, access, and traversal."
+        ],
+        "timeComplexity": "O(N) — Linear scan.",
+        "spaceComplexity": "O(1) — In-place.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"GeeksforGeeks\";\n    cout << \"Length: \" << s.length() << \"\\n\";\n    cout << \"First: \" << s.front() << \", Last: \" << s.back() << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    public static void main(String[] args) {\n        String s = \"GeeksforGeeks\";\n        System.out.println(\"Length: \" + s.length());\n        System.out.println(\"First: \" + s.charAt(0) + \", Last: \" + s.charAt(s.length() - 1));\n    }\n}",
+          "python": "s = \"GeeksforGeeks\"\nprint(\"Length:\", len(s))\nprint(f\"First: {s[0]}, Last: {s[-1]}\")",
+          "typescript": "const s = \"GeeksforGeeks\";\nconsole.log(\"Length:\", s.length);\nconsole.log(`First: ${s[0]}, Last: ${s[s.length - 1]}`);"
+        }
+      }
+    ]
+  },
+  "20056": {
+    "id": 20056,
+    "name": "Check if Two Strings are Same or Not",
+    "statement": "Given two strings s1 and s2, determine whether they are identical character by character and have equal length.",
+    "examples": [
+      {
+        "input": "s1 = \"hello\", s2 = \"hello\"",
+        "output": "true",
+        "explanation": "Both strings have identical length and characters at every index."
+      },
+      {
+        "input": "s1 = \"hello\", s2 = \"world\"",
+        "output": "false",
+        "explanation": "Strings differ at index 0 ('h' != 'w')."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Linear Equality Scan",
+        "type": "Optimal Approach",
+        "title": "Early Exit Character Comparison",
+        "tag": "OPTIMAL",
+        "intuition": "If lengths differ, return false immediately. Otherwise compare corresponding characters; stop on first mismatch.",
+        "algorithmSteps": [
+          "1. If s1.length != s2.length, return false.",
+          "2. For i = 0 to s1.length - 1: if s1[i] != s2[i], return false.",
+          "3. Return true."
+        ],
+        "timeComplexity": "O(min(|s1|, |s2|)) — Linear scan with early exit.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool areSame(const string& s1, const string& s2) {\n        if (s1.length() != s2.length()) return false;\n        return s1 == s2;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << boolalpha << sol.areSame(\"hello\", \"hello\") << \"\\n\"; // true\n    cout << boolalpha << sol.areSame(\"hello\", \"world\") << \"\\n\"; // false\n    return 0;\n}",
+          "java": "public class Solution {\n    public static boolean areSame(String s1, String s2) {\n        return s1.equals(s2);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(areSame(\"hello\", \"hello\")); // true\n        System.out.println(areSame(\"hello\", \"world\")); // false\n    }\n}",
+          "python": "class Solution:\n    def are_same(self, s1: str, s2: str) -> bool:\n        return s1 == s2\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.are_same(\"hello\", \"hello\")) # True\n    print(sol.are_same(\"hello\", \"world\")) # False",
+          "typescript": "function areSame(s1: string, s2: string): boolean {\n    return s1 === s2;\n}\n\nconsole.log(areSame(\"hello\", \"hello\")); // true\nconsole.log(areSame(\"hello\", \"world\")); // false"
+        }
+      }
+    ]
+  },
+  "20057": {
+    "id": 20057,
+    "name": "Palindrome String",
+    "statement": "Given a string s, determine if it is a palindrome. A string is a palindrome if it reads the same forward and backward.",
+    "examples": [
+      {
+        "input": "s = \"racecar\"",
+        "output": "true",
+        "explanation": "\"racecar\" reversed is still \"racecar\"."
+      },
+      {
+        "input": "s = \"algorithm\"",
+        "output": "false",
+        "explanation": "Reversed string is \"mhtirogla\" which does not equal \"algorithm\"."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Two-Pointer Inward Scan",
+        "type": "Optimal Approach",
+        "title": "Two Pointers Left and Right",
+        "tag": "OPTIMAL",
+        "intuition": "Place one pointer at index 0 and another at length - 1. Compare characters while moving towards center.",
+        "algorithmSteps": [
+          "1. Set left = 0, right = s.length - 1.",
+          "2. While left < right: if s[left] != s[right] return false; left++; right--.",
+          "3. Return true."
+        ],
+        "timeComplexity": "O(N) — Scans half the string at most.",
+        "spaceComplexity": "O(1) — Strictly in-place.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isPalindrome(const string& s) {\n        int l = 0, r = s.length() - 1;\n        while (l < r) {\n            if (s[l] != s[r]) return false;\n            l++;\n            r--;\n        }\n        return true;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << boolalpha << sol.isPalindrome(\"racecar\") << \"\\n\"; // true\n    cout << boolalpha << sol.isPalindrome(\"algorithm\") << \"\\n\"; // false\n    return 0;\n}",
+          "java": "public class Solution {\n    public static boolean isPalindrome(String s) {\n        int l = 0, r = s.length() - 1;\n        while (l < r) {\n            if (s.charAt(l) != s.charAt(r)) return false;\n            l++;\n            r--;\n        }\n        return true;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(isPalindrome(\"racecar\")); // true\n        System.out.println(isPalindrome(\"algorithm\")); // false\n    }\n}",
+          "python": "class Solution:\n    def is_palindrome(self, s: str) -> bool:\n        return s == s[::-1]\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.is_palindrome(\"racecar\"))   # True\n    print(sol.is_palindrome(\"algorithm\")) # False",
+          "typescript": "function isPalindrome(s: string): boolean {\n    let l = 0, r = s.length - 1;\n    while (l < r) {\n        if (s[l] !== s[r]) return false;\n        l++;\n        r--;\n    }\n    return true;\n}\n\nconsole.log(isPalindrome(\"racecar\")); // true\nconsole.log(isPalindrome(\"algorithm\")); // false"
+        }
+      }
+    ]
+  },
+  "20058": {
+    "id": 20058,
+    "name": "Toggle Case of String Characters",
+    "statement": "Given a string s, toggle the case of each alphabetic character: convert lowercase letters to uppercase, and uppercase letters to lowercase. Leave non-alphabetic characters unchanged.",
+    "examples": [
+      {
+        "input": "s = \"GeeksForGeeks\"",
+        "output": "\"gEEKSfORgEEKS\"",
+        "explanation": "Uppercase G, F, G become g, f, g; lowercase e, k, s, o, r become E, K, S, O, R."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Character Bitwise / Function Toggle",
+        "type": "Optimal Approach",
+        "title": "In-Place Character Transformation",
+        "tag": "OPTIMAL",
+        "intuition": "In ASCII, uppercase and lowercase letters differ by 32 (the 5th bit). XOR with 32 toggles the case, or use standard isupper/tolower functions.",
+        "algorithmSteps": [
+          "1. Iterate through string index i = 0 to length - 1.",
+          "2. If isupper(s[i]), convert to tolower; if islower(s[i]), convert to toupper.",
+          "3. Return modified string."
+        ],
+        "timeComplexity": "O(N) — Single pass.",
+        "spaceComplexity": "O(1) in-place (or O(N) in immutable languages).",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nclass Solution {\npublic:\n    string toggleCase(string s) {\n        for (char& c : s) {\n            if (isupper(c)) c = tolower(c);\n            else if (islower(c)) c = toupper(c);\n        }\n        return s;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.toggleCase(\"GeeksForGeeks\") << \"\\n\"; // gEEKSfORgEEKS\n    return 0;\n}",
+          "java": "public class Solution {\n    public static String toggleCase(String s) {\n        char[] chars = s.toCharArray();\n        for (int i = 0; i < chars.length; i++) {\n            char c = chars[i];\n            if (Character.isUpperCase(c)) chars[i] = Character.toLowerCase(c);\n            else if (Character.isLowerCase(c)) chars[i] = Character.toUpperCase(c);\n        }\n        return new String(chars);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(toggleCase(\"GeeksForGeeks\"));\n    }\n}",
+          "python": "class Solution:\n    def toggle_case(self, s: str) -> str:\n        return s.swapcase()\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.toggle_case(\"GeeksForGeeks\")) # gEEKSfORgEEKS",
+          "typescript": "function toggleCase(s: string): string {\n    return s.split('').map(c => {\n        if (c >= 'A' && c <= 'Z') return c.toLowerCase();\n        if (c >= 'a' && c <= 'z') return c.toUpperCase();\n        return c;\n    }).join('');\n}\n\nconsole.log(toggleCase(\"GeeksForGeeks\"));"
+        }
+      }
+    ]
+  },
+  "20059": {
+    "id": 20059,
+    "name": "Remove All Occurrences of a Character in a String",
+    "statement": "Given a string s and a character c, remove all occurrences of c from s and return the resulting string.",
+    "examples": [
+      {
+        "input": "s = \"geeksforgeeks\", c = 'e'",
+        "output": "\"gksforgks\"",
+        "explanation": "All 4 occurrences of 'e' are removed."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Two-Pointer In-Place Filter",
+        "type": "Optimal Approach",
+        "title": "Two Pointers Overwrite",
+        "tag": "OPTIMAL",
+        "intuition": "Maintain a write pointer. Copy characters from read pointer to write pointer only when s[read] != c.",
+        "algorithmSteps": [
+          "1. Initialize writeIndex = 0.",
+          "2. For each readIndex: if s[readIndex] != c, s[writeIndex++] = s[readIndex].",
+          "3. Resize string to writeIndex and return."
+        ],
+        "timeComplexity": "O(N) — Single pass.",
+        "spaceComplexity": "O(1) in-place.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Solution {\npublic:\n    string removeChar(string s, char c) {\n        int w = 0;\n        for (int r = 0; r < (int)s.length(); r++) {\n            if (s[r] != c) s[w++] = s[r];\n        }\n        s.resize(w);\n        return s;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.removeChar(\"geeksforgeeks\", 'e') << \"\\n\"; // gksforgks\n    return 0;\n}",
+          "java": "public class Solution {\n    public static String removeChar(String s, char c) {\n        StringBuilder sb = new StringBuilder();\n        for (int i = 0; i < s.length(); i++) {\n            if (s.charAt(i) != c) sb.append(s.charAt(i));\n        }\n        return sb.toString();\n    }\n\n    public static void main(String[] args) {\n        System.out.println(removeChar(\"geeksforgeeks\", 'e')); // gksforgks\n    }\n}",
+          "python": "class Solution:\n    def remove_char(self, s: str, c: str) -> str:\n        return s.replace(c, \"\")\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.remove_char(\"geeksforgeeks\", \"e\")) # gksforgks",
+          "typescript": "function removeChar(s: string, c: string): string {\n    return s.split(c).join('');\n}\n\nconsole.log(removeChar(\"geeksforgeeks\", 'e')); // gksforgks"
+        }
+      }
+    ]
+  },
+  "20060": {
+    "id": 20060,
+    "name": "Remove Spaces from a Given String",
+    "statement": "Given a string s, remove all whitespace characters (' ') from it and return the modified string.",
+    "examples": [
+      {
+        "input": "s = \"g e e k s\"",
+        "output": "\"geeks\"",
+        "explanation": "All space characters are eliminated."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. In-Place Compact Filter",
+        "type": "Optimal Approach",
+        "title": "Filter Space Characters",
+        "tag": "OPTIMAL",
+        "intuition": "Iterate through string and keep only non-space characters.",
+        "algorithmSteps": [
+          "1. Loop through characters, appending non-space characters.",
+          "2. Return filtered string."
+        ],
+        "timeComplexity": "O(N) — Single pass.",
+        "spaceComplexity": "O(1) in-place.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Solution {\npublic:\n    string removeSpaces(string s) {\n        int w = 0;\n        for (int r = 0; r < (int)s.length(); r++) {\n            if (s[r] != ' ') s[w++] = s[r];\n        }\n        s.resize(w);\n        return s;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.removeSpaces(\"g e e k s\") << \"\\n\"; // geeks\n    return 0;\n}",
+          "java": "public class Solution {\n    public static String removeSpaces(String s) {\n        StringBuilder sb = new StringBuilder();\n        for (char c : s.toCharArray()) {\n            if (c != ' ') sb.append(c);\n        }\n        return sb.toString();\n    }\n\n    public static void main(String[] args) {\n        System.out.println(removeSpaces(\"g e e k s\")); // geeks\n    }\n}",
+          "python": "class Solution:\n    def remove_spaces(self, s: str) -> str:\n        return s.replace(\" \", \"\")\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.remove_spaces(\"g e e k s\")) # geeks",
+          "typescript": "function removeSpaces(s: string): string {\n    return s.split(' ').join('');\n}\n\nconsole.log(removeSpaces(\"g e e k s\")); // geeks"
+        }
+      }
+    ]
+  },
+  "20061": {
+    "id": 20061,
+    "name": "Given Two Strings, Find if First String is a Subsequence of Second",
+    "statement": "Given two strings s1 and s2, determine whether s1 is a subsequence of s2. A subsequence is a sequence that can be derived from another sequence by deleting zero or more elements without changing the order of the remaining elements.",
+    "examples": [
+      {
+        "input": "s1 = \"AXY\", s2 = \"YADXCP\"",
+        "output": "false",
+        "explanation": "'A' and 'X' appear in s2, but 'Y' appears before 'A', violating order."
+      },
+      {
+        "input": "s1 = \"gks\", s2 = \"geeksforgeeks\"",
+        "output": "true",
+        "explanation": "Characters 'g', 'k', 's' appear sequentially in \"geeksforgeeks\"."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Two-Pointer Greedy Match",
+        "type": "Optimal Approach",
+        "title": "Two Pointers Scan",
+        "tag": "OPTIMAL",
+        "intuition": "Advance pointer i in s1 whenever s1[i] == s2[j]. Advance pointer j in s2 on every step. s1 is a subsequence if i reaches s1.length.",
+        "algorithmSteps": [
+          "1. Set i = 0, j = 0.",
+          "2. While i < s1.length and j < s2.length: if s1[i] == s2[j] i++; j++.",
+          "3. Return i == s1.length."
+        ],
+        "timeComplexity": "O(|s2|) — Single pass through s2.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isSubsequence(const string& s1, const string& s2) {\n        int i = 0, j = 0;\n        while (i < (int)s1.length() && j < (int)s2.length()) {\n            if (s1[i] == s2[j]) i++;\n            j++;\n        }\n        return i == (int)s1.length();\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << boolalpha << sol.isSubsequence(\"gks\", \"geeksforgeeks\") << \"\\n\"; // true\n    cout << boolalpha << sol.isSubsequence(\"AXY\", \"YADXCP\") << \"\\n\"; // false\n    return 0;\n}",
+          "java": "public class Solution {\n    public static boolean isSubsequence(String s1, String s2) {\n        int i = 0, j = 0;\n        while (i < s1.length() && j < s2.length()) {\n            if (s1.charAt(i) == s2.charAt(j)) i++;\n            j++;\n        }\n        return i == s1.length();\n    }\n\n    public static void main(String[] args) {\n        System.out.println(isSubsequence(\"gks\", \"geeksforgeeks\")); // true\n        System.out.println(isSubsequence(\"AXY\", \"YADXCP\")); // false\n    }\n}",
+          "python": "class Solution:\n    def is_subsequence(self, s1: str, s2: str) -> bool:\n        i = 0\n        j = 0\n        while i < len(s1) and j < len(s2):\n            if s1[i] == s2[j]:\n                i += 1\n            j += 1\n        return i == len(s1)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.is_subsequence(\"gks\", \"geeksforgeeks\")) # True\n    print(sol.is_subsequence(\"AXY\", \"YADXCP\"))         # False",
+          "typescript": "function isSubsequence(s1: string, s2: string): boolean {\n    let i = 0, j = 0;\n    while (i < s1.length && j < s2.length) {\n        if (s1[i] === s2[j]) i++;\n        j++;\n    }\n    return i === s1.length;\n}\n\nconsole.log(isSubsequence(\"gks\", \"geeksforgeeks\")); // true\nconsole.log(isSubsequence(\"AXY\", \"YADXCP\")); // false"
+        }
+      }
+    ]
+  },
+  "20062": {
+    "id": 20062,
+    "name": "Given a String, Find Its First Non-Repeating Character",
+    "statement": "Given a string s, find and return the first non-repeating (unique) character in it. If all characters repeat, return '$'.",
+    "examples": [
+      {
+        "input": "s = \"geeksforgeeks\"",
+        "output": "'f'",
+        "explanation": "Characters 'g', 'e', 'k', 's' repeat. The first non-repeating character is 'f'."
+      },
+      {
+        "input": "s = \"racecar\"",
+        "output": "'e'",
+        "explanation": "'r', 'a', 'c' repeat. 'e' appears only once at index 3."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Two-Pass Frequency Array",
+        "type": "Optimal Approach",
+        "title": "Fixed Array [26] Hash Frequency",
+        "tag": "OPTIMAL",
+        "intuition": "First pass counts character frequencies in a 26-element array. Second pass finds the first character with count == 1.",
+        "algorithmSteps": [
+          "1. Create freq array of size 256 (or 26 for lowercase) initialized to 0.",
+          "2. Pass 1: for each char c in s, freq[c]++.",
+          "3. Pass 2: for each char c in s, if freq[c] == 1 return c.",
+          "4. Return '$'."
+        ],
+        "timeComplexity": "O(N) — Two linear passes.",
+        "spaceComplexity": "O(1) — Fixed 256 array.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nclass Solution {\npublic:\n    char nonRepeatingChar(const string& s) {\n        vector<int> freq(256, 0);\n        for (char c : s) freq[(unsigned char)c]++;\n        for (char c : s) {\n            if (freq[(unsigned char)c] == 1) return c;\n        }\n        return '$';\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.nonRepeatingChar(\"geeksforgeeks\") << \"\\n\"; // f\n    cout << sol.nonRepeatingChar(\"racecar\") << \"\\n\";      // e\n    return 0;\n}",
+          "java": "public class Solution {\n    public static char nonRepeatingChar(String s) {\n        int[] freq = new int[256];\n        for (char c : s.toCharArray()) freq[c]++;\n        for (char c : s.toCharArray()) {\n            if (freq[c] == 1) return c;\n        }\n        return '$';\n    }\n\n    public static void main(String[] args) {\n        System.out.println(nonRepeatingChar(\"geeksforgeeks\")); // f\n        System.out.println(nonRepeatingChar(\"racecar\"));      // e\n    }\n}",
+          "python": "class Solution:\n    def non_repeating_char(self, s: str) -> str:\n        freq = {}\n        for c in s:\n            freq[c] = freq.get(c, 0) + 1\n        for c in s:\n            if freq[c] == 1:\n                return c\n        return '$'\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.non_repeating_char(\"geeksforgeeks\")) # f\n    print(sol.non_repeating_char(\"racecar\"))      # e",
+          "typescript": "function nonRepeatingChar(s: string): string {\n    const freq = new Map<string, number>();\n    for (const c of s) freq.set(c, (freq.get(c) || 0) + 1);\n    for (const c of s) {\n        if (freq.get(c) === 1) return c;\n    }\n    return '$';\n}\n\nconsole.log(nonRepeatingChar(\"geeksforgeeks\")); // f\nconsole.log(nonRepeatingChar(\"racecar\"));      // e"
+        }
+      }
+    ]
+  },
+  "20063": {
+    "id": 20063,
+    "name": "Pangram Checking",
+    "statement": "Given a string s, check if it is a pangram. A pangram is a sentence containing every letter of the English alphabet at least once (case-insensitive).",
+    "examples": [
+      {
+        "input": "s = \"The quick brown fox jumps over the lazy dog\"",
+        "output": "true",
+        "explanation": "The sentence contains every letter from a through z."
+      },
+      {
+        "input": "s = \"Hello World\"",
+        "output": "false",
+        "explanation": "Many letters such as 'a', 'b', 'c', etc. are missing."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Bitmask / Boolean Array",
+        "type": "Optimal Approach",
+        "title": "26-Bit Bitmask",
+        "tag": "OPTIMAL",
+        "intuition": "Use an integer as a bitmask where bit i represents the presence of the i-th letter. If the bitmask reaches (1 << 26) - 1, it is a pangram.",
+        "algorithmSteps": [
+          "1. Initialize bitmask = 0.",
+          "2. For each character c in s: if c is alphabetic, bitmask |= (1 << (tolower(c) - 'a')).",
+          "3. Return bitmask == (1 << 26) - 1."
+        ],
+        "timeComplexity": "O(N) — Single pass.",
+        "spaceComplexity": "O(1) — Single integer variable.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isPangram(const string& s) {\n        int mask = 0;\n        for (char c : s) {\n            if (isalpha(c)) {\n                mask |= (1 << (tolower(c) - 'a'));\n            }\n        }\n        return mask == ((1 << 26) - 1);\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << boolalpha << sol.isPangram(\"The quick brown fox jumps over the lazy dog\") << \"\\n\"; // true\n    cout << boolalpha << sol.isPangram(\"Hello World\") << \"\\n\"; // false\n    return 0;\n}",
+          "java": "public class Solution {\n    public static boolean isPangram(String s) {\n        int mask = 0;\n        for (char c : s.toCharArray()) {\n            if (Character.isLetter(c)) {\n                mask |= (1 << (Character.toLowerCase(c) - 'a'));\n            }\n        }\n        return mask == ((1 << 26) - 1);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(isPangram(\"The quick brown fox jumps over the lazy dog\")); // true\n        System.out.println(isPangram(\"Hello World\")); // false\n    }\n}",
+          "python": "class Solution:\n    def is_pangram(self, s: str) -> bool:\n        letters = set()\n        for c in s.lower():\n            if 'a' <= c <= 'z':\n                letters.add(c)\n        return len(letters) == 26\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.is_pangram(\"The quick brown fox jumps over the lazy dog\")) # True\n    print(sol.is_pangram(\"Hello World\"))                                 # False",
+          "typescript": "function isPangram(s: string): boolean {\n    let mask = 0;\n    for (const c of s.toLowerCase()) {\n        if (c >= 'a' && c <= 'z') {\n            mask |= (1 << (c.charCodeAt(0) - 97));\n        }\n    }\n    return mask === ((1 << 26) - 1);\n}\n\nconsole.log(isPangram(\"The quick brown fox jumps over the lazy dog\")); // true\nconsole.log(isPangram(\"Hello World\")); // false"
+        }
+      }
+    ]
+  },
+  "20072": {
+    "id": 20072,
+    "name": "Implement atoi",
+    "statement": "Implement the `myAtoi(string s)` function which converts a string to a 32-bit signed integer (similar to C/C++'s atoi). Discard leading whitespaces. Check if next character is '-' or '+'. Read digits until first non-digit. Clamp result between [-2^31, 2^31 - 1].",
+    "examples": [
+      {
+        "input": "s = \"   -42\"",
+        "output": "-42",
+        "explanation": "Leading spaces trimmed, '-' indicates negative, digits \"42\" read."
+      },
+      {
+        "input": "s = \"4193 with words\"",
+        "output": "4193",
+        "explanation": "Reads digits \"4193\", stops at first non-digit space."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Deterministic Overflow Clamping",
+        "type": "Optimal Approach",
+        "title": "32-Bit Clamped Accumulation",
+        "tag": "OPTIMAL",
+        "intuition": "Skip leading spaces, determine sign, accumulate digits while checking against INT_MAX / 10 to avoid 32-bit overflow.",
+        "algorithmSteps": [
+          "1. Skip whitespace.",
+          "2. Check sign '+' or '-'.",
+          "3. Accumulate digits: if result > INT_MAX/10 or (result == INT_MAX/10 and d > 7), return clamped bound.",
+          "4. Return sign * result."
+        ],
+        "timeComplexity": "O(N) — Single pass.",
+        "spaceComplexity": "O(1) — Constant memory.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\n#include <climits>\nusing namespace std;\n\nclass Solution {\npublic:\n    int myAtoi(string s) {\n        int i = 0, n = s.length();\n        while (i < n && s[i] == ' ') i++;\n        if (i == n) return 0;\n        int sign = 1;\n        if (s[i] == '+' || s[i] == '-') {\n            sign = (s[i] == '-') ? -1 : 1;\n            i++;\n        }\n        long long res = 0;\n        while (i < n && isdigit(s[i])) {\n            res = res * 10 + (s[i] - '0');\n            if (sign == 1 && res > INT_MAX) return INT_MAX;\n            if (sign == -1 && -res < INT_MIN) return INT_MIN;\n            i++;\n        }\n        return sign * res;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.myAtoi(\"   -42\") << \"\\n\"; // -42\n    cout << sol.myAtoi(\"4193 with words\") << \"\\n\"; // 4193\n    return 0;\n}",
+          "java": "public class Solution {\n    public static int myAtoi(String s) {\n        int i = 0, n = s.length();\n        while (i < n && s.charAt(i) == ' ') i++;\n        if (i == n) return 0;\n        int sign = 1;\n        if (s.charAt(i) == '+' || s.charAt(i) == '-') {\n            sign = (s.charAt(i) == '-') ? -1 : 1;\n            i++;\n        }\n        long res = 0;\n        while (i < n && Character.isDigit(s.charAt(i))) {\n            res = res * 10 + (s.charAt(i) - '0');\n            if (sign == 1 && res > Integer.MAX_VALUE) return Integer.MAX_VALUE;\n            if (sign == -1 && -res < Integer.MIN_VALUE) return Integer.MIN_VALUE;\n            i++;\n        }\n        return (int)(sign * res);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(myAtoi(\"   -42\")); // -42\n        System.out.println(myAtoi(\"4193 with words\")); // 4193\n    }\n}",
+          "python": "class Solution:\n    def my_atoi(self, s: str) -> int:\n        s = s.lstrip()\n        if not s:\n            return 0\n        sign = 1\n        i = 0\n        if s[0] in ['+', '-']:\n            sign = -1 if s[0] == '-' else 1\n            i += 1\n        res = 0\n        INT_MAX = 2**31 - 1\n        INT_MIN = -2**31\n        while i < len(s) and s[i].isdigit():\n            res = res * 10 + int(s[i])\n            if sign == 1 and res > INT_MAX:\n                return INT_MAX\n            if sign == -1 and -res < INT_MIN:\n                return INT_MIN\n            i += 1\n        return sign * res\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.my_atoi(\"   -42\")) # -42\n    print(sol.my_atoi(\"4193 with words\")) # 4193",
+          "typescript": "function myAtoi(s: string): number {\n    let i = 0;\n    while (i < s.length && s[i] === ' ') i++;\n    if (i === s.length) return 0;\n    let sign = 1;\n    if (s[i] === '+' || s[i] === '-') {\n        sign = s[i] === '-' ? -1 : 1;\n        i++;\n    }\n    let res = 0;\n    const INT_MAX = 2147483647;\n    const INT_MIN = -2147483648;\n    while (i < s.length && s[i] >= '0' && s[i] <= '9') {\n        res = res * 10 + (s.charCodeAt(i) - 48);\n        if (sign === 1 && res > INT_MAX) return INT_MAX;\n        if (sign === -1 && -res < INT_MIN) return INT_MIN;\n        i++;\n    }\n    return sign * res;\n}\n\nconsole.log(myAtoi(\"   -42\")); // -42\nconsole.log(myAtoi(\"4193 with words\")); // 4193"
+        }
+      }
+    ]
+  },
+  "20073": {
+    "id": 20073,
+    "name": "URLify a Given String (Replace Spaces with %20)",
+    "statement": "Given a string s and its true character length n (assuming the string buffer has sufficient extra capacity at the end), replace all spaces in the string with \"%20\" in-place.",
+    "examples": [
+      {
+        "input": "s = \"Mr John Smith    \", n = 13",
+        "output": "\"Mr%20John%20Smith\"",
+        "explanation": "Spaces at indices 2 and 7 are replaced with \"%20\"."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Backward Filling Two Pointers",
+        "type": "Optimal Approach",
+        "title": "Reverse In-Place Overwrite",
+        "tag": "OPTIMAL",
+        "intuition": "Count spaces to find final length = trueLength + 2 * spaceCount. Fill characters backward from the end to avoid overwriting unread characters.",
+        "algorithmSteps": [
+          "1. Count spaces in s[0..n-1].",
+          "2. newLen = n + 2 * spaceCount.",
+          "3. Iterate backwards from n - 1: if char is space, write '0', '2', '%'; else write char.",
+          "4. Return URLified string."
+        ],
+        "timeComplexity": "O(N) — Linear time.",
+        "spaceComplexity": "O(1) in-place.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Solution {\npublic:\n    string urlify(string s, int n) {\n        int spaces = 0;\n        for (int i = 0; i < n; i++) if (s[i] == ' ') spaces++;\n        int newLen = n + 2 * spaces;\n        s.resize(newLen);\n        int idx = newLen - 1;\n        for (int i = n - 1; i >= 0; i--) {\n            if (s[i] == ' ') {\n                s[idx--] = '0';\n                s[idx--] = '2';\n                s[idx--] = '%';\n            } else {\n                s[idx--] = s[i];\n            }\n        }\n        return s;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.urlify(\"Mr John Smith\", 13) << \"\\n\"; // Mr%20John%20Smith\n    return 0;\n}",
+          "java": "public class Solution {\n    public static String urlify(String s, int n) {\n        StringBuilder sb = new StringBuilder();\n        for (int i = 0; i < n; i++) {\n            char c = s.charAt(i);\n            if (c == ' ') sb.append(\"%20\");\n            else sb.append(c);\n        }\n        return sb.toString();\n    }\n\n    public static void main(String[] args) {\n        System.out.println(urlify(\"Mr John Smith\", 13)); // Mr%20John%20Smith\n    }\n}",
+          "python": "class Solution:\n    def urlify(self, s: str, n: int) -> str:\n        return s[:n].replace(\" \", \"%20\")\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.urlify(\"Mr John Smith\", 13)) # Mr%20John%20Smith",
+          "typescript": "function urlify(s: string, n: number): string {\n    return s.slice(0, n).split(' ').join('%20');\n}\n\nconsole.log(urlify(\"Mr John Smith\", 13)); // Mr%20John%20Smith"
+        }
+      }
+    ]
+  },
+  "20074": {
+    "id": 20074,
+    "name": "Multiply Large Numbers Represented as Strings",
+    "statement": "Given two non-negative integers num1 and num2 represented as strings, return the product of num1 and num2, also represented as a string. Do not use any built-in BigInteger libraries or convert the inputs directly to integers.",
+    "examples": [
+      {
+        "input": "num1 = \"123\", num2 = \"456\"",
+        "output": "\"56088\"",
+        "explanation": "123 * 456 = 56088."
+      },
+      {
+        "input": "num1 = \"0\", num2 = \"5234\"",
+        "output": "\"0\"",
+        "explanation": "Multiplying by 0 gives 0."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Column-Wise Schoolbook Multiplication",
+        "type": "Optimal Approach",
+        "title": "Position Mapping num1[i] * num2[j] to [i+j, i+j+1]",
+        "tag": "OPTIMAL",
+        "intuition": "The product of digits at index i and j will be placed at indices i+j and i+j+1 in a result array of size n1 + n2.",
+        "algorithmSteps": [
+          "1. If either number is \"0\", return \"0\".",
+          "2. Allocate vector<int> res(n1 + n2, 0).",
+          "3. For i from n1-1 down to 0, j from n2-1 down to 0: multiply (num1[i] - '0') * (num2[j] - '0'), add to res[i+j+1], carry to res[i+j].",
+          "4. Convert array to string, skipping leading zeroes."
+        ],
+        "timeComplexity": "O(N * M) — where N = |num1|, M = |num2|.",
+        "spaceComplexity": "O(N + M) — Result array.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nclass Solution {\npublic:\n    string multiply(string num1, string num2) {\n        if (num1 == \"0\" || num2 == \"0\") return \"0\";\n        int n1 = num1.size(), n2 = num2.size();\n        vector<int> res(n1 + n2, 0);\n        for (int i = n1 - 1; i >= 0; i--) {\n            for (int j = n2 - 1; j >= 0; j--) {\n                int mul = (num1[i] - '0') * (num2[j] - '0');\n                int sum = mul + res[i + j + 1];\n                res[i + j + 1] = sum % 10;\n                res[i + j] += sum / 10;\n            }\n        }\n        string s = \"\";\n        for (int num : res) {\n            if (!(s.empty() && num == 0)) s.push_back(num + '0');\n        }\n        return s.empty() ? \"0\" : s;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.multiply(\"123\", \"456\") << \"\\n\"; // 56088\n    return 0;\n}",
+          "java": "public class Solution {\n    public static String multiply(String num1, String num2) {\n        if (num1.equals(\"0\") || num2.equals(\"0\")) return \"0\";\n        int n1 = num1.length(), n2 = num2.length();\n        int[] res = new int[n1 + n2];\n        for (int i = n1 - 1; i >= 0; i--) {\n            for (int j = n2 - 1; j >= 0; j--) {\n                int mul = (num1.charAt(i) - '0') * (num2.charAt(j) - '0');\n                int sum = mul + res[i + j + 1];\n                res[i + j + 1] = sum % 10;\n                res[i + j] += sum / 10;\n            }\n        }\n        StringBuilder sb = new StringBuilder();\n        for (int val : res) {\n            if (!(sb.length() == 0 && val == 0)) sb.append(val);\n        }\n        return sb.length() == 0 ? \"0\" : sb.toString();\n    }\n\n    public static void main(String[] args) {\n        System.out.println(multiply(\"123\", \"456\")); // 56088\n    }\n}",
+          "python": "class Solution:\n    def multiply(self, num1: str, num2: str) -> str:\n        if num1 == \"0\" or num2 == \"0\":\n            return \"0\"\n        n1, n2 = len(num1), len(num2)\n        res = [0] * (n1 + n2)\n        for i in range(n1 - 1, -1, -1):\n            for j in range(n2 - 1, -1, -1):\n                mul = int(num1[i]) * int(num2[j])\n                sm = mul + res[i + j + 1]\n                res[i + j + 1] = sm % 10\n                res[i + j] += sm // 10\n        s = \"\".join(map(str, res)).lstrip(\"0\")\n        return s if s else \"0\"\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.multiply(\"123\", \"456\")) # 56088",
+          "typescript": "function multiply(num1: string, num2: string): string {\n    if (num1 === \"0\" || num2 === \"0\") return \"0\";\n    const n1 = num1.length, n2 = num2.length;\n    const res = new Array(n1 + n2).fill(0);\n    for (let i = n1 - 1; i >= 0; i--) {\n        for (let j = n2 - 1; j >= 0; j--) {\n            const mul = (num1.charCodeAt(i) - 48) * (num2.charCodeAt(j) - 48);\n            const sum = mul + res[i + j + 1];\n            res[i + j + 1] = sum % 10;\n            res[i + j] += Math.floor(sum / 10);\n        }\n    }\n    let s = res.join('').replace(/^0+/, '');\n    return s.length === 0 ? \"0\" : s;\n}\n\nconsole.log(multiply(\"123\", \"456\")); // 56088"
+        }
+      }
+    ]
+  },
+  "20087": {
+    "id": 20087,
+    "name": "Given a Number, Find Next Smallest Palindrome Larger than It",
+    "statement": "Given a number represented as a string num, find the smallest palindrome number strictly greater than num.",
+    "examples": [
+      {
+        "input": "num = \"1234\"",
+        "output": "\"1331\"",
+        "explanation": "Smallest palindrome strictly greater than 1234 is 1331."
+      },
+      {
+        "input": "num = \"999\"",
+        "output": "\"1001\"",
+        "explanation": "Next palindrome after 999 is 1001."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Mirror Left Half with Mid Propagation",
+        "type": "Optimal Approach",
+        "title": "Center Reflection & Carry Propagation",
+        "tag": "OPTIMAL",
+        "intuition": "Copy left half to right half. If mirrored string is > original, it is the answer. Otherwise, add 1 to middle digit(s), propagate carry leftwards, and re-mirror.",
+        "algorithmSteps": [
+          "1. If all digits are 9, return \"1\" + \"0\"*(n-1) + \"1\".",
+          "2. Mirror left half onto right half.",
+          "3. If mirrored > original, return mirrored.",
+          "4. Else increment middle digit(s) with carry, mirror left onto right, return result."
+        ],
+        "timeComplexity": "O(N) — Single linear scan.",
+        "spaceComplexity": "O(N) — To store mirrored output.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    string nextSmallestPalindrome(string num) {\n        int n = num.size();\n        bool all9 = true;\n        for (char c : num) if (c != '9') { all9 = false; break; }\n        if (all9) {\n            string ans = \"1\";\n            ans.append(n - 1, '0');\n            ans += \"1\";\n            return ans;\n        }\n        string pal = num;\n        for (int i = 0; i < n / 2; i++) {\n            pal[n - 1 - i] = pal[i];\n        }\n        if (pal > num) return pal;\n        int carry = 1;\n        int mid = (n - 1) / 2;\n        int rMid = n / 2;\n        for (int i = mid; i >= 0 && carry > 0; i--) {\n            int val = (pal[i] - '0') + carry;\n            pal[i] = (val % 10) + '0';\n            carry = val / 10;\n        }\n        for (int i = 0; i < n / 2; i++) {\n            pal[n - 1 - i] = pal[i];\n        }\n        return pal;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.nextSmallestPalindrome(\"1234\") << \"\\n\"; // 1331\n    cout << sol.nextSmallestPalindrome(\"999\") << \"\\n\";  // 1001\n    return 0;\n}",
+          "java": "public class Solution {\n    public static String nextSmallestPalindrome(String num) {\n        int n = num.length();\n        boolean all9 = true;\n        for (int i = 0; i < n; i++) if (num.charAt(i) != '9') { all9 = false; break; }\n        if (all9) {\n            StringBuilder sb = new StringBuilder(\"1\");\n            for (int i = 0; i < n - 1; i++) sb.append('0');\n            sb.append('1');\n            return sb.toString();\n        }\n        char[] pal = num.toCharArray();\n        for (int i = 0; i < n / 2; i++) pal[n - 1 - i] = pal[i];\n        if (new String(pal).compareTo(num) > 0) return new String(pal);\n        int carry = 1;\n        int mid = (n - 1) / 2;\n        for (int i = mid; i >= 0 && carry > 0; i--) {\n            int val = (pal[i] - '0') + carry;\n            pal[i] = (char)((val % 10) + '0');\n            carry = val / 10;\n        }\n        for (int i = 0; i < n / 2; i++) pal[n - 1 - i] = pal[i];\n        return new String(pal);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(nextSmallestPalindrome(\"1234\")); // 1331\n        System.out.println(nextSmallestPalindrome(\"999\"));  // 1001\n    }\n}",
+          "python": "class Solution:\n    def next_smallest_palindrome(self, num: str) -> str:\n        n = len(num)\n        if all(c == '9' for c in num):\n            return \"1\" + \"0\" * (n - 1) + \"1\"\n        pal = list(num)\n        for i in range(n // 2):\n            pal[n - 1 - i] = pal[i]\n        if \"\".join(pal) > num:\n            return \"\".join(pal)\n        carry = 1\n        mid = (n - 1) // 2\n        for i in range(mid, -1, -1):\n            val = int(pal[i]) + carry\n            pal[i] = str(val % 10)\n            carry = val // 10\n            if carry == 0:\n                break\n        for i in range(n // 2):\n            pal[n - 1 - i] = pal[i]\n        return \"\".join(pal)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.next_smallest_palindrome(\"1234\")) # 1331\n    print(sol.next_smallest_palindrome(\"999\"))  # 1001",
+          "typescript": "function nextSmallestPalindrome(num: string): string {\n    const n = num.length;\n    if (num.split('').every(c => c === '9')) return \"1\" + \"0\".repeat(n - 1) + \"1\";\n    const pal = num.split('');\n    for (let i = 0; i < Math.floor(n / 2); i++) pal[n - 1 - i] = pal[i];\n    if (pal.join('') > num) return pal.join('');\n    let carry = 1;\n    const mid = Math.floor((n - 1) / 2);\n    for (let i = mid; i >= 0 && carry > 0; i--) {\n        const val = (pal[i].charCodeAt(0) - 48) + carry;\n        pal[i] = String(val % 10);\n        carry = Math.floor(val / 10);\n    }\n    for (let i = 0; i < Math.floor(n / 2); i++) pal[n - 1 - i] = pal[i];\n    return pal.join('');\n}\n\nconsole.log(nextSmallestPalindrome(\"1234\")); // 1331\nconsole.log(nextSmallestPalindrome(\"999\"));  // 1001"
+        }
+      }
+    ]
+  },
+  "20088": {
+    "id": 20088,
+    "name": "Lexicographic Rank of a String",
+    "statement": "Given a string s of distinct characters, find its lexicographical rank among all permutations of its characters in dictionary order. Return the rank modulo 1000003.",
+    "examples": [
+      {
+        "input": "s = \"string\"",
+        "output": "598",
+        "explanation": "Alphabetical sorted permutations placed in order result in rank 598 for \"string\"."
+      },
+      {
+        "input": "s = \"cba\"",
+        "output": "6",
+        "explanation": "Permutations: \"abc\"(1), \"acb\"(2), \"bac\"(3), \"bca\"(4), \"cab\"(5), \"cba\"(6)."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Factorial Counting by Smaller Remaining Chars",
+        "type": "Optimal Approach",
+        "title": "Formula: countSmaller * (n - 1 - i)!",
+        "tag": "OPTIMAL",
+        "intuition": "For each character s[i], count how many characters to its right are strictly smaller. Each such character would generate (n - 1 - i)! smaller lexicographical words.",
+        "algorithmSteps": [
+          "1. Initialize rank = 1, MOD = 1000003.",
+          "2. Precompute factorials up to length n.",
+          "3. For each index i: count smaller characters in s[i+1..n-1]; rank = (rank + countSmaller * fact[n - 1 - i]) % MOD.",
+          "4. Return rank."
+        ],
+        "timeComplexity": "O(N^2) (or O(N log N) with Fenwick tree).",
+        "spaceComplexity": "O(N) — Factorial lookup table.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nclass Solution {\n    const int MOD = 1000003;\npublic:\n    int findRank(string s) {\n        int n = s.length();\n        vector<long long> fact(n + 1, 1);\n        for (int i = 1; i <= n; i++) fact[i] = (fact[i - 1] * i) % MOD;\n        long long rank = 1;\n        for (int i = 0; i < n; i++) {\n            int smaller = 0;\n            for (int j = i + 1; j < n; j++) {\n                if (s[j] < s[i]) smaller++;\n            }\n            rank = (rank + smaller * fact[n - 1 - i]) % MOD;\n        }\n        return rank;\n    }\n};\n\nint main() {\n    Solution sol;\n    cout << sol.findRank(\"cba\") << \"\\n\"; // 6\n    cout << sol.findRank(\"string\") << \"\\n\"; // 598\n    return 0;\n}",
+          "java": "public class Solution {\n    static final int MOD = 1000003;\n    public static int findRank(String s) {\n        int n = s.length();\n        long[] fact = new long[n + 1];\n        fact[0] = 1;\n        for (int i = 1; i <= n; i++) fact[i] = (fact[i - 1] * i) % MOD;\n        long rank = 1;\n        for (int i = 0; i < n; i++) {\n            int smaller = 0;\n            for (int j = i + 1; j < n; j++) {\n                if (s.charAt(j) < s.charAt(i)) smaller++;\n            }\n            rank = (rank + smaller * fact[n - 1 - i]) % MOD;\n        }\n        return (int)rank;\n    }\n\n    public static void main(String[] args) {\n        System.out.println(findRank(\"cba\")); // 6\n        System.out.println(findRank(\"string\")); // 598\n    }\n}",
+          "python": "class Solution:\n    def find_rank(self, s: str) -> int:\n        MOD = 1000003\n        n = len(s)\n        fact = [1] * (n + 1)\n        for i in range(1, n + 1):\n            fact[i] = (fact[i - 1] * i) % MOD\n        rank = 1\n        for i in range(n):\n            smaller = sum(1 for j in range(i + 1, n) if s[j] < s[i])\n            rank = (rank + smaller * fact[n - 1 - i]) % MOD\n        return rank\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(sol.find_rank(\"cba\"))    # 6\n    print(sol.find_rank(\"string\")) # 598",
+          "typescript": "function findRank(s: string): number {\n    const MOD = 1000003;\n    const n = s.length;\n    const fact: number[] = new Array(n + 1).fill(1);\n    for (let i = 1; i <= n; i++) fact[i] = (fact[i - 1] * i) % MOD;\n    let rank = 1;\n    for (let i = 0; i < n; i++) {\n        let smaller = 0;\n        for (let j = i + 1; j < n; j++) {\n            if (s[j] < s[i]) smaller++;\n        }\n        rank = (rank + smaller * fact[n - 1 - i]) % MOD;\n    }\n    return rank;\n}\n\nconsole.log(findRank(\"cba\")); // 6\nconsole.log(findRank(\"string\")); // 598"
+        }
+      }
+    ]
+  },
+  "20089": {
+    "id": 20089,
+    "name": "Text Justification",
+    "statement": "Given an array of strings words and a maximum width maxWidth, format the text such that each line has exactly maxWidth characters and is fully (left and right) justified. Pad extra spaces evenly between words. If the number of spaces does not divide evenly, assign extra spaces to the leftmost slots. For the last line, it should be left-justified with no extra spaces between words.",
+    "examples": [
+      {
+        "input": "words = [\"This\", \"is\", \"an\", \"example\", \"of\", \"text\", \"justification.\"], maxWidth = 16",
+        "output": "[\"This    is    an\", \"example  of text\", \"justification.  \"]",
+        "explanation": "Each line is padded to exactly 16 characters with distributed spacing."
+      }
+    ],
+    "approaches": [
+      {
+        "name": "1. Greedy Line Packing & Space Distribution",
+        "type": "Optimal Approach",
+        "title": "Greedy Pack + Modular Space Placement",
+        "tag": "OPTIMAL",
+        "intuition": "Greedily collect as many words as fit on the current line. Distribute totalSpaces / (slots) base spaces and totalSpaces % (slots) extra spaces.",
+        "algorithmSteps": [
+          "1. Find the maximal range of words [i, j) that fits within maxWidth.",
+          "2. If single word or last line: left-justify words separated by single space and pad remaining spaces to right.",
+          "3. Otherwise: distribute spaces evenly across word gaps.",
+          "4. Repeat until all words are formatted."
+        ],
+        "timeComplexity": "O(N * maxWidth) — Linear scan formatting lines.",
+        "spaceComplexity": "O(maxWidth) — Line buffers.",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> fullJustify(vector<string>& words, int maxWidth) {\n        vector<string> res;\n        int n = words.size(), i = 0;\n        while (i < n) {\n            int j = i, len = 0;\n            while (j < n && len + (int)words[j].size() + (j - i) <= maxWidth) {\n                len += words[j].size();\n                j++;\n            }\n            string line = \"\";\n            int gaps = j - i - 1;\n            if (j == n || gaps == 0) {\n                for (int k = i; k < j; k++) {\n                    line += words[k];\n                    if (k < j - 1) line += \" \";\n                }\n                while ((int)line.size() < maxWidth) line += \" \";\n            } else {\n                int spaces = (maxWidth - len) / gaps;\n                int extra = (maxWidth - len) % gaps;\n                for (int k = i; k < j; k++) {\n                    line += words[k];\n                    if (k < j - 1) {\n                        line.append(spaces + (k - i < extra ? 1 : 0), ' ');\n                    }\n                }\n            }\n            res.push_back(line);\n            i = j;\n        }\n        return res;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<string> words = {\"This\", \"is\", \"an\", \"example\", \"of\", \"text\", \"justification.\"};\n    auto res = sol.fullJustify(words, 16);\n    for (const auto& l : res) cout << \"\"\" << l << \"\"\\n\";\n    return 0;\n}",
+          "java": "import java.util.*;\n\npublic class Solution {\n    public static List<String> fullJustify(String[] words, int maxWidth) {\n        List<String> res = new ArrayList<>();\n        int n = words.length, i = 0;\n        while (i < n) {\n            int j = i, len = 0;\n            while (j < n && len + words[j].length() + (j - i) <= maxWidth) {\n                len += words[j].length();\n                j++;\n            }\n            StringBuilder sb = new StringBuilder();\n            int gaps = j - i - 1;\n            if (j == n || gaps == 0) {\n                for (int k = i; k < j; k++) {\n                    sb.append(words[k]);\n                    if (k < j - 1) sb.append(\" \");\n                }\n                while (sb.length() < maxWidth) sb.append(\" \");\n            } else {\n                int spaces = (maxWidth - len) / gaps;\n                int extra = (maxWidth - len) % gaps;\n                for (int k = i; k < j; k++) {\n                    sb.append(words[k]);\n                    if (k < j - 1) {\n                        int add = spaces + (k - i < extra ? 1 : 0);\n                        for (int s = 0; s < add; s++) sb.append(\" \");\n                    }\n                }\n            }\n            res.add(sb.toString());\n            i = j;\n        }\n        return res;\n    }\n\n    public static void main(String[] args) {\n        String[] words = {\"This\", \"is\", \"an\", \"example\", \"of\", \"text\", \"justification.\"};\n        System.out.println(fullJustify(words, 16));\n    }\n}",
+          "python": "class Solution:\n    def full_justify(self, words: list[str], max_width: int) -> list[str]:\n        res, cur, num_of_letters = [], [], 0\n        for w in words:\n            if len(w) + len(cur) + num_of_letters > max_width:\n                for i in range(max_width - num_of_letters):\n                    cur[i % (len(cur) - 1 or 1)] += ' '\n                res.append(''.join(cur))\n                cur, num_of_letters = [], 0\n            cur.append(w)\n            num_of_letters += len(w)\n        return res + [' '.join(cur).ljust(max_width)]\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    words = [\"This\", \"is\", \"an\", \"example\", \"of\", \"text\", \"justification.\"]\n    print(sol.full_justify(words, 16))",
+          "typescript": "function fullJustify(words: string[], maxWidth: number): string[] {\n    const res: string[] = [];\n    let cur: string[] = [];\n    let numLetters = 0;\n    for (const w of words) {\n        if (w.length + cur.length + numLetters > maxWidth) {\n            const gaps = cur.length - 1;\n            if (gaps === 0) {\n                res.push(cur[0] + ' '.repeat(maxWidth - numLetters));\n            } else {\n                const totalSpaces = maxWidth - numLetters;\n                const base = Math.floor(totalSpaces / gaps);\n                const extra = totalSpaces % gaps;\n                let line = \"\";\n                for (let i = 0; i < cur.length; i++) {\n                    line += cur[i];\n                    if (i < gaps) {\n                        line += ' '.repeat(base + (i < extra ? 1 : 0));\n                    }\n                }\n                res.push(line);\n            }\n            cur = [];\n            numLetters = 0;\n        }\n        cur.push(w);\n        numLetters += w.length;\n    }\n    const lastLine = cur.join(' ');\n    res.push(lastLine + ' '.repeat(maxWidth - lastLine.length));\n    return res;\n}\n\nconsole.log(fullJustify([\"This\", \"is\", \"an\", \"example\", \"of\", \"text\", \"justification.\"], 16));"
+        }
+      }
+    ]
+  }
+}

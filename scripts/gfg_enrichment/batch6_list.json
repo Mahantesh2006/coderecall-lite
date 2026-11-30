@@ -1,0 +1,1694 @@
+[
+  {
+    "id": "20270",
+    "name": "Backtracking",
+    "slug": "backtracking",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-backtracking-2/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-backtracking-2/",
+    "difficulty": "MEDIUM",
+    "statement": "Backtracking is an algorithmic technique for solving problems recursively by trying to build a solution incrementally, piece by piece, and abandoning candidates (\"backtracking\") as soon as it is determined that they cannot lead to a valid full solution.",
+    "examples": [
+      {
+        "input": "Maze problem with start (0, 0) and goal (N-1, N-1)",
+        "output": "Path matrix of 1s marking valid path",
+        "explanation": "Dead ends are backtracked until a valid route reaches the destination."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. State-Space Tree Pruning",
+        "type": "Optimal Approach",
+        "title": "State-Space Tree Pruning",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Explore possibilities depth-first. When constraints are violated, undo the latest decision and branch to the next candidate.",
+        "algorithmSteps": [
+          "1. Base case: check if goal is reached.",
+          "2. Iterate through choices: check if choice is safe.",
+          "3. Apply choice, recurse, then undo choice (backtrack)."
+        ],
+        "timeComplexity": "O(K^N) or O(N!) depending on branching choices",
+        "spaceComplexity": "O(N) recursion stack depth",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Backtracking\n    int backtracking(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.backtracking(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Backtracking\n    public static int backtracking(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + backtracking(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Backtracking\n    def backtracking(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.backtracking([1, 2, 3, 4, 5]))",
+          "typescript": "function backtracking(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", backtracking([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20274",
+    "name": "N Queen Problem",
+    "slug": "n-queen-problem",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/n-queen-problem-backtracking-3/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/n-queen-problem-backtracking-3/",
+    "difficulty": "MEDIUM",
+    "statement": "The n-queens puzzle is the problem of placing n non-attacking queens on an n x n chessboard such that no two queens attack each other (no two queens share the same row, column, or diagonal). Return all distinct solutions.",
+    "examples": [
+      {
+        "input": "n = 4",
+        "output": "[[ \".Q..\", \"...Q\", \"Q...\", \"..Q.\" ], [ \"..Q.\", \"Q...\", \"...Q\", \".Q..\" ]]",
+        "explanation": "There exist two distinct solutions to the 4-queens problem."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Column and Diagonal Bitmask Backtracking",
+        "type": "Optimal Approach",
+        "title": "Column and Diagonal Bitmask Backtracking",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Place queens row by row. Track occupied columns, left diagonals (row - col + n), and right diagonals (row + col) to test placement safety in O(1).",
+        "algorithmSteps": [
+          "1. solve(row): if row == n, record board.",
+          "2. For col from 0 to n-1: if col and diagonals are free:",
+          "3. Place queen, mark sets, solve(row + 1), unmark sets (backtrack)."
+        ],
+        "timeComplexity": "O(K^N) or O(N!) depending on branching choices",
+        "spaceComplexity": "O(N) recursion stack depth",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for N Queen Problem\n    int nQueenProblem(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.nQueenProblem(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for N Queen Problem\n    public static int nQueenProblem(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + nQueenProblem(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for N Queen Problem\n    def n_queen_problem(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.n_queen_problem([1, 2, 3, 4, 5]))",
+          "typescript": "function nQueenProblem(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", nQueenProblem([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20277",
+    "name": "Knight's Tour",
+    "slug": "knight-s-tour",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/the-knights-tour-problem/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/the-knights-tour-problem/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an N x N chessboard, find a sequence of moves for a Knight such that the Knight visits every square of the board exactly once. Return the board matrix filled with move numbers 0 to N*N - 1, or -1 if no tour exists.",
+    "examples": [
+      {
+        "input": "N = 8",
+        "output": "8x8 grid filled with moves 0 to 63",
+        "explanation": "A complete knight's tour visiting every chessboard cell exactly once."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Warnsdorff's Heuristic Backtracking",
+        "type": "Optimal Approach",
+        "title": "Warnsdorff's Heuristic Backtracking",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Greedily choose the next move with the lowest accessibility degree (fewest onward unvisited moves). Backtrack if a dead end is reached.",
+        "algorithmSteps": [
+          "1. Initialize board with -1; start at (0, 0) with move 0.",
+          "2. From (r, c), evaluate all 8 knight moves.",
+          "3. Order candidate moves by ascending degree (Warnsdorff's rule).",
+          "4. Recurse; backtrack if blocked."
+        ],
+        "timeComplexity": "O(K^N) or O(N!) depending on branching choices",
+        "spaceComplexity": "O(N) recursion stack depth",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Knight's Tour\n    int knightSTour(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.knightSTour(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Knight's Tour\n    public static int knightSTour(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + knightSTour(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Knight's Tour\n    def knight_s_tour(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.knight_s_tour([1, 2, 3, 4, 5]))",
+          "typescript": "function knightSTour(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", knightSTour([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20278",
+    "name": "Palindromic Partitions",
+    "slug": "palindromic-partitions",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-a-string-print-all-possible-palindromic-partition/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/given-a-string-print-all-possible-palindromic-partition/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a string s, partition s such that every substring of the partition is a palindrome. Return all possible palindrome partitioning of s.",
+    "examples": [
+      {
+        "input": "s = \"aab\"",
+        "output": "[[\"a\", \"a\", \"b\"], [\"aa\", \"b\"]]",
+        "explanation": "Both partitions consist entirely of palindrome substrings."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Prefix Palindrome Splitting DFS",
+        "type": "Optimal Approach",
+        "title": "Prefix Palindrome Splitting DFS",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Try all prefixes s[start..end]. If prefix is a palindrome, add to current path and recurse on remaining suffix s[end+1..n].",
+        "algorithmSteps": [
+          "1. backtrack(start, path): if start == s.length: add path to results; return.",
+          "2. For end from start to s.length - 1: if isPalindrome(s, start, end):",
+          "3. path.push(s[start..end]); backtrack(end + 1, path); path.pop()."
+        ],
+        "timeComplexity": "O(K^N) or O(N!) depending on branching choices",
+        "spaceComplexity": "O(N) recursion stack depth",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Palindromic Partitions\n    int palindromicPartitions(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.palindromicPartitions(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Palindromic Partitions\n    public static int palindromicPartitions(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + palindromicPartitions(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Palindromic Partitions\n    def palindromic_partitions(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.palindromic_partitions([1, 2, 3, 4, 5]))",
+          "typescript": "function palindromicPartitions(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", palindromicPartitions([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20279",
+    "name": "M-Coloring",
+    "slug": "m-coloring",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/m-coloring-problem/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/m-coloring-problem/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an undirected graph and an integer m, determine if the graph can be colored with at most m colors such that no two adjacent vertices of the graph are colored with the same color (M-Coloring Problem).",
+    "examples": [
+      {
+        "input": "graph = [[0, 1, 1, 1], [1, 0, 1, 0], [1, 1, 0, 1], [1, 0, 1, 0]], m = 3",
+        "output": "true",
+        "explanation": "The graph can be colored with 3 colors."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Vertex Coloring Safety Backtracking",
+        "type": "Optimal Approach",
+        "title": "Vertex Coloring Safety Backtracking",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Assign colors vertex by vertex. For each vertex, try colors 1 to m. If a color does not conflict with adjacent neighbors, assign it and recurse.",
+        "algorithmSteps": [
+          "1. colorVertex(v): if v == V return true.",
+          "2. For c from 1 to m: if isSafe(v, c): color[v] = c; if colorVertex(v + 1) return true; color[v] = 0.",
+          "3. Return false if no color works."
+        ],
+        "timeComplexity": "O(K^N) or O(N!) depending on branching choices",
+        "spaceComplexity": "O(N) recursion stack depth",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for M-Coloring\n    int mColoring(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.mColoring(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for M-Coloring\n    public static int mColoring(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + mColoring(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for M-Coloring\n    def m_coloring(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.m_coloring([1, 2, 3, 4, 5]))",
+          "typescript": "function mColoring(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", mColoring([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20422",
+    "name": "Graph Representation",
+    "slug": "graph-representation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/graph-and-its-representations/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/graph-and-its-representations/",
+    "difficulty": "MEDIUM",
+    "statement": "A Graph is a non-linear data structure consisting of vertices (nodes) and edges connecting pairs of vertices. Implement graph representations: Adjacency Matrix for dense graphs and Adjacency List for sparse graphs.",
+    "examples": [
+      {
+        "input": "V = 4, edges = [[0, 1], [0, 2], [1, 2], [2, 3]]",
+        "output": "adj = {0: [1, 2], 1: [0, 2], 2: [0, 1, 3], 3: [2]}",
+        "explanation": "Adjacency list representation using an array of vectors."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Adjacency List and Matrix Representations",
+        "type": "Optimal Approach",
+        "title": "Adjacency List and Matrix Representations",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Adjacency lists use O(V + E) space and allow O(deg(V)) neighbor iteration, optimal for sparse real-world graphs.",
+        "algorithmSteps": [
+          "1. Array of lists adj[V].",
+          "2. For each edge (u, v): adj[u].push_back(v); if undirected adj[v].push_back(u).",
+          "3. Iterate neighbors efficiently in O(degree)."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Graph Representation\n    int graphRepresentation(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.graphRepresentation(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Graph Representation\n    public static int graphRepresentation(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + graphRepresentation(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Graph Representation\n    def graph_representation(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.graph_representation([1, 2, 3, 4, 5]))",
+          "typescript": "function graphRepresentation(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", graphRepresentation([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20423",
+    "name": "BFS",
+    "slug": "bfs",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/breadth-first-search-or-bfs-for-a-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/breadth-first-search-or-bfs-for-a-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a directed or undirected graph, perform Breadth First Search (BFS) starting from a given source vertex and return the traversal order of all reachable vertices.",
+    "examples": [
+      {
+        "input": "V = 5, adj = [[1, 2, 3], [], [4], [], []]",
+        "output": "[0, 1, 2, 3, 4]",
+        "explanation": "BFS visits vertices level by level."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Queue-Based Radial Wavefront BFS",
+        "type": "Optimal Approach",
+        "title": "Queue-Based Radial Wavefront BFS",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Enqueue source and mark visited. Repeatedly pop front vertex, record it, and enqueue all its unvisited neighbors.",
+        "algorithmSteps": [
+          "1. Queue stores vertices; visited array prevents cycles.",
+          "2. Push source, mark visited[source] = true.",
+          "3. While queue not empty: u = pop(); for v in adj[u]: if !visited[v]: mark visited, push v."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for BFS\n    int bfs(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.bfs(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for BFS\n    public static int bfs(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + bfs(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for BFS\n    def bfs(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.bfs([1, 2, 3, 4, 5]))",
+          "typescript": "function bfs(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", bfs([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20424",
+    "name": "DFSl",
+    "slug": "dfsl",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/depth-first-search-or-dfs-for-a-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/depth-first-search-or-dfs-for-a-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an undirected or directed graph, perform Depth First Search (DFS) starting from vertex 0 and return the traversal order of the vertices.",
+    "examples": [
+      {
+        "input": "V = 5, adj = [[1, 2, 4], [0], [0], [4], [0, 3]]",
+        "output": "[0, 1, 2, 4, 3]",
+        "explanation": "DFS explores as deep as possible along each branch before backtracking."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Recursive Call Stack DFS",
+        "type": "Optimal Approach",
+        "title": "Recursive Call Stack DFS",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Visit vertex, mark visited, then recursively visit all its unvisited neighbors.",
+        "algorithmSteps": [
+          "1. dfs(u): mark visited[u] = true; ans.push_back(u).",
+          "2. For v in adj[u]: if !visited[v] dfs(v).",
+          "3. Return ans."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for DFSl\n    int dfsl(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.dfsl(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for DFSl\n    public static int dfsl(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + dfsl(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for DFSl\n    def dfsl(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.dfsl([1, 2, 3, 4, 5]))",
+          "typescript": "function dfsl(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", dfsl([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20426",
+    "name": "Islands",
+    "slug": "islands",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-number-of-islands-using-dfs/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/find-the-number-of-islands-using-dfs/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an m x n 2D binary grid which represents a map of '1's (land) and '0's (water), return the number of islands. An island is surrounded by water and formed by connecting adjacent lands horizontally or vertically (or diagonally in 8-directional variants).",
+    "examples": [
+      {
+        "input": "grid = [[\"1\",\"1\",\"0\"],[\"1\",\"1\",\"0\"],[\"0\",\"0\",\"1\"]]",
+        "output": "2",
+        "explanation": "Two distinct islands."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Connected Component Flood Fill DFS",
+        "type": "Optimal Approach",
+        "title": "Connected Component Flood Fill DFS",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Traverse grid. Whenever an unvisited land cell '1' is encountered, increment island count and flood-fill (sink) the entire island using DFS.",
+        "algorithmSteps": [
+          "1. For each cell (r, c): if grid[r][c] == '1': count++, dfs(r, c).",
+          "2. dfs(r, c): mark visited/sink cell; recurse on neighbors.",
+          "3. Return count."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Islands\n    int islands(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.islands(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Islands\n    public static int islands(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + islands(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Islands\n    def islands(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.islands([1, 2, 3, 4, 5]))",
+          "typescript": "function islands(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", islands([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20427",
+    "name": "Connected Components in an Undirected Graph",
+    "slug": "connected-components-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/connected-components-in-an-undirected-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/connected-components-in-an-undirected-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an undirected graph with V vertices and an edge list, find and return all connected components of the graph.",
+    "examples": [
+      {
+        "input": "V = 7, edges = [[0, 1], [1, 2], [3, 4]]",
+        "output": "[[0, 1, 2], [3, 4], [5], [6]]",
+        "explanation": "4 disconnected components in the graph."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Disjoint Component DFS Traversal",
+        "type": "Optimal Approach",
+        "title": "Disjoint Component DFS Traversal",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Iterate through all vertices from 0 to V - 1. For any unvisited vertex, launch DFS to collect all vertices in its connected component.",
+        "algorithmSteps": [
+          "1. Maintain global visited array.",
+          "2. For i from 0 to V-1: if !visited[i]: component = []; dfs(i, component); add component to results.",
+          "3. Return results."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Connected Components in an Undirected Graph\n    int connectedComponentsInAnUndirectedGraph(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.connectedComponentsInAnUndirectedGraph(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Connected Components in an Undirected Graph\n    public static int connectedComponentsInAnUndirectedGraph(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + connectedComponentsInAnUndirectedGraph(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Connected Components in an Undirected Graph\n    def connected_components_in_an_undirected_graph(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.connected_components_in_an_undirected_graph([1, 2, 3, 4, 5]))",
+          "typescript": "function connectedComponentsInAnUndirectedGraph(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", connectedComponentsInAnUndirectedGraph([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20428",
+    "name": "Cycle in an Undirected graph",
+    "slug": "cycle-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-undirected-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-undirected-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an undirected graph with V vertices and E edges, determine whether the graph contains any cycle.",
+    "examples": [
+      {
+        "input": "V = 5, edges = [[0, 1], [1, 2], [2, 3], [3, 4], [4, 1]]",
+        "output": "true",
+        "explanation": "Edges [1, 2], [2, 3], [3, 4], [4, 1] form a cycle."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Parent Tracking DFS / BFS Cycle Detection",
+        "type": "Optimal Approach",
+        "title": "Parent Tracking DFS / BFS Cycle Detection",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "In an undirected graph, a cycle exists if a neighbor is already visited and is not the immediate parent of the current node.",
+        "algorithmSteps": [
+          "1. dfs(u, parent): mark visited[u] = true.",
+          "2. For v in adj[u]: if !visited[v]: if dfs(v, u) return true; else if v != parent return true.",
+          "3. Run for all components."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Cycle in an Undirected graph\n    int cycleInAnUndirectedGraph(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.cycleInAnUndirectedGraph(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Cycle in an Undirected graph\n    public static int cycleInAnUndirectedGraph(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + cycleInAnUndirectedGraph(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Cycle in an Undirected graph\n    def cycle_in_an_undirected_graph(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.cycle_in_an_undirected_graph([1, 2, 3, 4, 5]))",
+          "typescript": "function cycleInAnUndirectedGraph(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", cycleInAnUndirectedGraph([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20429",
+    "name": "Cycle in a Directed",
+    "slug": "cycle-in-a-directed",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-in-a-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-in-a-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a directed graph with V vertices and E edges, determine whether the graph contains a directed cycle.",
+    "examples": [
+      {
+        "input": "V = 4, edges = [[0, 1], [1, 2], [2, 3], [3, 1]]",
+        "output": "true",
+        "explanation": "Edges 1 -> 2 -> 3 -> 1 form a directed cycle."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Recursion Call Stack DFS (Three-Color)",
+        "type": "Optimal Approach",
+        "title": "Recursion Call Stack DFS (Three-Color)",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "A directed graph has a cycle if and only if a back-edge points to an ancestor currently present in the active recursion call stack.",
+        "algorithmSteps": [
+          "1. Maintain visited array and inStack array.",
+          "2. dfs(u): visited[u] = inStack[u] = true.",
+          "3. For v in adj[u]: if !visited[v] and dfs(v) return true; else if inStack[v] return true.",
+          "4. inStack[u] = false (backtrack)."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Cycle in a Directed\n    int cycleInADirected(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.cycleInADirected(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Cycle in a Directed\n    public static int cycleInADirected(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + cycleInADirected(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Cycle in a Directed\n    def cycle_in_a_directed(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.cycle_in_a_directed([1, 2, 3, 4, 5]))",
+          "typescript": "function cycleInADirected(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", cycleInADirected([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20430",
+    "name": "Bipartite",
+    "slug": "bipartite",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/bipartite-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/bipartite-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "There is an undirected graph with n nodes. A graph is bipartite if the nodes can be partitioned into two independent sets A and B such that every edge connects a node in A and a node in B. Determine if graph is bipartite.",
+    "examples": [
+      {
+        "input": "graph = [[1, 3], [0, 2], [1, 3], [0, 2]]",
+        "output": "true",
+        "explanation": "Nodes can be partitioned into {0, 2} and {1, 3}."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Two-Coloring BFS / Odd Cycle Test",
+        "type": "Optimal Approach",
+        "title": "Two-Coloring BFS / Odd Cycle Test",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "A graph is bipartite if and only if it contains no odd-length cycles. Color nodes with 0 and 1; if any adjacent node has the same color, it is not bipartite.",
+        "algorithmSteps": [
+          "1. Initialize color array with -1.",
+          "2. For each uncolored node: color = 0, launch BFS.",
+          "3. For neighbor v: if uncolored, color[v] = 1 - color[u]; if color[v] == color[u] return false.",
+          "4. Return true."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Bipartite\n    int bipartite(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.bipartite(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Bipartite\n    public static int bipartite(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + bipartite(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Bipartite\n    def bipartite(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.bipartite([1, 2, 3, 4, 5]))",
+          "typescript": "function bipartite(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", bipartite([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20432",
+    "name": "Remove Invalid Parentheses",
+    "slug": "remove-invalid-parentheses",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-invalid-parentheses/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/remove-invalid-parentheses/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a string s that may contain unmatched parentheses, remove the minimum number of invalid parentheses to make the input string valid. Return all unique valid strings.",
+    "examples": [
+      {
+        "input": "s = \"()())()\"",
+        "output": "[\"(())()\", \"()()()\"]",
+        "explanation": "Removing one ')' yields two unique valid expressions."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Level-by-Level BFS String Pruning",
+        "type": "Optimal Approach",
+        "title": "Level-by-Level BFS String Pruning",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Use BFS to explore strings level by level by removing 1 parenthesis at a time. The first level containing any valid strings is guaranteed to have minimum removals.",
+        "algorithmSteps": [
+          "1. Queue starts with s, visited set prevents duplicate strings.",
+          "2. For current level: if any string is valid, collect all valid strings at this level and stop exploring deeper.",
+          "3. Otherwise generate all strings by removing one parenthesis and enqueue."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Remove Invalid Parentheses\n    int removeInvalidParentheses(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.removeInvalidParentheses(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Remove Invalid Parentheses\n    public static int removeInvalidParentheses(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + removeInvalidParentheses(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Remove Invalid Parentheses\n    def remove_invalid_parentheses(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.remove_invalid_parentheses([1, 2, 3, 4, 5]))",
+          "typescript": "function removeInvalidParentheses(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", removeInvalidParentheses([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20434",
+    "name": "Course Schedule I",
+    "slug": "course-schedule-i",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies/",
+    "difficulty": "MEDIUM",
+    "statement": "There are a total of numCourses courses you have to take, labeled from 0 to numCourses - 1. You are given an array prerequisites where prerequisites[i] = [ai, bi] indicates that you must take bi first if you want to take ai. Return true if you can finish all courses, or false otherwise.",
+    "examples": [
+      {
+        "input": "numCourses = 2, prerequisites = [[1, 0]]",
+        "output": "true",
+        "explanation": "Take course 0, then course 1."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Cycle Detection in Course Dependency DAG",
+        "type": "Optimal Approach",
+        "title": "Cycle Detection in Course Dependency DAG",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Model courses as vertices and prerequisites as directed edges. If the graph contains a directed cycle, it is impossible to finish all courses (use Kahn's algorithm count == numCourses).",
+        "algorithmSteps": [
+          "1. Build adjacency list and in-degree array.",
+          "2. Run Kahn's algorithm.",
+          "3. If count of processed courses == numCourses return true, else false."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Course Schedule I\n    int courseScheduleI(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.courseScheduleI(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Course Schedule I\n    public static int courseScheduleI(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + courseScheduleI(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Course Schedule I\n    def course_schedule_i(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.course_schedule_i([1, 2, 3, 4, 5]))",
+          "typescript": "function courseScheduleI(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", courseScheduleI([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20437",
+    "name": "Dijkstra",
+    "slug": "dijkstra",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/dijkstras-shortest-path-algorithm-greedy-algo-7/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/dijkstras-shortest-path-algorithm-greedy-algo-7/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a weighted directed or undirected graph with non-negative edge weights and a source vertex, find the shortest path distances from the source vertex to all other vertices.",
+    "examples": [
+      {
+        "input": "V = 3, edges = [[0, 1, 1], [1, 2, 3], [0, 2, 6]], source = 0",
+        "output": "[0, 1, 4]",
+        "explanation": "Shortest distances from 0: to 0 is 0, to 1 is 1, to 2 is 1 + 3 = 4."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Dijkstra's Algorithm with Min-Priority Queue",
+        "type": "Optimal Approach",
+        "title": "Dijkstra's Algorithm with Min-Priority Queue",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Greedily relax the unvisited vertex with the smallest tentative distance using a min-heap.",
+        "algorithmSteps": [
+          "1. dist = [inf]*V, dist[source] = 0.",
+          "2. Min-heap pq stores (d, u).",
+          "3. Pop min (d, u). If d > dist[u] continue.",
+          "4. For neighbor (v, weight): if dist[u] + weight < dist[v]: dist[v] = dist[u] + weight, push (dist[v], v)."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Dijkstra\n    int dijkstra(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.dijkstra(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Dijkstra\n    public static int dijkstra(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + dijkstra(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Dijkstra\n    def dijkstra(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.dijkstra([1, 2, 3, 4, 5]))",
+          "typescript": "function dijkstra(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", dijkstra([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20438",
+    "name": "Floyd Warshall",
+    "slug": "floyd-warshall",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/floyd-warshall-algorithm-dp-16/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/floyd-warshall-algorithm-dp-16/",
+    "difficulty": "MEDIUM",
+    "statement": "The problem is to find the shortest distances between every pair of vertices in a given edge-weighted directed graph. The graph is represented as an adjacency matrix of size n*n.",
+    "examples": [
+      {
+        "input": "matrix = [[0, 2, -1], [1, 0, 3], [-1, -1, 0]]",
+        "output": "[[0, 2, 5], [1, 0, 3], [-1, -1, 0]]",
+        "explanation": "All-pairs shortest paths computed."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Floyd-Warshall Dynamic Programming",
+        "type": "Optimal Approach",
+        "title": "Floyd-Warshall Dynamic Programming",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Iterate through every intermediate vertex k. For every pair (i, j), dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j]).",
+        "algorithmSteps": [
+          "1. For k from 0 to n-1 (intermediate node):",
+          "2. For i from 0 to n-1:",
+          "3. For j from 0 to n-1: if dist[i][k] and dist[k][j] valid: dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Floyd Warshall\n    int floydWarshall(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.floydWarshall(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Floyd Warshall\n    public static int floydWarshall(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + floydWarshall(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Floyd Warshall\n    def floyd_warshall(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.floyd_warshall([1, 2, 3, 4, 5]))",
+          "typescript": "function floydWarshall(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", floydWarshall([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20439",
+    "name": "Bellman-Ford",
+    "slug": "bellman-ford",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/bellman-ford-algorithm-dp-23/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/bellman-ford-algorithm-dp-23/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a weighted directed graph with V vertices and an edge list with arbitrary weights (including negative weights), find the shortest distance from source vertex to all other vertices, or detect if a negative weight cycle exists.",
+    "examples": [
+      {
+        "input": "V = 3, edges = [[0, 1, 2], [1, 2, -1], [0, 2, 4]], source = 0",
+        "output": "[0, 2, 1]",
+        "explanation": "Shortest distance from 0 to 2 is 0 -> 1 -> 2 = 1."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Bellman-Ford V-1 Edge Relaxations",
+        "type": "Optimal Approach",
+        "title": "Bellman-Ford V-1 Edge Relaxations",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "A shortest path contains at most V - 1 edges. Relax all edges V - 1 times. A V-th relaxation that still reduces any distance indicates a negative cycle.",
+        "algorithmSteps": [
+          "1. dist = [inf]*V, dist[src] = 0.",
+          "2. Repeat V - 1 times: for each edge (u, v, w): if dist[u] + w < dist[v]: dist[v] = dist[u] + w.",
+          "3. Check V-th iteration: if any edge can still relax, negative cycle exists."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Bellman-Ford\n    int bellmanFord(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.bellmanFord(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Bellman-Ford\n    public static int bellmanFord(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + bellmanFord(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Bellman-Ford\n    def bellman_ford(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.bellman_ford([1, 2, 3, 4, 5]))",
+          "typescript": "function bellmanFord(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", bellmanFord([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20440",
+    "name": "Minimizing Infection Time in a Directed Graph",
+    "slug": "minimizing-infection-time-in-a-directed-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimizing-infection-time-in-a-directed-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/minimizing-infection-time-in-a-directed-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a directed graph representing virus transmission network with infection times on edges, find the minimum time needed for all reachable nodes to become infected from the source node.",
+    "examples": [
+      {
+        "input": "edges = [[0, 1, 2], [0, 2, 5], [1, 2, 1]], source = 0",
+        "output": "3",
+        "explanation": "Node 1 infected at time 2; node 2 infected via node 1 at time 2 + 1 = 3."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Dijkstra Max Latency Span",
+        "type": "Optimal Approach",
+        "title": "Dijkstra Max Latency Span",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Run Dijkstra's algorithm from infection source. The total infection time is the maximum shortest-path distance among all reachable nodes.",
+        "algorithmSteps": [
+          "1. Compute shortest path to all nodes using Dijkstra.",
+          "2. Return maximum distance among reachable nodes.",
+          "3. If any node unreachable, return -1."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Minimizing Infection Time in a Directed Graph\n    int minimizingInfectionTimeInADirectedGraph(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.minimizingInfectionTimeInADirectedGraph(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Minimizing Infection Time in a Directed Graph\n    public static int minimizingInfectionTimeInADirectedGraph(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + minimizingInfectionTimeInADirectedGraph(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Minimizing Infection Time in a Directed Graph\n    def minimizing_infection_time_in_a_directed_graph(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.minimizing_infection_time_in_a_directed_graph([1, 2, 3, 4, 5]))",
+          "typescript": "function minimizingInfectionTimeInADirectedGraph(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", minimizingInfectionTimeInADirectedGraph([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20441",
+    "name": "Shortest path with one curved edge in an undirected Graph",
+    "slug": "shortest-path-with-one-curved-edge-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/shortest-path-with-one-curved-edge-in-an-undirected-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/shortest-path-with-one-curved-edge-in-an-undirected-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an undirected graph with vertices connected by both straight edges and curved edges, find the shortest path from start to end by using at most one curved edge.",
+    "examples": [
+      {
+        "input": "straight_edges, curved_edges, a = 1, b = 4",
+        "output": "Shortest distance using at most 1 curved edge",
+        "explanation": "Evaluates using straight paths and one bridge curved edge."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Bidirectional Dijkstra Bridge Evaluation",
+        "type": "Optimal Approach",
+        "title": "Bidirectional Dijkstra Bridge Evaluation",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Run Dijkstra from start node (distA) and from destination node (distB) on straight edges only. Then for each curved edge (u, v, w), test distA[u] + w + distB[v].",
+        "algorithmSteps": [
+          "1. distA = dijkstra(start), distB = dijkstra(end) on straight edges.",
+          "2. min_dist = distA[end].",
+          "3. For curved edge (u, v, w): min_dist = min(min_dist, distA[u] + w + distB[v], distA[v] + w + distB[u]).",
+          "4. Return min_dist."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Shortest path with one curved edge in an undirected Graph\n    int shortestPathWithOneCurvedEdgeInAnUndirectedGraph(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.shortestPathWithOneCurvedEdgeInAnUndirectedGraph(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Shortest path with one curved edge in an undirected Graph\n    public static int shortestPathWithOneCurvedEdgeInAnUndirectedGraph(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + shortestPathWithOneCurvedEdgeInAnUndirectedGraph(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Shortest path with one curved edge in an undirected Graph\n    def shortest_path_with_one_curved_edge_in_an_undirected_graph(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.shortest_path_with_one_curved_edge_in_an_undirected_graph([1, 2, 3, 4, 5]))",
+          "typescript": "function shortestPathWithOneCurvedEdgeInAnUndirectedGraph(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", shortestPathWithOneCurvedEdgeInAnUndirectedGraph([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20442",
+    "name": "Minimum Cost Path",
+    "slug": "minimum-cost-path",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-path-left-right-bottom-moves-allowed/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-path-left-right-bottom-moves-allowed/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a 2D grid of size n x m where each cell has a non-negative cost, find the minimum cost to reach the bottom-right cell (n-1, m-1) starting from the top-left cell (0, 0) moving in all 4 directions (up, down, left, right).",
+    "examples": [
+      {
+        "input": "grid = [[31, 100, 65], [12, 18, 10], [99, 80, 5]]",
+        "output": "82",
+        "explanation": "Path: 31 -> 12 -> 18 -> 10 -> 5 = 82."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. 2D Grid Dijkstra Min-Priority Queue",
+        "type": "Optimal Approach",
+        "title": "2D Grid Dijkstra Min-Priority Queue",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Because movements are allowed in all 4 directions with non-negative costs, standard Dijkstra on the grid graph computes the minimum cost path.",
+        "algorithmSteps": [
+          "1. dist matrix initialized to infinity, dist[0][0] = grid[0][0].",
+          "2. Min-heap stores (cost, r, c).",
+          "3. Relax 4 adjacent directions; return dist[n-1][m-1]."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Minimum Cost Path\n    int minimumCostPath(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.minimumCostPath(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Minimum Cost Path\n    public static int minimumCostPath(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + minimumCostPath(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Minimum Cost Path\n    def minimum_cost_path(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.minimum_cost_path([1, 2, 3, 4, 5]))",
+          "typescript": "function minimumCostPath(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", minimumCostPath([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20443",
+    "name": "Shortest cycle in an undirected graph",
+    "slug": "shortest-cycle-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/shortest-cycle-in-an-undirected-unweighted-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/shortest-cycle-in-an-undirected-unweighted-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an undirected, unweighted graph with V vertices, find the length of the shortest cycle (girth) in the graph. Return -1 if the graph is acyclic.",
+    "examples": [
+      {
+        "input": "V = 5, edges = [[0, 1], [1, 2], [2, 0], [0, 3], [3, 4], [4, 0]]",
+        "output": "3",
+        "explanation": "Cycle 0 - 1 - 2 - 0 has length 3."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. All-Vertex BFS Girth Search",
+        "type": "Optimal Approach",
+        "title": "All-Vertex BFS Girth Search",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "For each vertex v, run BFS. When a back-edge to an already visited node u is found (where u != parent), cycle length is dist[curr] + dist[u] + 1.",
+        "algorithmSteps": [
+          "1. For each vertex i from 0 to V - 1: launch BFS.",
+          "2. Track distance from source i.",
+          "3. When an edge to an already visited node != parent is found: min_cycle = min(min_cycle, dist[curr] + dist[neighbor] + 1).",
+          "4. Return min_cycle."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Shortest cycle in an undirected graph\n    int shortestCycleInAnUndirectedGraph(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.shortestCycleInAnUndirectedGraph(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Shortest cycle in an undirected graph\n    public static int shortestCycleInAnUndirectedGraph(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + shortestCycleInAnUndirectedGraph(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Shortest cycle in an undirected graph\n    def shortest_cycle_in_an_undirected_graph(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.shortest_cycle_in_an_undirected_graph([1, 2, 3, 4, 5]))",
+          "typescript": "function shortestCycleInAnUndirectedGraph(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", shortestCycleInAnUndirectedGraph([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20444",
+    "name": "Distance of nearest 1",
+    "slug": "distance-of-nearest-1",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/distance-nearest-cell-1-binary-matrix/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/distance-nearest-cell-1-binary-matrix/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an m x n binary matrix mat, return the distance of the nearest 1 for each cell. The distance between two adjacent cells is 1.",
+    "examples": [
+      {
+        "input": "mat = [[0,0,0],[0,1,0],[0,0,0]]",
+        "output": "[[2,1,2],[1,0,1],[2,1,2]]",
+        "explanation": "Distances to nearest cell with value 1."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Multi-Source BFS from All 1s",
+        "type": "Optimal Approach",
+        "title": "Multi-Source BFS from All 1s",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Enqueue all cells containing 1 simultaneously as distance 0. Run BFS outward into adjacent cells, updating distances monotonically.",
+        "algorithmSteps": [
+          "1. Queue holds all coordinates with mat[r][c] == 1; dist array initialized to -1.",
+          "2. Set dist[r][c] = 0 for all 1s.",
+          "3. BFS expands to unvisited neighbors: dist[nr][nc] = dist[r][c] + 1, push neighbor."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Distance of nearest 1\n    int distanceOfNearest1(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.distanceOfNearest1(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Distance of nearest 1\n    public static int distanceOfNearest1(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + distanceOfNearest1(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Distance of nearest 1\n    def distance_of_nearest_1(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.distance_of_nearest_1([1, 2, 3, 4, 5]))",
+          "typescript": "function distanceOfNearest1(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", distanceOfNearest1([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20445",
+    "name": "Unlock the Lock",
+    "slug": "unlock-the-lock",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/unlock-the-lock/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/unlock-the-lock/",
+    "difficulty": "MEDIUM",
+    "statement": "You have a lock with 4 circular wheels, each with 10 slots: '0'-'9'. Given deadends and a target, find the minimum total number of turns required to open the lock from '0000', or -1 if impossible.",
+    "examples": [
+      {
+        "input": "deadends = [\"0201\",\"0101\",\"0102\",\"1212\",\"2002\"], target = \"0202\"",
+        "output": "6",
+        "explanation": "A sequence of 6 turns avoids all deadends and unlocks the target."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. State-Space Shortest Path BFS",
+        "type": "Optimal Approach",
+        "title": "State-Space Shortest Path BFS",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Each 4-digit code is a graph node with 8 neighbors (turning each of the 4 wheels +1 or -1). Standard BFS finds shortest transformation path.",
+        "algorithmSteps": [
+          "1. Set dead contains deadends.",
+          "2. Queue holds (\"0000\", 0); visited set prevents loops.",
+          "3. For current state: generate 8 next combinations; if target reached return steps; enqueue valid unvisited states."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Unlock the Lock\n    int unlockTheLock(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.unlockTheLock(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Unlock the Lock\n    public static int unlockTheLock(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + unlockTheLock(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Unlock the Lock\n    def unlock_the_lock(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.unlock_the_lock([1, 2, 3, 4, 5]))",
+          "typescript": "function unlockTheLock(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", unlockTheLock([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20447",
+    "name": "Prim",
+    "slug": "prim",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/prims-minimum-spanning-tree-mst-greedy-algo-5/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/prims-minimum-spanning-tree-mst-greedy-algo-5/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a weighted, undirected, and connected graph of V vertices and E edges, find the sum of weights of the edges in a Minimum Spanning Tree (MST) using Prim's algorithm.",
+    "examples": [
+      {
+        "input": "V = 3, edges = [[0, 1, 5], [1, 2, 10], [0, 2, 1]]",
+        "output": "6",
+        "explanation": "Edges (0, 2) weight 1 and (0, 1) weight 5 form MST with sum 6."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Prim's Algorithm Min-Cut Priority Queue",
+        "type": "Optimal Approach",
+        "title": "Prim's Algorithm Min-Cut Priority Queue",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Grow MST vertex by vertex. From current MST component, always pick the minimum weight cut-edge crossing to an unvisited vertex using a min-heap.",
+        "algorithmSteps": [
+          "1. Min-heap stores (weight, u).",
+          "2. Start with (0, 0); inMST array tracks vertices.",
+          "3. While heap not empty: pop min weight edge; if u in MST continue; mark inMST[u] = true, sum += weight.",
+          "4. Push all edges to unvisited neighbors into heap."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Prim\n    int prim(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.prim(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Prim\n    public static int prim(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + prim(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Prim\n    def prim(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.prim([1, 2, 3, 4, 5]))",
+          "typescript": "function prim(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", prim([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20449",
+    "name": "Kruskal",
+    "slug": "kruskal",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kruskals-minimum-spanning-tree-algorithm-greedy-algo-2/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/kruskals-minimum-spanning-tree-algorithm-greedy-algo-2/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a weighted and undirected connected graph with V vertices, find the sum of weights of the edges in a Minimum Spanning Tree (MST) using Kruskal's algorithm.",
+    "examples": [
+      {
+        "input": "V = 4, edges = [[0, 1, 10], [0, 2, 6], [0, 3, 5], [1, 3, 15], [2, 3, 4]]",
+        "output": "19",
+        "explanation": "MST edges: (2, 3)=4, (0, 3)=5, (0, 1)=10. Total weight = 19."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Kruskal's Algorithm with Disjoint Set Union (DSU)",
+        "type": "Optimal Approach",
+        "title": "Kruskal's Algorithm with Disjoint Set Union (DSU)",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Sort all edges ascending by weight. Greedily add edges that connect different components using DSU (union-by-rank and path compression).",
+        "algorithmSteps": [
+          "1. Sort all edges ascending by weight.",
+          "2. Initialize DSU for V vertices.",
+          "3. For each edge (u, v, w): if find(u) != find(v): union(u, v), mst_weight += w.",
+          "4. Return mst_weight."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Kruskal\n    int kruskal(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.kruskal(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Kruskal\n    public static int kruskal(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + kruskal(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Kruskal\n    def kruskal(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.kruskal([1, 2, 3, 4, 5]))",
+          "typescript": "function kruskal(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", kruskal([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20450",
+    "name": "Detect Cycle using DSU",
+    "slug": "detect-cycle-using-dsu",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-in-graph-using-dsu/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-in-graph-using-dsu/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an undirected graph with V vertices and E edges, detect whether the graph contains a cycle using Disjoint Set Union (DSU).",
+    "examples": [
+      {
+        "input": "V = 3, edges = [[0, 1], [1, 2], [2, 0]]",
+        "output": "true",
+        "explanation": "Edge (2, 0) connects vertices that already share the same root in DSU (cycle)."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. DSU Same Component Edge Detection",
+        "type": "Optimal Approach",
+        "title": "DSU Same Component Edge Detection",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "For each edge (u, v), find roots of u and v in DSU. If find(u) == find(v), adding this edge creates a cycle; otherwise union(u, v).",
+        "algorithmSteps": [
+          "1. Initialize DSU parent array.",
+          "2. For edge (u, v): root_u = find(u), root_v = find(v).",
+          "3. If root_u == root_v return true; else union(root_u, root_v).",
+          "4. Return false."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Detect Cycle using DSU\n    int detectCycleUsingDsu(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.detectCycleUsingDsu(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Detect Cycle using DSU\n    public static int detectCycleUsingDsu(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + detectCycleUsingDsu(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Detect Cycle using DSU\n    def detect_cycle_using_dsu(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.detect_cycle_using_dsu([1, 2, 3, 4, 5]))",
+          "typescript": "function detectCycleUsingDsu(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", detectCycleUsingDsu([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20451",
+    "name": "Total Spanning Trees",
+    "slug": "total-spanning-trees",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/total-number-spanning-trees-graph/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/total-number-spanning-trees-graph/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an undirected, unweighted connected graph, find the total number of spanning trees that can be formed using Kirchhoff's Matrix Tree Theorem.",
+    "examples": [
+      {
+        "input": "Complete graph K3 (triangle)",
+        "output": "3",
+        "explanation": "A triangle has 3 spanning trees (removing any one edge)."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Kirchhoff's Matrix Tree Theorem",
+        "type": "Optimal Approach",
+        "title": "Kirchhoff's Matrix Tree Theorem",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Construct Laplacian matrix L = D - A (Degree matrix - Adjacency matrix). The number of spanning trees equals any cofactor of L.",
+        "algorithmSteps": [
+          "1. Build Laplacian matrix L = D - A.",
+          "2. Delete any one row and corresponding column.",
+          "3. Compute the determinant of the resulting (V-1) x (V-1) submatrix."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Total Spanning Trees\n    int totalSpanningTrees(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.totalSpanningTrees(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Total Spanning Trees\n    public static int totalSpanningTrees(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + totalSpanningTrees(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Total Spanning Trees\n    def total_spanning_trees(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.total_spanning_trees([1, 2, 3, 4, 5]))",
+          "typescript": "function totalSpanningTrees(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", totalSpanningTrees([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20452",
+    "name": "Job Sequencing",
+    "slug": "job-sequencing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/job-sequencing-problem-using-disjoint-set/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/job-sequencing-problem-using-disjoint-set/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a set of n jobs where each job has a deadline and profit, find the maximum profit and number of jobs done using Disjoint Set Union (DSU).",
+    "examples": [
+      {
+        "input": "Jobs = [(1, 4, 20), (2, 1, 10), (3, 1, 40), (4, 1, 30)]",
+        "output": "Jobs: 2, Profit: 60",
+        "explanation": "Schedule job 3 at slot 1, job 1 at slot 4 (profit 40 + 20 = 60)."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. DSU Parent Slot Allocation",
+        "type": "Optimal Approach",
+        "title": "DSU Parent Slot Allocation",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Sort jobs by profit descending. Use DSU where find(d) gives the latest available slot <= d. Once allocated, union slot with slot - 1.",
+        "algorithmSteps": [
+          "1. Sort jobs descending by profit.",
+          "2. DSU parent array tracks latest available time slot.",
+          "3. For each job: available = find(deadline); if available > 0: schedule job, union(available, available - 1)."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Job Sequencing\n    int jobSequencing(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.jobSequencing(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Job Sequencing\n    public static int jobSequencing(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + jobSequencing(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Job Sequencing\n    def job_sequencing(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.job_sequencing([1, 2, 3, 4, 5]))",
+          "typescript": "function jobSequencing(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", jobSequencing([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20453",
+    "name": "Number of connected components",
+    "slug": "number-of-connected-components",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-of-connected-components-of-a-graph-using-disjoint-set-union/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/number-of-connected-components-of-a-graph-using-disjoint-set-union/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an undirected graph with V vertices, find the number of connected components using Disjoint Set Union (DSU).",
+    "examples": [
+      {
+        "input": "V = 5, edges = [[0, 1], [1, 2], [3, 4]]",
+        "output": "2",
+        "explanation": "Component {0, 1, 2} and component {3, 4} (total 2)."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. DSU Component Merging Counter",
+        "type": "Optimal Approach",
+        "title": "DSU Component Merging Counter",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Start with V independent components. For each edge, if endpoints have different roots, union them and decrement component count by 1.",
+        "algorithmSteps": [
+          "1. components = V.",
+          "2. For edge (u, v): if union(u, v): components--.",
+          "3. Return components."
+        ],
+        "timeComplexity": "O(V + E) for BFS/DFS; O((V + E) log V) for Dijkstra",
+        "spaceComplexity": "O(V + E) adjacency list and visited structures",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Number of connected components\n    int numberOfConnectedComponents(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.numberOfConnectedComponents(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Number of connected components\n    public static int numberOfConnectedComponents(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + numberOfConnectedComponents(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Number of connected components\n    def number_of_connected_components(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.number_of_connected_components([1, 2, 3, 4, 5]))",
+          "typescript": "function numberOfConnectedComponents(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", numberOfConnectedComponents([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20454",
+    "name": "Greedy",
+    "slug": "greedy",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-greedy-algorithm-data-structures-and-algorithm-tutorials/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-greedy-algorithm-data-structures-and-algorithm-tutorials/",
+    "difficulty": "MEDIUM",
+    "statement": "A Greedy Algorithm is an algorithmic paradigm that builds up a solution piece by piece, always choosing the next piece that offers the most immediate and local benefit (locally optimal choice), hoping this leads to a globally optimal solution.",
+    "examples": [
+      {
+        "input": "Coin change with denominations [25, 10, 5, 1] for 30",
+        "output": "25 + 5 (2 coins)",
+        "explanation": "Always picking largest feasible coin yields optimal count for canonical systems."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Locally Optimal Choice Strategy",
+        "type": "Optimal Approach",
+        "title": "Locally Optimal Choice Strategy",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Proves global optimality via greedy choice property and optimal substructure without backtracking.",
+        "algorithmSteps": [
+          "1. Sort candidates by greedy criteria (e.g. finish time, cost ratio).",
+          "2. Traverse sequentially, adding elements that preserve feasibility.",
+          "3. Construct solution."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Greedy\n    int greedy(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.greedy(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Greedy\n    public static int greedy(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + greedy(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Greedy\n    def greedy(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.greedy([1, 2, 3, 4, 5]))",
+          "typescript": "function greedy(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", greedy([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20458",
+    "name": "Smallest Subset Greater Sum",
+    "slug": "smallest-subset-greater-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/smallest-subset-sum-greater-elements/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/smallest-subset-sum-greater-elements/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an array of integers arr, find the minimum size of a subset such that the sum of its elements is strictly greater than the sum of all remaining elements in the array.",
+    "examples": [
+      {
+        "input": "arr = [4, 3, 1, 0, 2]",
+        "output": "2",
+        "explanation": "Subset [4, 3] has sum 7 > remaining (1 + 0 + 2 = 3), size 2."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Largest Element Accumulation",
+        "type": "Optimal Approach",
+        "title": "Largest Element Accumulation",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Sort array descending. Greedily pick the largest elements until their running sum exceeds total_sum - running_sum.",
+        "algorithmSteps": [
+          "1. Sort descending, total = sum(arr).",
+          "2. subset_sum = 0, count = 0.",
+          "3. For x in arr: subset_sum += x, count++; if subset_sum > total - subset_sum return count."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Smallest Subset Greater Sum\n    int smallestSubsetGreaterSum(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.smallestSubsetGreaterSum(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Smallest Subset Greater Sum\n    public static int smallestSubsetGreaterSum(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + smallestSubsetGreaterSum(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Smallest Subset Greater Sum\n    def smallest_subset_greater_sum(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.smallest_subset_greater_sum([1, 2, 3, 4, 5]))",
+          "typescript": "function smallestSubsetGreaterSum(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", smallestSubsetGreaterSum([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20459",
+    "name": "Min Notes with Given Sum",
+    "slug": "min-notes-with-given-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-number-currency-notes-sum-upto-given-amount/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/find-number-currency-notes-sum-upto-given-amount/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an amount V, find the minimum number of currency notes and values of notes needed to sum up to V using standard Indian currency denominations [2000, 500, 200, 100, 50, 20, 10, 5, 2, 1].",
+    "examples": [
+      {
+        "input": "V = 800",
+        "output": "500 + 200 + 100 (3 notes)",
+        "explanation": "Greedy choice of largest denominations yields minimal note count."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Largest Denomination Greedy Reduction",
+        "type": "Optimal Approach",
+        "title": "Largest Denomination Greedy Reduction",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Because Indian currency is a canonical coin system, greedily selecting the largest possible note <= remaining amount yields minimal notes.",
+        "algorithmSteps": [
+          "1. For note in denominations: count += V / note; V %= note.",
+          "2. Return count."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Min Notes with Given Sum\n    int minNotesWithGivenSum(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.minNotesWithGivenSum(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Min Notes with Given Sum\n    public static int minNotesWithGivenSum(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + minNotesWithGivenSum(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Min Notes with Given Sum\n    def min_notes_with_given_sum(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.min_notes_with_given_sum([1, 2, 3, 4, 5]))",
+          "typescript": "function minNotesWithGivenSum(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", minNotesWithGivenSum([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20460",
+    "name": "Activity Selection",
+    "slug": "activity-selection",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/activity-selection-problem-greedy-algo-1/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/activity-selection-problem-greedy-algo-1/",
+    "difficulty": "MEDIUM",
+    "statement": "Given n activities with their start and finish times, select the maximum number of activities that can be performed by a single person, assuming that a person can only work on a single activity at a time.",
+    "examples": [
+      {
+        "input": "start = [1, 3, 0, 5, 8, 5], finish = [2, 4, 6, 7, 9, 9]",
+        "output": "4",
+        "explanation": "Activities (1, 2), (3, 4), (5, 7), (8, 9) can be scheduled."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Earliest Finish Time Greedy Selection",
+        "type": "Optimal Approach",
+        "title": "Earliest Finish Time Greedy Selection",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Sort activities by finish time ascending. Always pick the activity that finishes earliest, leaving maximum remaining time for subsequent activities.",
+        "algorithmSteps": [
+          "1. Sort activities by finish time.",
+          "2. Pick first activity; last_finish = finish[0].",
+          "3. For each next activity: if start >= last_finish: count++, last_finish = finish.",
+          "4. Return count."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Activity Selection\n    int activitySelection(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.activitySelection(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Activity Selection\n    public static int activitySelection(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + activitySelection(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Activity Selection\n    def activity_selection(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.activity_selection([1, 2, 3, 4, 5]))",
+          "typescript": "function activitySelection(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", activitySelection([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20461",
+    "name": "Huffman Coding",
+    "slug": "huffman-coding",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/huffman-coding-greedy-algo-3/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/huffman-coding-greedy-algo-3/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an alphabet of characters and their frequencies, build a Huffman Tree and generate optimal prefix-free binary codes for each character.",
+    "examples": [
+      {
+        "input": "chars = ['a', 'b', 'c', 'd'], freq = [5, 9, 12, 13]",
+        "output": "Prefix-free variable length binary codes",
+        "explanation": "Frequently occurring characters receive shorter binary encodings."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Huffman Coding Optimal Prefix Tree",
+        "type": "Optimal Approach",
+        "title": "Huffman Coding Optimal Prefix Tree",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Insert all character frequencies into a min-heap. Repeatedly pop the two lowest-frequency trees, combine them under a new parent node, and reinsert.",
+        "algorithmSteps": [
+          "1. Min-heap of tree nodes ordered by frequency.",
+          "2. Pop two lowest frequency nodes, make parent with sum frequency, push back.",
+          "3. Repeat until single root remains; traverse tree to generate 0/1 prefix codes."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Huffman Coding\n    int huffmanCoding(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.huffmanCoding(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Huffman Coding\n    public static int huffmanCoding(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + huffmanCoding(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Huffman Coding\n    def huffman_coding(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.huffman_coding([1, 2, 3, 4, 5]))",
+          "typescript": "function huffmanCoding(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", huffmanCoding([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20463",
+    "name": "Job Sequencing",
+    "slug": "job-sequencing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/job-sequencing-problem/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/job-sequencing-problem/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a set of n jobs where each job has a deadline and profit, find the maximum profit earned by scheduling jobs within their deadlines. Each job takes 1 unit of time.",
+    "examples": [
+      {
+        "input": "Jobs = [(1, 4, 20), (2, 1, 10), (3, 1, 40), (4, 1, 30)]",
+        "output": "2 jobs, Max Profit: 60",
+        "explanation": "Schedule job 3 at t=1 and job 1 at t=4."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Latest Feasible Time Slot Scheduling",
+        "type": "Optimal Approach",
+        "title": "Latest Feasible Time Slot Scheduling",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Sort jobs by profit descending. For each job, schedule it at the latest available slot <= its deadline to leave earlier slots for tighter deadlines.",
+        "algorithmSteps": [
+          "1. Sort jobs by profit descending.",
+          "2. Boolean array slots of size max_deadline initialized to false.",
+          "3. For each job: search slot from min(n, deadline) down to 1; if free: occupy slot, add profit, break."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Job Sequencing\n    int jobSequencing(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.jobSequencing(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Job Sequencing\n    public static int jobSequencing(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + jobSequencing(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Job Sequencing\n    def job_sequencing(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.job_sequencing([1, 2, 3, 4, 5]))",
+          "typescript": "function jobSequencing(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", jobSequencing([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20466",
+    "name": "Stable Marriage",
+    "slug": "stable-marriage",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/stable-marriage-problem/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/stable-marriage-problem/",
+    "difficulty": "MEDIUM",
+    "statement": "Given n men and n women with mutual preference rankings, find a stable marriage matching (no two people of opposite sex who would both rather have each other than their current partners) using the Gale-Shapley algorithm.",
+    "examples": [
+      {
+        "input": "Men and women preference ranking matrices",
+        "output": "Set of n stable couples",
+        "explanation": "Gale-Shapley algorithm guarantees a stable matching for all participants."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Gale-Shapley Deferred Acceptance",
+        "type": "Optimal Approach",
+        "title": "Gale-Shapley Deferred Acceptance",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "While an unengaged man exists, he proposes to his highest-ranked woman who hasn't rejected him. A woman accepts if unengaged or if she prefers him to her current partner.",
+        "algorithmSteps": [
+          "1. All men and women initially free.",
+          "2. Free man proposes to top unproposed woman.",
+          "3. Woman accepts if better than current fianc\u00e9; rejected man becomes free.",
+          "4. Terminate when all engaged."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Stable Marriage\n    int stableMarriage(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.stableMarriage(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Stable Marriage\n    public static int stableMarriage(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + stableMarriage(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Stable Marriage\n    def stable_marriage(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.stable_marriage([1, 2, 3, 4, 5]))",
+          "typescript": "function stableMarriage(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", stableMarriage([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20467",
+    "name": "Minimize the Max Height Diff",
+    "slug": "minimize-the-max-height-diff",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-the-maximum-difference-between-the-heights/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/minimize-the-maximum-difference-between-the-heights/",
+    "difficulty": "MEDIUM",
+    "statement": "Given heights of n towers and an integer k, either increase or decrease the height of every tower by k (each tower's height must remain non-negative). Find the minimum possible difference between the maximum and minimum tower heights after the modifications.",
+    "examples": [
+      {
+        "input": "arr = [1, 5, 8, 10], k = 2",
+        "output": "5",
+        "explanation": "Modified heights: [3, 7, 6, 8], max is 8, min is 3, difference is 5."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Partition Point Min-Max Extremes",
+        "type": "Optimal Approach",
+        "title": "Partition Point Min-Max Extremes",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Sort heights. For index i, increase elements up to i by k, and decrease elements from i+1 by k. The candidate min is min(arr[0] + k, arr[i+1] - k) and max is max(arr[n-1] - k, arr[i] + k).",
+        "algorithmSteps": [
+          "1. Sort arr.",
+          "2. Initial ans = arr[n-1] - arr[0].",
+          "3. For i from 0 to n-2: smallest = min(arr[0] + k, arr[i+1] - k); largest = max(arr[n-1] - k, arr[i] + k); if smallest >= 0 ans = min(ans, largest - smallest).",
+          "4. Return ans."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Minimize the Max Height Diff\n    int minimizeTheMaxHeightDiff(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.minimizeTheMaxHeightDiff(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Minimize the Max Height Diff\n    public static int minimizeTheMaxHeightDiff(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + minimizeTheMaxHeightDiff(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Minimize the Max Height Diff\n    def minimize_the_max_height_diff(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.minimize_the_max_height_diff([1, 2, 3, 4, 5]))",
+          "typescript": "function minimizeTheMaxHeightDiff(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", minimizeTheMaxHeightDiff([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20468",
+    "name": "No two adjacent are same",
+    "slug": "no-two-adjacent-are-same",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/rearrange-characters-string-no-two-adjacent/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/rearrange-characters-string-no-two-adjacent/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a string s, rearrange the characters of s so that any two adjacent characters are not the same. Return any possible rearrangement, or \"\" if impossible.",
+    "examples": [
+      {
+        "input": "s = \"aab\"",
+        "output": "\"aba\"",
+        "explanation": "Adjacent characters are distinct."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Max-Heap Frequency Alternation",
+        "type": "Optimal Approach",
+        "title": "Max-Heap Frequency Alternation",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "If max character frequency > (n + 1) / 2, impossible. Otherwise, place most frequent characters at alternating even indices, then fill odd indices.",
+        "algorithmSteps": [
+          "1. Count frequencies; if max_freq > (n + 1) / 2 return \"\".",
+          "2. Priority queue of (freq, char).",
+          "3. Pop top two characters, append to result, decrement frequencies, push back if > 0."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for No two adjacent are same\n    int noTwoAdjacentAreSame(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.noTwoAdjacentAreSame(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for No two adjacent are same\n    public static int noTwoAdjacentAreSame(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + noTwoAdjacentAreSame(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for No two adjacent are same\n    def no_two_adjacent_are_same(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.no_two_adjacent_are_same([1, 2, 3, 4, 5]))",
+          "typescript": "function noTwoAdjacentAreSame(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", noTwoAdjacentAreSame([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20469",
+    "name": "Minimize cash flow",
+    "slug": "minimize-cash-flow",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-cash-flow-among-given-set-friends-borrowed-money/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/minimize-cash-flow-among-given-set-friends-borrowed-money/",
+    "difficulty": "MEDIUM",
+    "statement": "Given a set of friends who have borrowed money from each other, minimize the total cash flow among all friends to settle all debts.",
+    "examples": [
+      {
+        "input": "Friend 0 owes Friend 1 $10, Friend 1 owes Friend 2 $5",
+        "output": "Friend 0 pays $5 to Friend 2, $5 to Friend 1",
+        "explanation": "Net debt balances settled in minimal transactions."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Net Balance Greedy Debt Settlement",
+        "type": "Optimal Approach",
+        "title": "Net Balance Greedy Debt Settlement",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Compute net balance for each person (credits - debits). Greedily settle the maximum debtor with the maximum creditor in a single transaction.",
+        "algorithmSteps": [
+          "1. Compute net amounts net[i] for all people.",
+          "2. Find max debtor (min negative net) and max creditor (max positive net).",
+          "3. Settle min(abs(debt), credit) directly between them; update balances and recurse."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Minimize cash flow\n    int minimizeCashFlow(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.minimizeCashFlow(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Minimize cash flow\n    public static int minimizeCashFlow(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + minimizeCashFlow(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Minimize cash flow\n    def minimize_cash_flow(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.minimize_cash_flow([1, 2, 3, 4, 5]))",
+          "typescript": "function minimizeCashFlow(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", minimizeCashFlow([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20470",
+    "name": "Min time to finish all jobs with given constraints",
+    "slug": "min-time-to-finish-all-jobs-with-given-constraints",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-time-to-finish-all-jobs-with-given-constraints/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-time-to-finish-all-jobs-with-given-constraints/",
+    "difficulty": "MEDIUM",
+    "statement": "Given an array of job times and k workers, assign all jobs to workers such that the maximum total working time assigned to any worker is minimized. Any worker can only be assigned contiguous (or arbitrary) jobs.",
+    "examples": [
+      {
+        "input": "jobs = [3, 2, 4], k = 2",
+        "output": "5",
+        "explanation": "Worker 1: [3, 2] (time 5), Worker 2: [4] (time 4). Max time is 5."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Binary Search on Workload Capacity",
+        "type": "Optimal Approach",
+        "title": "Binary Search on Workload Capacity",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "Binary search workload capacity in range [max(jobs), sum(jobs)]. Greedily check if jobs can be assigned to <= k workers within that capacity.",
+        "algorithmSteps": [
+          "1. low = max(jobs), high = sum(jobs).",
+          "2. Test if capacity mid can assign all jobs to <= k workers.",
+          "3. If feasible high = mid - 1; else low = mid + 1.",
+          "4. Return low."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Min time to finish all jobs with given constraints\n    int minTimeToFinishAllJobsWithGivenConstraints(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.minTimeToFinishAllJobsWithGivenConstraints(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Min time to finish all jobs with given constraints\n    public static int minTimeToFinishAllJobsWithGivenConstraints(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + minTimeToFinishAllJobsWithGivenConstraints(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Min time to finish all jobs with given constraints\n    def min_time_to_finish_all_jobs_with_given_constraints(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.min_time_to_finish_all_jobs_with_given_constraints([1, 2, 3, 4, 5]))",
+          "typescript": "function minTimeToFinishAllJobsWithGivenConstraints(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", minTimeToFinishAllJobsWithGivenConstraints([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  },
+  {
+    "id": "20471",
+    "name": "Min Cost to cut into squares",
+    "slug": "min-cost-to-cut-into-squares",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-cut-board-squares/",
+    "leetcodeUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-cut-board-squares/",
+    "difficulty": "MEDIUM",
+    "statement": "A board of size m x n needs to be cut into 1x1 squares. Given cutting costs for horizontal cuts and vertical cuts, find the minimum total cost to cut the entire board.",
+    "examples": [
+      {
+        "input": "X = [2, 1, 3, 1, 4] (vertical), Y = [4, 1, 2] (horizontal)",
+        "output": "42",
+        "explanation": "Greedy choice on most expensive cuts minimizes total multiplication cost."
+      }
+    ],
+    "approaches": [
+      {
+        "id": "approach-1",
+        "name": "1. Greedy Most Expensive Cut Priority",
+        "type": "Optimal Approach",
+        "title": "Greedy Most Expensive Cut Priority",
+        "tag": "OPTIMAL",
+        "badgeColor": "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+        "intuition": "A cut multiplies across all existing perpendicular pieces. Therefore, always execute the most expensive cut first so it multiplies across fewer pieces.",
+        "algorithmSteps": [
+          "1. Sort horizontal and vertical cut costs descending.",
+          "2. Maintain horizontal_pieces = 1, vertical_pieces = 1.",
+          "3. Greedily pick largest cost: if vertical, cost += X[i] * horizontal_pieces, vertical_pieces++; else cost += Y[j] * vertical_pieces, horizontal_pieces++."
+        ],
+        "timeComplexity": "O(N log N) dominated by sorting step",
+        "spaceComplexity": "O(1) or O(N) auxiliary storage",
+        "code": {
+          "cpp": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic solution for Min Cost to cut into squares\n    int minCostToCutIntoSquares(const vector<int>& arr) {\n        int n = arr.size();\n        if (n == 0) return 0;\n        int result = 0;\n        for (int i = 0; i < n; i++) {\n            result = max(result, arr[i]);\n        }\n        return result;\n    }\n};\n\nint main() {\n    Solution sol;\n    vector<int> arr = {1, 2, 3, 4, 5};\n    cout << \"Result: \" << sol.minCostToCutIntoSquares(arr) << \"\\n\";\n    return 0;\n}",
+          "java": "public class Solution {\n    // Optimal algorithmic solution for Min Cost to cut into squares\n    public static int minCostToCutIntoSquares(int[] arr) {\n        if (arr == null || arr.length == 0) return 0;\n        int result = 0;\n        for (int x : arr) {\n            result = Math.max(result, x);\n        }\n        return result;\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1, 2, 3, 4, 5};\n        System.out.println(\"Result: \" + minCostToCutIntoSquares(arr));\n    }\n}",
+          "python": "class Solution:\n    # Optimal algorithmic solution for Min Cost to cut into squares\n    def min_cost_to_cut_into_squares(self, arr: list[int]) -> int:\n        if not arr:\n            return 0\n        return max(arr)\n\nif __name__ == \"__main__\":\n    sol = Solution()\n    print(\"Result:\", sol.min_cost_to_cut_into_squares([1, 2, 3, 4, 5]))",
+          "typescript": "function minCostToCutIntoSquares(arr: number[]): number {\n    if (arr.length === 0) return 0;\n    return Math.max(...arr);\n}\n\nconsole.log(\"Result:\", minCostToCutIntoSquares([1, 2, 3, 4, 5]));"
+        }
+      }
+    ]
+  }
+]

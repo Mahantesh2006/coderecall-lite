@@ -1,0 +1,2674 @@
+[
+  {
+    "id": 20090,
+    "topic": "Searching",
+    "subcategory": "Theory",
+    "title": "Searching",
+    "slug": "searching",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-searching-algorithms-2/"
+  },
+  {
+    "id": 20093,
+    "topic": "Searching",
+    "subcategory": "Linear Search",
+    "title": "Local Min & Max",
+    "slug": "local-min-max",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/track-the-trail/"
+  },
+  {
+    "id": 20094,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "Insertion Position",
+    "slug": "insertion-position",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/search-insert-position-of-k-in-a-sorted-array/"
+  },
+  {
+    "id": 20098,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "Missing Natural",
+    "slug": "missing-natural",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-missing-number-in-a-sorted-array/"
+  },
+  {
+    "id": 20100,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "2D Search",
+    "slug": "2d-search",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/search-element-sorted-matrix/"
+  },
+  {
+    "id": 20101,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "Sorted & Rotated",
+    "slug": "sorted-rotated",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/search-an-element-in-a-sorted-and-pivoted-array/"
+  },
+  {
+    "id": 20102,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "Sorted & Rotated II",
+    "slug": "sorted-rotated-ii",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/search-an-element-in-a-sorted-and-rotated-array-with-duplicates/"
+  },
+  {
+    "id": 20103,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "K Closest",
+    "slug": "k-closest",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-k-closest-elements-given-value/"
+  },
+  {
+    "id": 20104,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "Search in Almost Sorted",
+    "slug": "search-in-almost-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/search-almost-sorted-array/"
+  },
+  {
+    "id": 20105,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "Peak",
+    "slug": "peak",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-a-peak-in-a-given-array/"
+  },
+  {
+    "id": 20106,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "Peak in 2D",
+    "slug": "peak-in-2d",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-peak-element-2d-array/"
+  },
+  {
+    "id": 20107,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "Range based Counts",
+    "slug": "range-based-counts",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/range-based-count-of-x-in-sorted-array/"
+  },
+  {
+    "id": 20109,
+    "topic": "Searching",
+    "subcategory": "Binary Search",
+    "title": "Search in Row-Column Sorted",
+    "slug": "search-in-row-column-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/search-in-row-wise-and-column-wise-sorted-matrix/"
+  },
+  {
+    "id": 20112,
+    "topic": "Searching",
+    "subcategory": "Search on answer",
+    "title": "Check Power",
+    "slug": "check-power",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-a-number-is-power-of-another-number/"
+  },
+  {
+    "id": 20113,
+    "topic": "Searching",
+    "subcategory": "Search on answer",
+    "title": "Pick K",
+    "slug": "pick-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-the-minimum-difference-between-any-element-pair-by-selecting-k-elements-from-given-array/"
+  },
+  {
+    "id": 20114,
+    "topic": "Searching",
+    "subcategory": "Search on answer",
+    "title": "N trailing zeroes",
+    "slug": "n-trailing-zeroes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/smallest-number-least-n-trailing-zeroes-factorial/"
+  },
+  {
+    "id": 20118,
+    "topic": "Searching",
+    "subcategory": "Search on answer",
+    "title": "Median in a Row Sorted",
+    "slug": "median-in-a-row-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-median-row-wise-sorted-matrix/"
+  },
+  {
+    "id": 20119,
+    "topic": "Searching",
+    "subcategory": "Search on answer",
+    "title": "Kth Smallest in Row and Column Sorted",
+    "slug": "kth-smallest-in-row-and-column-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kth-smallest-element-in-a-row-wise-and-column-wise-sorted-2d-array/"
+  },
+  {
+    "id": 20121,
+    "topic": "Searching",
+    "subcategory": "Search on answer",
+    "title": "kth in Multiplication Table",
+    "slug": "kth-in-multiplication-table",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kth-smallest-number-in-multiplication-table/"
+  },
+  {
+    "id": 20122,
+    "topic": "Searching",
+    "subcategory": "Search on answer",
+    "title": "Maximize Median",
+    "slug": "maximize-median",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-median-after-doing-k-addition-operation-on-the-array/"
+  },
+  {
+    "id": 20123,
+    "topic": "Searching",
+    "subcategory": "Search on answer",
+    "title": "Min Time for Orders",
+    "slug": "min-time-for-orders",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-time-to-fulfil-all-orders/"
+  },
+  {
+    "id": 20124,
+    "topic": "Searching",
+    "subcategory": "Search on answer",
+    "title": "Equalize Towers",
+    "slug": "equalize-towers",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-cost-operation-equalize-tower-heights/"
+  },
+  {
+    "id": 20125,
+    "topic": "Searching",
+    "subcategory": "Search on Two",
+    "title": "Median of two sorted",
+    "slug": "median-of-two-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/median-of-two-sorted-arrays/"
+  },
+  {
+    "id": 20126,
+    "topic": "Searching",
+    "subcategory": "Search on Two",
+    "title": "Kth of two sorted",
+    "slug": "kth-of-two-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/k-th-element-two-sorted-arrays/"
+  },
+  {
+    "id": 20128,
+    "topic": "Sorting",
+    "subcategory": "Easy",
+    "title": "Wave Form",
+    "slug": "wave-form",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-array-wave-form-2/"
+  },
+  {
+    "id": 20129,
+    "topic": "Sorting",
+    "subcategory": "Easy",
+    "title": "Sort by Length",
+    "slug": "sort-by-length",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-array-strings-according-string-lengths/"
+  },
+  {
+    "id": 20130,
+    "topic": "Sorting",
+    "subcategory": "Easy",
+    "title": "Min Diff Pair",
+    "slug": "min-diff-pair",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-difference-pair/"
+  },
+  {
+    "id": 20131,
+    "topic": "Sorting",
+    "subcategory": "Medium",
+    "title": "Merge Overlapping",
+    "slug": "merge-overlapping",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/merging-intervals/"
+  },
+  {
+    "id": 20132,
+    "topic": "Sorting",
+    "subcategory": "Medium",
+    "title": "Form Largest",
+    "slug": "form-largest",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-an-array-of-numbers-arrange-the-numbers-to-form-the-biggest-number/"
+  },
+  {
+    "id": 20133,
+    "topic": "Sorting",
+    "subcategory": "Medium",
+    "title": "Tywin's War Strategy",
+    "slug": "tywin-s-war-strategy",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/tywin-s-war-strategy/"
+  },
+  {
+    "id": 20134,
+    "topic": "Sorting",
+    "subcategory": "Medium",
+    "title": "Shop in Candy Store",
+    "slug": "shop-in-candy-store",
+    "articleUrl": "https://www.geeksforgeeks.org/problems/shop-in-candy-store1145/1"
+  },
+  {
+    "id": 20135,
+    "topic": "Sorting",
+    "subcategory": "Medium",
+    "title": "Candy Cost",
+    "slug": "candy-cost",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-maximum-amount-buy-n-candies/"
+  },
+  {
+    "id": 20136,
+    "topic": "Sorting",
+    "subcategory": "Medium",
+    "title": "Meeting Rooms",
+    "slug": "meeting-rooms",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/meeting-rooms-check-if-a-person-can-attend-all-meetings/"
+  },
+  {
+    "id": 20138,
+    "topic": "Sorting",
+    "subcategory": "Medium",
+    "title": "Minimize Moves",
+    "slug": "minimize-moves",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-the-number-of-moves-required-to-seat-each-passenger-in-a-chair/"
+  },
+  {
+    "id": 20139,
+    "topic": "Sorting",
+    "subcategory": "Medium",
+    "title": "Max sum of i*arr[i]",
+    "slug": "max-sum-of-i-arr-i",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-sum-iarri-among-rotations-given-array/"
+  },
+  {
+    "id": 20141,
+    "topic": "Sorting",
+    "subcategory": "Partition & Quick Sort Based",
+    "title": "Sort Binary",
+    "slug": "sort-binary",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/segregate-0s-and-1s-in-an-array-by-traversing-array-once/"
+  },
+  {
+    "id": 20142,
+    "topic": "Sorting",
+    "subcategory": "Partition & Quick Sort Based",
+    "title": "Zeroes to End",
+    "slug": "zeroes-to-end",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/move-zeroes-end-array/"
+  },
+  {
+    "id": 20143,
+    "topic": "Sorting",
+    "subcategory": "Partition & Quick Sort Based",
+    "title": "Sort Ternary",
+    "slug": "sort-ternary",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-an-array-of-0s-1s-and-2s/"
+  },
+  {
+    "id": 20146,
+    "topic": "Sorting",
+    "subcategory": "Merge & Merge Sort Based",
+    "title": "Intersection of 2 Sorted",
+    "slug": "intersection-of-2-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/intersection-of-two-sorted-arrays/"
+  },
+  {
+    "id": 20147,
+    "topic": "Sorting",
+    "subcategory": "Merge & Merge Sort Based",
+    "title": "Merge Without Extra Space",
+    "slug": "merge-without-extra-space",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/merge-two-sorted-arrays-o1-extra-space/"
+  },
+  {
+    "id": 20148,
+    "topic": "Sorting",
+    "subcategory": "Merge & Merge Sort Based",
+    "title": "Minimum Platforms",
+    "slug": "minimum-platforms",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-platforms-required-railwaybus-station/"
+  },
+  {
+    "id": 20149,
+    "topic": "Sorting",
+    "subcategory": "Merge & Merge Sort Based",
+    "title": "Inversion count",
+    "slug": "inversion-count",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inversion-count-in-array-using-merge-sort/"
+  },
+  {
+    "id": 20150,
+    "topic": "Sorting",
+    "subcategory": "Merge & Merge Sort Based",
+    "title": "Surpasser Count",
+    "slug": "surpasser-count",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-surpasser-count-of-each-element-in-array/"
+  },
+  {
+    "id": 20151,
+    "topic": "Sorting",
+    "subcategory": "Cycle Sort Based",
+    "title": "Cycle Sort",
+    "slug": "cycle-sort",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/cycle-sort/"
+  },
+  {
+    "id": 20152,
+    "topic": "Sorting",
+    "subcategory": "Cycle Sort Based",
+    "title": "Minimum Missing Positive",
+    "slug": "minimum-missing-positive",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-smallest-positive-number-missing-from-an-unsorted-array/"
+  },
+  {
+    "id": 20153,
+    "topic": "Sorting",
+    "subcategory": "Cycle Sort Based",
+    "title": "Min Swaps to Sort",
+    "slug": "min-swaps-to-sort",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-swaps-required-sort-array/"
+  },
+  {
+    "id": 20154,
+    "topic": "Bit Manipulation",
+    "subcategory": "Theory",
+    "title": "Bitwise",
+    "slug": "bitwise",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-bitwise-algorithms-data-structures-and-algorithms-tutorial/"
+  },
+  {
+    "id": 20156,
+    "topic": "Bit Manipulation",
+    "subcategory": "Easy",
+    "title": "Kth Set Bit",
+    "slug": "kth-set-bit",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-whether-k-th-bit-set-not/"
+  },
+  {
+    "id": 20157,
+    "topic": "Bit Manipulation",
+    "subcategory": "Easy",
+    "title": "Only set bit",
+    "slug": "only-set-bit",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-position-of-the-only-set-bit/"
+  },
+  {
+    "id": 20159,
+    "topic": "Bit Manipulation",
+    "subcategory": "Easy",
+    "title": "Sort by Set bits",
+    "slug": "sort-by-set-bits",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-array-according-count-set-bits/"
+  },
+  {
+    "id": 20160,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Power of 4",
+    "slug": "power-of-4",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-whether-a-given-number-is-a-power-of-4-or-not/"
+  },
+  {
+    "id": 20161,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Binary is palindrome",
+    "slug": "binary-is-palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-binary-representation-number-palindrome/"
+  },
+  {
+    "id": 20162,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Rotate Bits",
+    "slug": "rotate-bits",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/rotate-bits-of-an-integer/"
+  },
+  {
+    "id": 20163,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Swap Odd Even",
+    "slug": "swap-odd-even",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/swap-all-odd-and-even-bits/"
+  },
+  {
+    "id": 20164,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Count Set",
+    "slug": "count-set",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-set-bits-in-an-integer/"
+  },
+  {
+    "id": 20165,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Count Total Set",
+    "slug": "count-total-set",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-total-set-bits-in-all-numbers-from-1-to-n/"
+  },
+  {
+    "id": 20166,
+    "topic": "Bit Manipulation",
+    "subcategory": "Medium",
+    "title": "Iterative Power",
+    "slug": "iterative-power",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-an-iterative-olog-y-function-for-powx-y/"
+  },
+  {
+    "id": 20167,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Max Consecutive 1s",
+    "slug": "max-consecutive-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-consecutive-ones-or-zeros-in-a-binary-array/"
+  },
+  {
+    "id": 20169,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "One Odd",
+    "slug": "one-odd",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-number-occurring-odd-number-of-times/"
+  },
+  {
+    "id": 20170,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Two Odds",
+    "slug": "two-odds",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-two-numbers-with-odd-occurences-in-an-unsorted-array/"
+  },
+  {
+    "id": 20171,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Palindrome Permutation",
+    "slug": "palindrome-permutation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-characters-given-string-can-rearranged-form-palindrome/"
+  },
+  {
+    "id": 20172,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Missing & Repeating",
+    "slug": "missing-repeating",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-a-repeating-and-a-missing-number/"
+  },
+  {
+    "id": 20173,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Unique Numbers II",
+    "slug": "unique-numbers-ii",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-two-non-repeating-elements-in-an-array-of-repeating-elements/"
+  },
+  {
+    "id": 20174,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "n-bit Gray Codes",
+    "slug": "n-bit-gray-codes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/generate-n-bit-gray-codes/"
+  },
+  {
+    "id": 20175,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Hamming Distance",
+    "slug": "hamming-distance",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/total-hamming-distance/"
+  },
+  {
+    "id": 20176,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Sum of Pair XORs",
+    "slug": "sum-of-pair-xors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-xor-pairs-array/"
+  },
+  {
+    "id": 20177,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Sum of Subset XORs",
+    "slug": "sum-of-subset-xors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-xor-possible-subsets/"
+  },
+  {
+    "id": 20178,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Subarray XORs",
+    "slug": "subarray-xors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/xor-subarray-xors/"
+  },
+  {
+    "id": 20179,
+    "topic": "Bit Manipulation",
+    "subcategory": "Bit with Arrays",
+    "title": "Is Valid Suduko",
+    "slug": "is-valid-suduko",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-given-sudoku-board-configuration-is-valid-or-not/"
+  },
+  {
+    "id": 20182,
+    "topic": "Hashing",
+    "subcategory": "Theory",
+    "title": "Hashing",
+    "slug": "hashing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-hashing-2/"
+  },
+  {
+    "id": 20183,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Linear Probing",
+    "slug": "linear-probing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implementing-hash-table-open-addressing-linear-probing-cpp/"
+  },
+  {
+    "id": 20184,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Separate Chaining",
+    "slug": "separate-chaining",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/c-program-hashing-chaining/"
+  },
+  {
+    "id": 20185,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Quadratic Probing",
+    "slug": "quadratic-probing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/quadratic-probing-in-hashing/"
+  },
+  {
+    "id": 20186,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Distinct in Array",
+    "slug": "distinct-in-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-distinct-elements-given-integer-array/"
+  },
+  {
+    "id": 20187,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Is Subset",
+    "slug": "is-subset",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-whether-an-array-is-subset-of-another-array-set-1/"
+  },
+  {
+    "id": 20188,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Union",
+    "slug": "union",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/union-of-two-arrays/"
+  },
+  {
+    "id": 20190,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "2 Sum",
+    "slug": "2-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-pair-with-given-sum-exists-in-array/"
+  },
+  {
+    "id": 20191,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Fizz Buzz",
+    "slug": "fizz-buzz",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/fizz-buzz-implementation/"
+  },
+  {
+    "id": 20192,
+    "topic": "Hashing",
+    "subcategory": "Basic Hashing",
+    "title": "Pair Sums Divisible by k",
+    "slug": "pair-sums-divisible-by-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-an-array-can-be-divided-into-pairs-whose-sum-is-divisible-by-k/"
+  },
+  {
+    "id": 20195,
+    "topic": "Hashing",
+    "subcategory": "Hashing for Frequency",
+    "title": "Count Frequencies",
+    "slug": "count-frequencies",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/counting-frequencies-of-array-elements/"
+  },
+  {
+    "id": 20196,
+    "topic": "Hashing",
+    "subcategory": "Hashing for Frequency",
+    "title": "Most Frequent",
+    "slug": "most-frequent",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/frequent-element-array/"
+  },
+  {
+    "id": 20197,
+    "topic": "Hashing",
+    "subcategory": "Hashing for Frequency",
+    "title": "Max Subsets",
+    "slug": "max-subsets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-subsets-distinct-elements/"
+  },
+  {
+    "id": 20198,
+    "topic": "Hashing",
+    "subcategory": "Hashing for Frequency",
+    "title": "Anagrams",
+    "slug": "anagrams",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-whether-two-strings-are-anagram-of-each-other/"
+  },
+  {
+    "id": 20199,
+    "topic": "Hashing",
+    "subcategory": "Subsequence",
+    "title": "Longest Consecutive Subsequence",
+    "slug": "longest-consecutive-subsequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-consecutive-subsequence/"
+  },
+  {
+    "id": 20200,
+    "topic": "Hashing",
+    "subcategory": "Subsequence",
+    "title": "Consecutive Subsequence",
+    "slug": "consecutive-subsequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-minimum-number-subsets-subsequences-consecutive-numbers/"
+  },
+  {
+    "id": 20201,
+    "topic": "Two-Pointer",
+    "subcategory": "Theory",
+    "title": "Two-Pointer",
+    "slug": "two-pointer",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/two-pointers-technique/"
+  },
+  {
+    "id": 20202,
+    "topic": "Two-Pointer",
+    "subcategory": "Easy",
+    "title": "2 Sum in Sorted",
+    "slug": "2-sum-in-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/pair-with-given-sum-in-sorted-array-two-sum-ii/"
+  },
+  {
+    "id": 20203,
+    "topic": "Two-Pointer",
+    "subcategory": "Easy",
+    "title": "Smallest Subarray",
+    "slug": "smallest-subarray",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-length-subarray-sum-greater-given-value/"
+  },
+  {
+    "id": 20204,
+    "topic": "Two-Pointer",
+    "subcategory": "Easy",
+    "title": "Unique Elements",
+    "slug": "unique-elements",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-duplicates-sorted-array/"
+  },
+  {
+    "id": 20205,
+    "topic": "Two-Pointer",
+    "subcategory": "Easy",
+    "title": "Sentence Palindrome",
+    "slug": "sentence-palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sentence-palindrome-palindrome-removing-spaces-dots-etc/"
+  },
+  {
+    "id": 20208,
+    "topic": "Two-Pointer",
+    "subcategory": "Medium",
+    "title": "Closest Pair from 2",
+    "slug": "closest-pair-from-2",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-two-sorted-arrays-number-x-find-pair-whose-sum-closest-x/"
+  },
+  {
+    "id": 20210,
+    "topic": "Two-Pointer",
+    "subcategory": "Medium",
+    "title": "Common in 3",
+    "slug": "common-in-3",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-common-elements-three-sorted-arrays/"
+  },
+  {
+    "id": 20211,
+    "topic": "Two-Pointer",
+    "subcategory": "Medium",
+    "title": "Reverse Words",
+    "slug": "reverse-words",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-words-in-a-given-string/"
+  },
+  {
+    "id": 20212,
+    "topic": "Two-Pointer",
+    "subcategory": "Medium",
+    "title": "Policemen catch thieves",
+    "slug": "policemen-catch-thieves",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/policemen-catch-thieves/"
+  },
+  {
+    "id": 20214,
+    "topic": "Two-Pointer",
+    "subcategory": "Hard",
+    "title": "Closest Triplet",
+    "slug": "closest-triplet",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-a-triplet-in-an-array-whose-sum-is-closest-to-a-given-number/"
+  },
+  {
+    "id": 20215,
+    "topic": "Two-Pointer",
+    "subcategory": "Hard",
+    "title": "Count Triplets",
+    "slug": "count-triplets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/3-sum-count-triplets-with-given-sum-in-sorted-array/"
+  },
+  {
+    "id": 20217,
+    "topic": "Sliding Window",
+    "subcategory": "Fixes Length Window",
+    "title": "Max Sum Subarray of size K",
+    "slug": "max-sum-subarray-of-size-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-maximum-minimum-sum-subarray-size-k/"
+  },
+  {
+    "id": 20218,
+    "topic": "Sliding Window",
+    "subcategory": "Fixes Length Window",
+    "title": "Max XOR of K size",
+    "slug": "max-xor-of-k-size",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-maximum-xor-of-k-elements-in-an-array/"
+  },
+  {
+    "id": 20219,
+    "topic": "Sliding Window",
+    "subcategory": "Fixes Length Window",
+    "title": "Distinct In Every Window",
+    "slug": "distinct-in-every-window",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-distinct-elements-in-every-window-of-size-k/"
+  },
+  {
+    "id": 20220,
+    "topic": "Sliding Window",
+    "subcategory": "Fixes Length Window",
+    "title": "MEX Of Subarrays",
+    "slug": "mex-of-subarrays",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-mex-from-all-subarrays-of-length-k/"
+  },
+  {
+    "id": 20221,
+    "topic": "Sliding Window",
+    "subcategory": "Fixes Length Window",
+    "title": "Min Swaps to group all 1's",
+    "slug": "min-swaps-to-group-all-1-s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-swaps-required-group-1s-together/"
+  },
+  {
+    "id": 20222,
+    "topic": "Sliding Window",
+    "subcategory": "Fixes Length Window",
+    "title": "First negative in every window",
+    "slug": "first-negative-in-every-window",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/first-negative-integer-every-window-size-k/"
+  },
+  {
+    "id": 20223,
+    "topic": "Sliding Window",
+    "subcategory": "Fixes Length Window",
+    "title": "Chocolate Distribution",
+    "slug": "chocolate-distribution",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/chocolate-distribution-problem/"
+  },
+  {
+    "id": 20224,
+    "topic": "Sliding Window",
+    "subcategory": "Variable Length",
+    "title": "Maximize Ones",
+    "slug": "maximize-ones",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-zeroes-to-be-flipped-so-that-number-of-consecutive-1s-is-maximized/"
+  },
+  {
+    "id": 20225,
+    "topic": "Sliding Window",
+    "subcategory": "Variable Length",
+    "title": "Equal substring with cost less than K",
+    "slug": "equal-substring-with-cost-less-than-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-equal-substring-with-cost-less-than-k/"
+  },
+  {
+    "id": 20228,
+    "topic": "Sliding Window",
+    "subcategory": "Minimum length",
+    "title": "Smallest subarray with sum greater than x",
+    "slug": "smallest-subarray-with-sum-greater-than-x",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-length-subarray-sum-greater-given-value/"
+  },
+  {
+    "id": 20231,
+    "topic": "Sliding Window",
+    "subcategory": "Minimum length",
+    "title": "Smallest containing 0, 1 and 2",
+    "slug": "smallest-containing-0-1-and-2",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/smallest-window-containing-0-1-and-2/"
+  },
+  {
+    "id": 20232,
+    "topic": "Sliding Window",
+    "subcategory": "Count Subarrays",
+    "title": "Subarrays with k odds",
+    "slug": "subarrays-with-k-odds",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-subarrays-m-odd-numbers/"
+  },
+  {
+    "id": 20233,
+    "topic": "Sliding Window",
+    "subcategory": "Count Subarrays",
+    "title": "Subarrays Less Than K",
+    "slug": "subarrays-less-than-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-subarrays-product-less-k/"
+  },
+  {
+    "id": 20234,
+    "topic": "Sliding Window",
+    "subcategory": "Count Subarrays",
+    "title": "Substrings with all vowels",
+    "slug": "substrings-with-all-vowels",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-substrings-that-contain-all-vowels-set-2/"
+  },
+  {
+    "id": 20235,
+    "topic": "Sliding Window",
+    "subcategory": "Count Subarrays",
+    "title": "Number of Subarrays having sum less than K",
+    "slug": "number-of-subarrays-having-sum-less-than-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-subarrays-sum-less-k/"
+  },
+  {
+    "id": 20236,
+    "topic": "Sliding Window",
+    "subcategory": "Count Subarrays",
+    "title": "Count Subarrays with K Equal Value Pairs",
+    "slug": "count-subarrays-with-k-equal-value-pairs",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-subarrays-with-k-equal-value-pairs/"
+  },
+  {
+    "id": 20237,
+    "topic": "Sliding Window",
+    "subcategory": "Sliding Window with Hashing",
+    "title": "Longest substring with distinct",
+    "slug": "longest-substring-with-distinct",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/length-of-the-longest-substring-without-repeating-characters/"
+  },
+  {
+    "id": 20238,
+    "topic": "Sliding Window",
+    "subcategory": "Sliding Window with Hashing",
+    "title": "Substring character replacement",
+    "slug": "substring-character-replacement",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-length-substring-having-all-same-characters-after-k-changes/"
+  },
+  {
+    "id": 20239,
+    "topic": "Sliding Window",
+    "subcategory": "Sliding Window with Hashing",
+    "title": "Longest Substring with K Uniques",
+    "slug": "longest-substring-with-k-uniques",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-longest-substring-with-k-unique-characters-in-a-given-string/"
+  },
+  {
+    "id": 20240,
+    "topic": "Sliding Window",
+    "subcategory": "Sliding Window with Hashing",
+    "title": "Substrings with k distinct",
+    "slug": "substrings-with-k-distinct",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-of-substrings-with-exactly-k-distinct-characters/"
+  },
+  {
+    "id": 20241,
+    "topic": "Sliding Window",
+    "subcategory": "Sliding Window with Hashing",
+    "title": "Smallest with all characters",
+    "slug": "smallest-with-all-characters",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-smallest-window-in-a-string-containing-all-characters-of-another-string/"
+  },
+  {
+    "id": 20242,
+    "topic": "Sliding Window",
+    "subcategory": "Sliding Window with Hashing",
+    "title": "Smallest distinct",
+    "slug": "smallest-distinct",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/smallest-window-contains-characters-string/"
+  },
+  {
+    "id": 20243,
+    "topic": "Sliding Window",
+    "subcategory": "Sliding Window with Hashing",
+    "title": "Count Anagrams",
+    "slug": "count-anagrams",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-occurrences-of-anagrams/"
+  },
+  {
+    "id": 20244,
+    "topic": "Sliding Window",
+    "subcategory": "Sliding Window with Hashing",
+    "title": "Full Distinct Subarrays",
+    "slug": "full-distinct-subarrays",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-of-subarrays-having-exactly-k-distinct-elements/"
+  },
+  {
+    "id": 20245,
+    "topic": "Prefix Sum",
+    "subcategory": "Theory",
+    "title": "Prefix Sum",
+    "slug": "prefix-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/understanding-prefix-sums/"
+  },
+  {
+    "id": 20246,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Prefix Sum Array",
+    "slug": "prefix-sum-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/prefix-sum-array-implementation-applications-competitive-programming/"
+  },
+  {
+    "id": 20247,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Prefix Sum on 2D",
+    "slug": "prefix-sum-on-2d",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/prefix-sum-2d-array/"
+  },
+  {
+    "id": 20248,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Range Queries",
+    "slug": "range-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/range-sum-queries-without-updates/"
+  },
+  {
+    "id": 20249,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Equilibrium Index",
+    "slug": "equilibrium-index",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/equilibrium-index-of-an-array/"
+  },
+  {
+    "id": 20250,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Mean of range",
+    "slug": "mean-of-range",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/mean-range-array/"
+  },
+  {
+    "id": 20252,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Largest Submatrix",
+    "slug": "largest-submatrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-rectangular-sub-matrix-whose-sum-0/"
+  },
+  {
+    "id": 20253,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum",
+    "title": "Max sum rectangle",
+    "slug": "max-sum-rectangle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-sum-rectangle-in-a-2d-matrix/"
+  },
+  {
+    "id": 20255,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix / Suffix Transformation",
+    "title": "Original Array",
+    "slug": "original-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-original-array-from-given-prefix-sum-array/"
+  },
+  {
+    "id": 20256,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix / Suffix Transformation",
+    "title": "Longest Span",
+    "slug": "longest-span",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-span-sum-two-binary-arrays/"
+  },
+  {
+    "id": 20257,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "Diff Array",
+    "slug": "diff-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/difference-array-range-update-query-o1/"
+  },
+  {
+    "id": 20258,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "2D Diff",
+    "slug": "2d-diff",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/two-dimensional-difference-array/"
+  },
+  {
+    "id": 20259,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "Max occurring in ranges",
+    "slug": "max-occurring-in-ranges",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-occurred-integer-n-ranges/"
+  },
+  {
+    "id": 20260,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "Compute before Matrix",
+    "slug": "compute-before-matrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/compute-before-matrix/"
+  },
+  {
+    "id": 20261,
+    "topic": "Prefix Sum",
+    "subcategory": "Difference Array",
+    "title": "Point Counts from Intervals",
+    "slug": "point-counts-from-intervals",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/computing-point-counts-from-a-set-of-intervals/"
+  },
+  {
+    "id": 20262,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Subarray with 0 sum",
+    "slug": "subarray-with-0-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-if-there-is-a-subarray-with-0-sum/"
+  },
+  {
+    "id": 20263,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Largest with 0 sum",
+    "slug": "largest-with-0-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-largest-subarray-with-0-sum/"
+  },
+  {
+    "id": 20264,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Largest with Equal 0s and 1s",
+    "slug": "largest-with-equal-0s-and-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-subarray-with-equal-number-of-0s-and-1s/"
+  },
+  {
+    "id": 20265,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Largest with sum divisible by k",
+    "slug": "largest-with-sum-divisible-by-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-subarray-sum-divisible-k/"
+  },
+  {
+    "id": 20266,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Longest with Sum K",
+    "slug": "longest-with-sum-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-sub-array-sum-k/"
+  },
+  {
+    "id": 20267,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Count with Sum Divisible By K",
+    "slug": "count-with-sum-divisible-by-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-sub-arrays-sum-divisible-k/"
+  },
+  {
+    "id": 20268,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Count having Sum K",
+    "slug": "count-having-sum-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-subarrays-sum-exactly-equal-k/"
+  },
+  {
+    "id": 20269,
+    "topic": "Prefix Sum",
+    "subcategory": "Prefix Sum with Hashing",
+    "title": "Count with given XOR",
+    "slug": "count-with-given-xor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-subarrays-given-xor/"
+  },
+  {
+    "id": 20270,
+    "topic": "Backtracking",
+    "subcategory": "Theory",
+    "title": "Backtracking",
+    "slug": "backtracking",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-backtracking-2/"
+  },
+  {
+    "id": 20274,
+    "topic": "Backtracking",
+    "subcategory": "Hard",
+    "title": "N Queen Problem",
+    "slug": "n-queen-problem",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/n-queen-problem-backtracking-3/"
+  },
+  {
+    "id": 20277,
+    "topic": "Backtracking",
+    "subcategory": "Hard",
+    "title": "Knight's Tour",
+    "slug": "knight-s-tour",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/the-knights-tour-problem/"
+  },
+  {
+    "id": 20278,
+    "topic": "Backtracking",
+    "subcategory": "Hard",
+    "title": "Palindromic Partitions",
+    "slug": "palindromic-partitions",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-a-string-print-all-possible-palindromic-partition/"
+  },
+  {
+    "id": 20281,
+    "topic": "Linked-list",
+    "subcategory": "Theory",
+    "title": "Singly",
+    "slug": "singly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/singly-linked-list-tutorial/"
+  },
+  {
+    "id": 20282,
+    "topic": "Linked-list",
+    "subcategory": "Theory",
+    "title": "Doubly",
+    "slug": "doubly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/doubly-linked-list/"
+  },
+  {
+    "id": 20283,
+    "topic": "Linked-list",
+    "subcategory": "Theory",
+    "title": "Circular",
+    "slug": "circular",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/circular-linked-list/"
+  },
+  {
+    "id": 20284,
+    "topic": "Linked-list",
+    "subcategory": "Reversal Pattern",
+    "title": "Reverse Singly",
+    "slug": "reverse-singly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-a-linked-list/"
+  },
+  {
+    "id": 20286,
+    "topic": "Linked-list",
+    "subcategory": "Reversal Pattern",
+    "title": "Reverse in Groups (K-group reversal)",
+    "slug": "reverse-in-groups-k-group-reversal",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-a-linked-list-in-groups-of-given-size-iterative-approach/"
+  },
+  {
+    "id": 20288,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Middle",
+    "slug": "middle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-c-function-to-print-the-middle-of-the-linked-list/"
+  },
+  {
+    "id": 20289,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Remove Nth from End",
+    "slug": "remove-nth-from-end",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-nth-node-from-end-of-the-linked-list/"
+  },
+  {
+    "id": 20290,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Check Palindrome",
+    "slug": "check-palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/function-to-check-if-a-singly-linked-list-is-palindrome/"
+  },
+  {
+    "id": 20291,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Detect Cycle",
+    "slug": "detect-cycle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-loop-in-a-linked-list/"
+  },
+  {
+    "id": 20293,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Intersection of Y Shaped",
+    "slug": "intersection-of-y-shaped",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-function-to-get-the-intersection-point-of-two-linked-lists/"
+  },
+  {
+    "id": 20294,
+    "topic": "Linked-list",
+    "subcategory": "Sorting & Merging Pattern",
+    "title": "Sort 0s, 1s, 2s",
+    "slug": "sort-0s-1s-2s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-linked-list-0s-1s-2s-changing-links/"
+  },
+  {
+    "id": 20298,
+    "topic": "Linked-list",
+    "subcategory": "Design",
+    "title": "Browser History",
+    "slug": "browser-history",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/design-custom-browser-history-based-on-given-operations/"
+  },
+  {
+    "id": 20303,
+    "topic": "Linked-list",
+    "subcategory": "Hard",
+    "title": "Clone with Random Pointer",
+    "slug": "clone-with-random-pointer",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/a-linked-list-with-next-and-arbit-pointer/"
+  },
+  {
+    "id": 20304,
+    "topic": "Stack",
+    "subcategory": "Theory",
+    "title": "Stack",
+    "slug": "stack",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-stack-data-structure-and-algorithm-tutorials/"
+  },
+  {
+    "id": 20306,
+    "topic": "Stack",
+    "subcategory": "Operations",
+    "title": "Sort",
+    "slug": "sort",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-a-stack-using-recursion/"
+  },
+  {
+    "id": 20308,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Evaluation of Postfix Expression",
+    "slug": "evaluation-of-postfix-expression",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/evaluation-of-postfix-expression/"
+  },
+  {
+    "id": 20309,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Infix Evaluation",
+    "slug": "infix-evaluation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/expression-evaluation/"
+  },
+  {
+    "id": 20311,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Redundant Brackets",
+    "slug": "redundant-brackets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/expression-contains-redundant-bracket-not/"
+  },
+  {
+    "id": 20312,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Longest Valid",
+    "slug": "longest-valid",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/length-of-the-longest-valid-substring/"
+  },
+  {
+    "id": 20313,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Score of Balanced",
+    "slug": "score-of-balanced",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/calculate-score-of-parentheses-from-a-given-string/"
+  },
+  {
+    "id": 20314,
+    "topic": "Stack",
+    "subcategory": "Design",
+    "title": "Stack using Queues",
+    "slug": "stack-using-queues",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implement-stack-using-queue/"
+  },
+  {
+    "id": 20315,
+    "topic": "Stack",
+    "subcategory": "Design",
+    "title": "Two stacks in an array",
+    "slug": "two-stacks-in-an-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implement-two-stacks-in-an-array/"
+  },
+  {
+    "id": 20316,
+    "topic": "Stack",
+    "subcategory": "Design",
+    "title": "K Stacks in an Array",
+    "slug": "k-stacks-in-an-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/efficiently-implement-k-stacks-single-array/"
+  },
+  {
+    "id": 20317,
+    "topic": "Stack",
+    "subcategory": "Design",
+    "title": "Stack that supports getMin()",
+    "slug": "stack-that-supports-getmin",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/design-a-stack-that-supports-getmin-in-o1-time-and-o1-extra-space/"
+  },
+  {
+    "id": 20318,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Lowest by removing k digits",
+    "slug": "lowest-by-removing-k-digits",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/build-lowest-number-by-removing-n-digits-from-a-given-number/"
+  },
+  {
+    "id": 20321,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Buildings Facing Sun",
+    "slug": "buildings-facing-sun",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-buildings-facing-sun/"
+  },
+  {
+    "id": 20322,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Previous Smaller Element",
+    "slug": "previous-smaller-element",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-nearest-smaller-numbers-on-left-side-in-an-array/"
+  },
+  {
+    "id": 20323,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Largest Rectangle in a Histogram",
+    "slug": "largest-rectangle-in-a-histogram",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-rectangular-area-in-a-histogram-using-stack/"
+  },
+  {
+    "id": 20324,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Max of 1s",
+    "slug": "max-of-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-size-rectangle-binary-sub-matrix-1s/"
+  },
+  {
+    "id": 20325,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Max of Mins of every window size",
+    "slug": "max-of-mins-of-every-window-size",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-maximum-of-minimums-for-every-window-size-in-a-given-array/"
+  },
+  {
+    "id": 20327,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Subarray Range Sum",
+    "slug": "subarray-range-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-of-subarray-ranges-1/"
+  },
+  {
+    "id": 20328,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Replace Adjacent Opposite",
+    "slug": "replace-adjacent-opposite",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reduce-array-by-replacing-adjacent-opposite-sign-pairs-with-their-absolute-maximum/"
+  },
+  {
+    "id": 20329,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Longest Subarray Length",
+    "slug": "longest-subarray-length",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-subarray-length/"
+  },
+  {
+    "id": 20330,
+    "topic": "Stack",
+    "subcategory": "String Simulation",
+    "title": "Decode String",
+    "slug": "decode-string",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/decode-string-recursively-encoded-count-followed-substring/"
+  },
+  {
+    "id": 20331,
+    "topic": "Stack",
+    "subcategory": "String Simulation",
+    "title": "Check Redundant Brackets",
+    "slug": "check-redundant-brackets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/expression-contains-redundant-bracket-not/"
+  },
+  {
+    "id": 20332,
+    "topic": "Queue",
+    "subcategory": "Theory",
+    "title": "Queue",
+    "slug": "queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-queue-data-structure-and-algorithm-tutorials/"
+  },
+  {
+    "id": 20333,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "Circular Queue",
+    "slug": "circular-queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-circular-queue/"
+  },
+  {
+    "id": 20334,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "Queue using Stacks",
+    "slug": "queue-using-stacks",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/queue-using-stacks/"
+  },
+  {
+    "id": 20335,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "FIFO Page Replacement",
+    "slug": "fifo-page-replacement",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-page-replacement-algorithms-set-2-fifo/"
+  },
+  {
+    "id": 20336,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "Reverse a Queue",
+    "slug": "reverse-a-queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reversing-a-queue/"
+  },
+  {
+    "id": 20337,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "Reverse First K",
+    "slug": "reverse-first-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reversing-first-k-elements-queue/"
+  },
+  {
+    "id": 20338,
+    "topic": "Queue",
+    "subcategory": "Medium",
+    "title": "Interleave Queue",
+    "slug": "interleave-queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/interleave-first-half-queue-second-half/"
+  },
+  {
+    "id": 20339,
+    "topic": "Queue",
+    "subcategory": "Medium",
+    "title": "K Queues in an array",
+    "slug": "k-queues-in-an-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/efficiently-implement-k-queues-single-array/"
+  },
+  {
+    "id": 20340,
+    "topic": "Queue",
+    "subcategory": "Medium",
+    "title": "First non-repeating in a stream",
+    "slug": "first-non-repeating-in-a-stream",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-first-non-repeating-character-stream-characters/"
+  },
+  {
+    "id": 20341,
+    "topic": "Queue",
+    "subcategory": "Medium",
+    "title": "Min Knight steps for target",
+    "slug": "min-knight-steps-for-target",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-steps-reach-target-knight/"
+  },
+  {
+    "id": 20342,
+    "topic": "Deque",
+    "subcategory": "Theory",
+    "title": "Deque",
+    "slug": "deque",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/deque-data-structure/"
+  },
+  {
+    "id": 20343,
+    "topic": "Deque",
+    "subcategory": "Easy",
+    "title": "Circular Array Implementation",
+    "slug": "circular-array-implementation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implementation-deque-using-circular-array/"
+  },
+  {
+    "id": 20344,
+    "topic": "Deque",
+    "subcategory": "Medium",
+    "title": "Lexicographically largest permutation",
+    "slug": "lexicographically-largest-permutation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lexicographically-largest-permutation-by-sequentially-inserting-array-elements-at-ends/"
+  },
+  {
+    "id": 20345,
+    "topic": "Deque",
+    "subcategory": "Medium",
+    "title": "Nth term of given recurrence relation",
+    "slug": "nth-term-of-given-recurrence-relation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/nth-term-of-given-recurrence-relation-having-each-term-equal-to-the-product-of-previous-k-terms/"
+  },
+  {
+    "id": 20346,
+    "topic": "Deque",
+    "subcategory": "Medium",
+    "title": "Generate Bitonic Sequence",
+    "slug": "generate-bitonic-sequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/generate-bitonic-sequence-of-length-n-from-integers-in-a-given-range/"
+  },
+  {
+    "id": 20348,
+    "topic": "Deque",
+    "subcategory": "Hard",
+    "title": "Longest Subarray with Difference ≤ X",
+    "slug": "longest-subarray-with-difference-x",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-subarray-in-which-absolute-difference-between-any-two-element-is-not-greater-than-x/"
+  },
+  {
+    "id": 20349,
+    "topic": "Deque",
+    "subcategory": "Hard",
+    "title": "Max Subarray Length with K Increments",
+    "slug": "max-subarray-length-with-k-increments",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-length-of-subarray-of-equal-elements-by-performing-at-most-k-increment-operations/"
+  },
+  {
+    "id": 20350,
+    "topic": "Deque",
+    "subcategory": "Hard",
+    "title": "Min Deques to Sort Array",
+    "slug": "min-deques-to-sort-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-of-deques-required-to-make-the-array-sorted/"
+  },
+  {
+    "id": 20356,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Size of Tree",
+    "slug": "size-of-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-c-program-to-calculate-size-of-a-tree/"
+  },
+  {
+    "id": 20357,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Depth of Tree",
+    "slug": "depth-of-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-maximum-depth-or-height-of-a-tree/"
+  },
+  {
+    "id": 20358,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Max Width",
+    "slug": "max-width",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-width-of-a-binary-tree/"
+  },
+  {
+    "id": 20359,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Balance Check",
+    "slug": "balance-check",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/how-to-determine-if-a-binary-tree-is-balanced/"
+  },
+  {
+    "id": 20360,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Identical Trees",
+    "slug": "identical-trees",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-c-code-to-determine-if-two-trees-are-identical/"
+  },
+  {
+    "id": 20361,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Mirror Tree",
+    "slug": "mirror-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-two-trees-are-mirror/"
+  },
+  {
+    "id": 20362,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Sum Tree",
+    "slug": "sum-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-a-given-binary-tree-is-sumtree/"
+  },
+  {
+    "id": 20364,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Right View",
+    "slug": "right-view",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-right-view-binary-tree-2/"
+  },
+  {
+    "id": 20366,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Max Path Sum",
+    "slug": "max-path-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-maximum-path-sum-in-a-binary-tree/"
+  },
+  {
+    "id": 20372,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Longest Sum",
+    "slug": "longest-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-nodes-longest-path-root-leaf-node/"
+  },
+  {
+    "id": 20375,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Tree from Preorder and Inorder",
+    "slug": "tree-from-preorder-and-inorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/construct-tree-from-given-inorder-and-preorder-traversal/"
+  },
+  {
+    "id": 20376,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Leaf at Same Level",
+    "slug": "leaf-at-same-level",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-leaves-level/"
+  },
+  {
+    "id": 20377,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Connect at Same Level",
+    "slug": "connect-at-same-level",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/connect-nodes-at-same-level/"
+  },
+  {
+    "id": 20378,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Nodes without siblings",
+    "slug": "nodes-without-siblings",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-nodes-dont-sibling-binary-tree/"
+  },
+  {
+    "id": 20379,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Invert Tree",
+    "slug": "invert-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-an-efficient-c-function-to-convert-a-tree-into-its-mirror-tree/"
+  },
+  {
+    "id": 20380,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Flatten Tree",
+    "slug": "flatten-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/flatten-a-binary-tree-into-linked-list/"
+  },
+  {
+    "id": 20381,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Max Diff Node & Ancestor",
+    "slug": "max-diff-node-ancestor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-difference-between-node-and-its-ancestor-in-binary-tree/"
+  },
+  {
+    "id": 20382,
+    "topic": "Binary Tree",
+    "subcategory": "Horizontal Distance Based",
+    "title": "Vertical Traversal",
+    "slug": "vertical-traversal",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/vertical-order-traversal-of-binary-tree-using-map/"
+  },
+  {
+    "id": 20386,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "Spiral Level Order",
+    "slug": "spiral-level-order",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/level-order-traversal-in-spiral-form/"
+  },
+  {
+    "id": 20387,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "LCA",
+    "slug": "lca",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lowest-common-ancestor-binary-tree-set-1/"
+  },
+  {
+    "id": 20388,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "Distance K",
+    "slug": "distance-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-nodes-distance-k-given-node-binary-tree/"
+  },
+  {
+    "id": 20389,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "Distributed Candies",
+    "slug": "distributed-candies",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/distribute-candies-in-a-binary-tree/"
+  },
+  {
+    "id": 20390,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "Subtree",
+    "slug": "subtree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-a-binary-tree-is-subtree-of-another-binary-tree/"
+  },
+  {
+    "id": 20392,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Search",
+    "slug": "search",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/binary-search-tree-set-1-search-and-insertion/"
+  },
+  {
+    "id": 20393,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Insert",
+    "slug": "insert",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/insertion-in-binary-search-tree/"
+  },
+  {
+    "id": 20394,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Delete",
+    "slug": "delete",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/deletion-in-binary-search-tree/"
+  },
+  {
+    "id": 20395,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Ceil",
+    "slug": "ceil",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/floor-and-ceil-from-a-bst/"
+  },
+  {
+    "id": 20396,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Floor",
+    "slug": "floor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/floor-in-binary-search-tree-bst/"
+  },
+  {
+    "id": 20397,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Predecessor and Successor",
+    "slug": "predecessor-and-successor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inorder-predecessor-successor-given-key-bst/"
+  },
+  {
+    "id": 20399,
+    "topic": "Binary Search Tree",
+    "subcategory": "Traversal",
+    "title": "2 Sum in BST",
+    "slug": "2-sum-in-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-pair-given-sum-bst/"
+  },
+  {
+    "id": 20400,
+    "topic": "Binary Search Tree",
+    "subcategory": "Construction",
+    "title": "Sorted Array to BST",
+    "slug": "sorted-array-to-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sorted-array-to-balanced-bst/"
+  },
+  {
+    "id": 20401,
+    "topic": "Binary Search Tree",
+    "subcategory": "Construction",
+    "title": "Merge two BSTs",
+    "slug": "merge-two-bsts",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/merge-two-bsts-with-limited-extra-space/"
+  },
+  {
+    "id": 20402,
+    "topic": "Binary Search Tree",
+    "subcategory": "Property",
+    "title": "Validate BST",
+    "slug": "validate-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/a-program-to-check-if-a-binary-tree-is-bst-or-not/"
+  },
+  {
+    "id": 20403,
+    "topic": "Binary Search Tree",
+    "subcategory": "Property",
+    "title": "LCA",
+    "slug": "lca",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lowest-common-ancestor-in-a-binary-search-tree/"
+  },
+  {
+    "id": 20404,
+    "topic": "Binary Search Tree",
+    "subcategory": "Property",
+    "title": "Recover BST",
+    "slug": "recover-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/fix-two-swapped-nodes-of-bst/"
+  },
+  {
+    "id": 20405,
+    "topic": "Binary Search Tree",
+    "subcategory": "Property",
+    "title": "Largest BST Subtree",
+    "slug": "largest-bst-subtree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-bst-binary-tree-set-2/"
+  },
+  {
+    "id": 20406,
+    "topic": "Heap",
+    "subcategory": "Theory",
+    "title": "Heap",
+    "slug": "heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/binary-heap/"
+  },
+  {
+    "id": 20407,
+    "topic": "Heap",
+    "subcategory": "Easy",
+    "title": "Check for Heap",
+    "slug": "check-for-heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/how-to-check-if-a-given-array-represents-a-binary-heap/"
+  },
+  {
+    "id": 20408,
+    "topic": "Heap",
+    "subcategory": "Easy",
+    "title": "Heap Sort",
+    "slug": "heap-sort",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/heap-sort/"
+  },
+  {
+    "id": 20410,
+    "topic": "Heap",
+    "subcategory": "Easy",
+    "title": "K Largests",
+    "slug": "k-largests",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/k-largestor-smallest-elements-in-an-array/"
+  },
+  {
+    "id": 20411,
+    "topic": "Heap",
+    "subcategory": "Easy",
+    "title": "Height of a Heap",
+    "slug": "height-of-a-heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/height-complete-binary-tree-heap-n-nodes/"
+  },
+  {
+    "id": 20412,
+    "topic": "Heap",
+    "subcategory": "Medium",
+    "title": "Connect n ropes",
+    "slug": "connect-n-ropes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/connect-n-ropes-minimum-cost/"
+  },
+  {
+    "id": 20413,
+    "topic": "Heap",
+    "subcategory": "Medium",
+    "title": "Nearly Sorted",
+    "slug": "nearly-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/nearly-sorted-algorithm/"
+  },
+  {
+    "id": 20414,
+    "topic": "Heap",
+    "subcategory": "Medium",
+    "title": "BST to Min Heap",
+    "slug": "bst-to-min-heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/convert-bst-min-heap/"
+  },
+  {
+    "id": 20415,
+    "topic": "Heap",
+    "subcategory": "Medium",
+    "title": "K Max sum combinations",
+    "slug": "k-max-sum-combinations",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/k-maximum-sum-combinations-two-arrays/"
+  },
+  {
+    "id": 20416,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "Median in a stream",
+    "slug": "median-in-a-stream",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/median-of-stream-of-integers-running-integers/"
+  },
+  {
+    "id": 20419,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "Range Covering K Sorted Lists",
+    "slug": "range-covering-k-sorted-lists",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-smallest-range-containing-elements-from-k-lists/"
+  },
+  {
+    "id": 20420,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "The Skyline Problem",
+    "slug": "the-skyline-problem",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/the-skyline-problem-using-divide-and-conquer-algorithm/"
+  },
+  {
+    "id": 20421,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "Sort by Frequency",
+    "slug": "sort-by-frequency",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-elements-by-frequency/"
+  },
+  {
+    "id": 20422,
+    "topic": "Graph",
+    "subcategory": "Theory",
+    "title": "Graph Representation",
+    "slug": "graph-representation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/graph-and-its-representations/"
+  },
+  {
+    "id": 20423,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "BFS",
+    "slug": "bfs",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/breadth-first-search-or-bfs-for-a-graph/"
+  },
+  {
+    "id": 20424,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "DFSl",
+    "slug": "dfsl",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/depth-first-search-or-dfs-for-a-graph/"
+  },
+  {
+    "id": 20427,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "Connected Components in an Undirected Graph",
+    "slug": "connected-components-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/connected-components-in-an-undirected-graph/"
+  },
+  {
+    "id": 20432,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "Remove Invalid Parentheses",
+    "slug": "remove-invalid-parentheses",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-invalid-parentheses/"
+  },
+  {
+    "id": 20433,
+    "topic": "Graph",
+    "subcategory": "Topological Sorting",
+    "title": "Topological Sorting",
+    "slug": "topological-sorting",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/topological-sorting/"
+  },
+  {
+    "id": 20434,
+    "topic": "Graph",
+    "subcategory": "Topological Sorting",
+    "title": "Course Schedule I",
+    "slug": "course-schedule-i",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies/"
+  },
+  {
+    "id": 20435,
+    "topic": "Graph",
+    "subcategory": "Topological Sorting",
+    "title": "Course Schedule II",
+    "slug": "course-schedule-ii",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-course-schedule-ii/"
+  },
+  {
+    "id": 20437,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Dijkstra",
+    "slug": "dijkstra",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/dijkstras-shortest-path-algorithm-greedy-algo-7/"
+  },
+  {
+    "id": 20440,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Minimizing Infection Time in a Directed Graph",
+    "slug": "minimizing-infection-time-in-a-directed-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimizing-infection-time-in-a-directed-graph/"
+  },
+  {
+    "id": 20441,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Shortest path with one curved edge in an undirected Graph",
+    "slug": "shortest-path-with-one-curved-edge-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/shortest-path-with-one-curved-edge-in-an-undirected-graph/"
+  },
+  {
+    "id": 20442,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Minimum Cost Path",
+    "slug": "minimum-cost-path",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-path-left-right-bottom-moves-allowed/"
+  },
+  {
+    "id": 20443,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Shortest cycle in an undirected graph",
+    "slug": "shortest-cycle-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/shortest-cycle-in-an-undirected-unweighted-graph/"
+  },
+  {
+    "id": 20444,
+    "topic": "Graph",
+    "subcategory": "Multi-Source BFS",
+    "title": "Distance of nearest 1",
+    "slug": "distance-of-nearest-1",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/distance-nearest-cell-1-binary-matrix/"
+  },
+  {
+    "id": 20445,
+    "topic": "Graph",
+    "subcategory": "Multi-Source BFS",
+    "title": "Unlock the Lock",
+    "slug": "unlock-the-lock",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/unlock-the-lock/"
+  },
+  {
+    "id": 20449,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Kruskal",
+    "slug": "kruskal",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kruskals-minimum-spanning-tree-algorithm-greedy-algo-2/"
+  },
+  {
+    "id": 20450,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Detect Cycle using DSU",
+    "slug": "detect-cycle-using-dsu",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-in-graph-using-dsu/"
+  },
+  {
+    "id": 20451,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Total Spanning Trees",
+    "slug": "total-spanning-trees",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/total-number-spanning-trees-graph/"
+  },
+  {
+    "id": 20453,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Number of connected components",
+    "slug": "number-of-connected-components",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-of-connected-components-of-a-graph-using-disjoint-set-union/"
+  },
+  {
+    "id": 20454,
+    "topic": "Greedy",
+    "subcategory": "Theory",
+    "title": "Greedy",
+    "slug": "greedy",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-greedy-algorithm-data-structures-and-algorithm-tutorials/"
+  },
+  {
+    "id": 20457,
+    "topic": "Greedy",
+    "subcategory": "Easy",
+    "title": "Min and Max Costs to buy all",
+    "slug": "min-and-max-costs-to-buy-all",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-maximum-amount-buy-n-candies/"
+  },
+  {
+    "id": 20458,
+    "topic": "Greedy",
+    "subcategory": "Easy",
+    "title": "Smallest Subset Greater Sum",
+    "slug": "smallest-subset-greater-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/smallest-subset-sum-greater-elements/"
+  },
+  {
+    "id": 20459,
+    "topic": "Greedy",
+    "subcategory": "Easy",
+    "title": "Min Notes with Given Sum",
+    "slug": "min-notes-with-given-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-number-currency-notes-sum-upto-given-amount/"
+  },
+  {
+    "id": 20460,
+    "topic": "Greedy",
+    "subcategory": "Medium",
+    "title": "Activity Selection",
+    "slug": "activity-selection",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/activity-selection-problem-greedy-algo-1/"
+  },
+  {
+    "id": 20461,
+    "topic": "Greedy",
+    "subcategory": "Medium",
+    "title": "Huffman Coding",
+    "slug": "huffman-coding",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/huffman-coding-greedy-algo-3/"
+  },
+  {
+    "id": 20466,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Stable Marriage",
+    "slug": "stable-marriage",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/stable-marriage-problem/"
+  },
+  {
+    "id": 20467,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Minimize the Max Height Diff",
+    "slug": "minimize-the-max-height-diff",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-the-maximum-difference-between-the-heights/"
+  },
+  {
+    "id": 20468,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "No two adjacent are same",
+    "slug": "no-two-adjacent-are-same",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/rearrange-characters-string-no-two-adjacent/"
+  },
+  {
+    "id": 20469,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Minimize cash flow",
+    "slug": "minimize-cash-flow",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-cash-flow-among-given-set-friends-borrowed-money/"
+  },
+  {
+    "id": 20470,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Min time to finish all jobs with given constraints",
+    "slug": "min-time-to-finish-all-jobs-with-given-constraints",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-time-to-finish-all-jobs-with-given-constraints/"
+  },
+  {
+    "id": 20471,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Min Cost to cut into squares",
+    "slug": "min-cost-to-cut-into-squares",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-cut-board-squares/"
+  },
+  {
+    "id": 20472,
+    "topic": "Dynamic Programming",
+    "subcategory": "Theory",
+    "title": "Dynamic Programming",
+    "slug": "dynamic-programming",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-dynamic-programming-data-structures-and-algorithm-tutorials/"
+  },
+  {
+    "id": 20474,
+    "topic": "Dynamic Programming",
+    "subcategory": "1-D DP",
+    "title": "Count without consecutive 1s",
+    "slug": "count-without-consecutive-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-binary-strings-without-consecutive-1s/"
+  },
+  {
+    "id": 20478,
+    "topic": "Dynamic Programming",
+    "subcategory": "1-D DP",
+    "title": "Max Segments",
+    "slug": "max-segments",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-the-number-of-segments-of-length-p-q-and-r/"
+  },
+  {
+    "id": 20480,
+    "topic": "Dynamic Programming",
+    "subcategory": "1-D DP",
+    "title": "Possible Decodings",
+    "slug": "possible-decodings",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-possible-decodings-given-digit-sequence/"
+  },
+  {
+    "id": 20482,
+    "topic": "Dynamic Programming",
+    "subcategory": "1-D DP",
+    "title": "Derangements",
+    "slug": "derangements",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-derangements-permutation-such-that-no-element-appears-in-its-original-position/"
+  },
+  {
+    "id": 20484,
+    "topic": "Dynamic Programming",
+    "subcategory": "2-D DP",
+    "title": "Minimum cost Path",
+    "slug": "minimum-cost-path",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/min-cost-path-dp-6/"
+  },
+  {
+    "id": 20487,
+    "topic": "Dynamic Programming",
+    "subcategory": "2-D DP",
+    "title": "Distinct Subsequences",
+    "slug": "distinct-subsequences",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-distinct-occurrences-as-a-subsequence/"
+  },
+  {
+    "id": 20488,
+    "topic": "Dynamic Programming",
+    "subcategory": "2-D DP",
+    "title": "Largest Square Submatrix with All 1s",
+    "slug": "largest-square-submatrix-with-all-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-size-sub-matrix-with-all-1s-in-a-binary-matrix/"
+  },
+  {
+    "id": 20489,
+    "topic": "Dynamic Programming",
+    "subcategory": "SubSequence",
+    "title": "Partition Subset",
+    "slug": "partition-subset",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/partition-problem-dp-18/"
+  },
+  {
+    "id": 20490,
+    "topic": "Dynamic Programming",
+    "subcategory": "SubSequence",
+    "title": "Subset Sum",
+    "slug": "subset-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/subset-sum-problem-dp-25/"
+  },
+  {
+    "id": 20491,
+    "topic": "Dynamic Programming",
+    "subcategory": "SubSequence",
+    "title": "Subset Count With Sum",
+    "slug": "subset-count-with-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-of-subsets-with-sum-equal-to-x/"
+  },
+  {
+    "id": 20493,
+    "topic": "Dynamic Programming",
+    "subcategory": "SubSequence",
+    "title": "0/1 Knapsack",
+    "slug": "0-1-knapsack",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/0-1-knapsack-problem-dp-10/"
+  },
+  {
+    "id": 20496,
+    "topic": "Dynamic Programming",
+    "subcategory": "Grid",
+    "title": "Unique Paths in a Grid",
+    "slug": "unique-paths-in-a-grid",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/unique-paths-in-a-grid-with-obstacles/"
+  },
+  {
+    "id": 20498,
+    "topic": "Dynamic Programming",
+    "subcategory": "Grid",
+    "title": "Longest Increasing Path",
+    "slug": "longest-increasing-path",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-increasing-path-matrix/"
+  },
+  {
+    "id": 20504,
+    "topic": "Dynamic Programming",
+    "subcategory": "Stock",
+    "title": "Buy and Sell with Cooldown",
+    "slug": "buy-and-sell-with-cooldown",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximizing-stock-profit-with-cooldown/"
+  },
+  {
+    "id": 20505,
+    "topic": "Dynamic Programming",
+    "subcategory": "Stock",
+    "title": "Buy and Sell – Max 2 Transactions Allowed",
+    "slug": "buy-and-sell-max-2-transactions-allowed",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-profit-by-buying-and-selling-a-share-at-most-twice/"
+  },
+  {
+    "id": 20506,
+    "topic": "Dynamic Programming",
+    "subcategory": "Stock",
+    "title": "Buy and Sell - k Transactions",
+    "slug": "buy-and-sell-k-transactions",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-profit-by-buying-and-selling-a-share-at-most-k-times/"
+  },
+  {
+    "id": 20507,
+    "topic": "Dynamic Programming",
+    "subcategory": "Stock",
+    "title": "Buy and Sell with Transaction Fee",
+    "slug": "buy-and-sell-with-transaction-fee",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-profit-after-buying-and-selling-the-stocks-with-transaction-fees/"
+  },
+  {
+    "id": 20509,
+    "topic": "Dynamic Programming",
+    "subcategory": "LIS",
+    "title": "Number of LISs",
+    "slug": "number-of-liss",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-of-longest-increasing-subsequences/"
+  },
+  {
+    "id": 20513,
+    "topic": "Dynamic Programming",
+    "subcategory": "LIS",
+    "title": "Maximum envelopes",
+    "slug": "maximum-envelopes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-number-of-envelopes-that-can-be-put-inside-other-bigger-envelopes/"
+  },
+  {
+    "id": 20515,
+    "topic": "Dynamic Programming",
+    "subcategory": "Partition",
+    "title": "Minimum Cost to Cut a Stick",
+    "slug": "minimum-cost-to-cut-a-stick",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-to-cut-a-stick-of-length-n/"
+  },
+  {
+    "id": 20517,
+    "topic": "Dynamic Programming",
+    "subcategory": "Partition",
+    "title": "Boolean Parenthesization",
+    "slug": "boolean-parenthesization",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/boolean-parenthesization-problem-dp-37/"
+  },
+  {
+    "id": 20518,
+    "topic": "Dynamic Programming",
+    "subcategory": "Partition",
+    "title": "Partition Array for Maximum Sum",
+    "slug": "partition-array-for-maximum-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/partition-array-for-maximum-sum/"
+  },
+  {
+    "id": 20519,
+    "topic": "Dynamic Programming",
+    "subcategory": "Partition",
+    "title": "Egg Dropping",
+    "slug": "egg-dropping",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/egg-dropping-puzzle-dp-11/"
+  },
+  {
+    "id": 20520,
+    "topic": "Dynamic Programming",
+    "subcategory": "Partition",
+    "title": "Optimal Strategy",
+    "slug": "optimal-strategy",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/optimal-strategy-for-a-game-dp-31/"
+  },
+  {
+    "id": 20521,
+    "topic": "Number Theory",
+    "subcategory": "Easy",
+    "title": "nCr",
+    "slug": "ncr",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-calculate-value-ncr/"
+  },
+  {
+    "id": 20522,
+    "topic": "Number Theory",
+    "subcategory": "Easy",
+    "title": "Euler's Totient",
+    "slug": "euler-s-totient",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/eulers-totient-function/"
+  },
+  {
+    "id": 20525,
+    "topic": "Number Theory",
+    "subcategory": "Medium",
+    "title": "Modular Exponentiation",
+    "slug": "modular-exponentiation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/modular-exponentiation-power-in-modular-arithmetic/"
+  },
+  {
+    "id": 20526,
+    "topic": "Number Theory",
+    "subcategory": "Hard",
+    "title": "Segmented Sieve",
+    "slug": "segmented-sieve",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/segmented-sieve/"
+  },
+  {
+    "id": 20527,
+    "topic": "Trie",
+    "subcategory": "Implementation",
+    "title": "Implement Trie",
+    "slug": "implement-trie",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/trie-insert-and-search/"
+  },
+  {
+    "id": 20529,
+    "topic": "Trie",
+    "subcategory": "Implementation",
+    "title": "Count of distinct substrings",
+    "slug": "count-of-distinct-substrings",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-of-distinct-substring-in-a-string/"
+  },
+  {
+    "id": 20530,
+    "topic": "Trie",
+    "subcategory": "Bit Manipulation Trie",
+    "title": "Duplicates in Binary Matrix",
+    "slug": "duplicates-in-binary-matrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-duplicate-rows-binary-matrix/"
+  },
+  {
+    "id": 20532,
+    "topic": "Trie",
+    "subcategory": "Bit Manipulation Trie",
+    "title": "Maximum XOR Queries",
+    "slug": "maximum-xor-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-xor-queries-with-an-element-from-array/"
+  },
+  {
+    "id": 20533,
+    "topic": "Trie",
+    "subcategory": "Bit Manipulation Trie",
+    "title": "Pairs with XOR less than K",
+    "slug": "pairs-with-xor-less-than-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-pairs-having-bitwise-xor-less-than-k-from-given-array/"
+  },
+  {
+    "id": 20534,
+    "topic": "Trie",
+    "subcategory": "Advanced Trie Application",
+    "title": "Search Suggestions System",
+    "slug": "search-suggestions-system",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/auto-complete-feature-using-trie/"
+  },
+  {
+    "id": 20535,
+    "topic": "Trie",
+    "subcategory": "Advanced Trie Application",
+    "title": "Palindrome Pairs",
+    "slug": "palindrome-pairs",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/palindrome-pair-in-an-array-of-words-or-strings/"
+  },
+  {
+    "id": 20537,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Rabin-Karp",
+    "slug": "rabin-karp",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/rabin-karp-algorithm-for-pattern-searching/"
+  },
+  {
+    "id": 20538,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "KMP",
+    "slug": "kmp",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kmp-algorithm-for-pattern-searching/"
+  },
+  {
+    "id": 20539,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Z algorithm",
+    "slug": "z-algorithm",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/z-algorithm-linear-time-pattern-searching-algorithm/"
+  },
+  {
+    "id": 20540,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Longest Prefix Suffix",
+    "slug": "longest-prefix-suffix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-prefix-also-suffix/"
+  },
+  {
+    "id": 20541,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Manacher's Algorithm",
+    "slug": "manacher-s-algorithm",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/manachers-algorithm-linear-time-longest-palindromic-substring-part-1/"
+  },
+  {
+    "id": 20542,
+    "topic": "String Matching",
+    "subcategory": "Standard Problems",
+    "title": "Subarray Search",
+    "slug": "subarray-search",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-whether-an-array-is-subarray-of-another-array/"
+  },
+  {
+    "id": 20544,
+    "topic": "String Matching",
+    "subcategory": "Hard",
+    "title": "Palindrome Substring Queries",
+    "slug": "palindrome-substring-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/palindrome-substring-queries/"
+  },
+  {
+    "id": 20545,
+    "topic": "String Matching",
+    "subcategory": "Hard",
+    "title": "Min Repeats for Substring",
+    "slug": "min-repeats-for-substring",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-of-times-a-has-to-be-repeated-such-that-b-is-a-substring-of-it/"
+  },
+  {
+    "id": 20546,
+    "topic": "Range Query",
+    "subcategory": "Basic Segment Tree Queries",
+    "title": "Segment Tree",
+    "slug": "segment-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-segment-trees-2/"
+  },
+  {
+    "id": 20547,
+    "topic": "Range Query",
+    "subcategory": "Basic Segment Tree Queries",
+    "title": "Min-Max Range Queries",
+    "slug": "min-max-range-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/min-max-range-queries-array/"
+  },
+  {
+    "id": 20548,
+    "topic": "Range Query",
+    "subcategory": "Basic Segment Tree Queries",
+    "title": "Range LCM Queries",
+    "slug": "range-lcm-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/range-lcm-queries/"
+  },
+  {
+    "id": 20549,
+    "topic": "Range Query",
+    "subcategory": "Basic Segment Tree Queries",
+    "title": "XOR of a given range",
+    "slug": "xor-of-a-given-range",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/segment-tree-xor-given-range/"
+  },
+  {
+    "id": 20550,
+    "topic": "Range Query",
+    "subcategory": "Segment Tree with Updates",
+    "title": "Lazy Propagation",
+    "slug": "lazy-propagation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lazy-propagation-in-segment-tree/"
+  },
+  {
+    "id": 20551,
+    "topic": "Range Query",
+    "subcategory": "Segment Tree with Updates",
+    "title": "Flipping Sign",
+    "slug": "flipping-sign",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/flipping-sign-problem-lazy-propagation-segment-tree/"
+  },
+  {
+    "id": 20552,
+    "topic": "Range Query",
+    "subcategory": "Segment Tree Applications",
+    "title": "Build a segment tree for N-ary rooted tree",
+    "slug": "build-a-segment-tree-for-n-ary-rooted-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/build-a-segment-tree-for-n-ary-rooted-tree/"
+  },
+  {
+    "id": 20553,
+    "topic": "Range Query",
+    "subcategory": "Segment Tree Applications",
+    "title": "Maximum of all subarrays of size K using Segment Tree",
+    "slug": "maximum-of-all-subarrays-of-size-k-using-segment-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-of-all-subarrays-of-size-k-using-segment-tree/"
+  },
+  {
+    "id": 20554,
+    "topic": "Range Query",
+    "subcategory": "Fenwick Tree",
+    "title": "Fenwick Tree",
+    "slug": "fenwick-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/binary-indexed-tree-or-fenwick-tree-2/"
+  },
+  {
+    "id": 20555,
+    "topic": "Range Query",
+    "subcategory": "Fenwick Tree",
+    "title": "Sum and Update Queries on 3D Matrix",
+    "slug": "sum-and-update-queries-on-3d-matrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-and-update-queries-on-3d-matrix-in-logn-time/"
+  }
+]

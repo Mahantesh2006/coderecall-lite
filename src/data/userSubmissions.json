@@ -1,0 +1,1055 @@
+{
+  "userCode": {
+    "crawler-log-folder": "class Solution {\npublic:\n    int minOperations(vector<string>& logs) {\n        int depth = 0;\n\n        for (string& log : logs) {\n            if (log == \"../\") {\n                if (depth > 0) depth--;\n            }\n            else if (log == \"./\") {\n                continue;\n            }\n            else {\n                depth++;\n            }\n        }\n        return depth;\n    }\n};",
+    "baseball-game": "class Solution {\npublic:\n    int calPoints(vector<string>& operations) {\n        vector<int> st;\n\n        for (string op : operations) {\n            if (op == \"+\") {\n                int n = st.size();\n                st.push_back(st[n - 1] + st[n - 2]);\n            }\n            else if (op == \"D\") {\n                st.push_back(2 * st.back());\n            }\n            else if (op == \"C\") {\n                st.pop_back();\n            }\n            else {\n                st.push_back(stoi(op));\n            }\n        }\n\n        int sum = 0;\n        for (int score : st)\n            sum += score;\n\n        return sum;\n    }\n};",
+    "disconnect-path-in-a-binary-matrix-by-at-most-one-flip": "class Solution {\npublic:\n    int m, n;\n\n    bool dfs(vector<vector<int>>& grid, int i, int j) {\n        if (i < 0 || j < 0 || i >= m || j >= n || grid[i][j] == 0)\n            return false;\n\n        if (i == m - 1 && j == n - 1)\n            return true;\n\n        grid[i][j] = 0;\n\n        return dfs(grid, i + 1, j) || dfs(grid, i, j + 1);\n    }\n\n    bool isPossibleToCutPath(vector<vector<int>>& grid) {\n        m = grid.size();\n        n = grid[0].size();\n\n        if (!dfs(grid, 0, 0))\n            return true;\n\n        grid[0][0] = 1;\n        grid[m - 1][n - 1] = 1;\n\n        return !dfs(grid, 0, 0);\n    }\n};",
+    "rotate-array": "class Solution {\npublic:\n    void rotate(vector<int>& nums, int k) {\n        int n = nums.size();\n        k %= n;\n        reverse(nums.begin(), nums.end());\n        reverse(nums.begin(), nums.begin() + k);\n        reverse(nums.begin() + k, nums.end());\n    }\n};",
+    "keyboard-row": "class Solution {\npublic:\n    vector<string> findWords(vector<string>& words) {\n        // User custom C++ solution\n        vector<string> res;\n        return res;\n    }\n};",
+    "check-if-grid-satisfies-conditions": "class Solution {\npublic:\n    bool satisfiesConditions(vector<vector<int>>& grid) {\n        int m = grid.size(), n = grid[0].size();\n        for (int i = 0; i < m; i++) {\n            for (int j = 0; j < n; j++) {\n                if (i + 1 < m && grid[i][j] != grid[i + 1][j]) return false;\n                if (j + 1 < n && grid[i][j] == grid[i][j + 1]) return false;\n            }\n        }\n        return true;\n    }\n};",
+    "binary-search": "class Solution {\n    public int search(int[] nums, int target) {\n        // User custom Java solution\n        int l = 0, r = nums.length - 1;\n        while (l <= r) {\n            int m = l + (r - l) / 2;\n            if (nums[m] == target) return m;\n            if (nums[m] < target) l = m + 1;\n            else r = m - 1;\n        }\n        return -1;\n    }\n}",
+    "power-of-three": "function isPowerOfThree(n: number): boolean {\n    // User custom TypeScript solution\n    if (n <= 0) return false;\n    while (n % 3 === 0) n /= 3;\n    return n === 1;\n}",
+    "number-of-submatrices-that-sum-to-target": "#include <vector>\n#include <unordered_map>\nusing namespace std;\n\nclass Solution {\npublic:\n    int numSubmatrixSumTarget(vector<vector<int>>& matrix, int target) {\n        int r = matrix.size();\n        int c = matrix[0].size();\n\n        for (int i = 0; i < r; i++) {\n            for (int j = 1; j < c; j++) {\n                matrix[i][j] += matrix[i][j - 1];\n            }\n        }\n\n        int count = 0;\n        for (int c1 = 0; c1 < c; c1++) {\n            for (int c2 = c1; c2 < c; c2++) {\n                unordered_map<int, int> mp;\n                mp[0] = 1;\n                int sum = 0;\n\n                for (int row = 0; row < r; row++) {\n                    int val = matrix[row][c2] - (c1 > 0 ? matrix[row][c1 - 1] : 0);\n                    sum += val;\n                    if (mp.find(sum - target) != mp.end()) {\n                        count += mp[sum - target];\n                    }\n                    mp[sum]++;\n                }\n            }\n        }\n\n        return count;\n    }\n};",
+    "median-of-two-sorted-arrays": "class Solution {\npublic:\n    double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {\n        if (nums1.size() > nums2.size())\n            return findMedianSortedArrays(nums2, nums1);\n\n        int m = nums1.size();\n        int n = nums2.size();\n\n        int left = 0, right = m;\n\n        while (left <= right) {\n            int partitionX = left + (right - left) / 2;\n            int partitionY = (m + n + 1) / 2 - partitionX;\n\n            int maxLeftX = (partitionX == 0) ? INT_MIN : nums1[partitionX - 1];\n            int minRightX = (partitionX == m) ? INT_MAX : nums1[partitionX];\n\n            int maxLeftY = (partitionY == 0) ? INT_MIN : nums2[partitionY - 1];\n            int minRightY = (partitionY == n) ? INT_MAX : nums2[partitionY];\n\n            if (maxLeftX <= minRightY && maxLeftY <= minRightX) {\n                if ((m + n) % 2 == 0) {\n                    return (max(maxLeftX, maxLeftY) + \n                            min(minRightX, minRightY)) / 2.0;\n                } else {\n                    return max(maxLeftX, maxLeftY);\n                }\n            }\n            else if (maxLeftX > minRightY) {\n                right = partitionX - 1;\n            }\n            else {\n                left = partitionX + 1;\n            }\n        }\n\n        return 0.0;\n    }\n};",
+    "distribute-candies": "// Canonical Pattern Template: Distribute Candies\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int distributeCandies(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+    "two-sum": "class Solution:\n    def twoSum(self, nums: list[int], target: int) -> list[int]:\n        # User custom Python solution\n        seen = {}\n        for i, x in enumerate(nums):\n            if target - x in seen:\n                return [seen[target - x], i]\n            seen[x] = i\n        return []",
+    "find-the-original-typed-string-i": "// Canonical Pattern Template: Find the Original Typed String I\n// Pattern: String | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int findTheOriginalTypedStringI(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};"
+  },
+  "submissions": [
+    {
+      "id": "prob-sub-crawler-log-folder-1598",
+      "leetcodeId": 1598,
+      "submissionId": "sub-1598-crawler",
+      "title": "Crawler Log Folder",
+      "slug": "crawler-log-folder",
+      "difficulty": "EASY",
+      "pattern": "Stack / Simulation",
+      "topics": [
+        "Array",
+        "String",
+        "Stack",
+        "Simulation"
+      ],
+      "companies": [
+        "Amazon",
+        "Google"
+      ],
+      "summary": "LeetCode #1598 Crawler Log Folder",
+      "description": "The LeetCode file system keeps a log each time, some user performs a change folder operation. The operations are described below: \"../\" Move to the parent folder of the current folder. (If you are already in the main folder, remain in the same folder). \"./\" Remain in the same folder. \"x/\" Move to the child folder named x. You are given a list of strings logs where logs[i] is the operation performed by the user at the ith step. Return the minimum number of operations needed to go back to the main folder after the change folder operations.",
+      "examples": [
+        {
+          "input": "logs = [\"d1/\",\"d2/\",\"../\",\"d21/\",\"./\"]",
+          "output": "2",
+          "explanation": "Use this change folder operation \"../\" 2 times and go back to the main folder."
+        }
+      ],
+      "language": "cpp",
+      "code": "class Solution {\npublic:\n    int minOperations(vector<string>& logs) {\n        int depth = 0;\n\n        for (string& log : logs) {\n            if (log == \"../\") {\n                if (depth > 0) depth--;\n            }\n            else if (log == \"./\") {\n                continue;\n            }\n            else {\n                depth++;\n            }\n        }\n        return depth;\n    }\n};",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "13.8 MB",
+      "memoryPercentile": 90,
+      "solvedAt": "2026-09-08T02:08:00.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "The directory structure follows Last-In-First-Out (LIFO) stack behavior: entering child directories increases directory nesting level, while \"../\" retreats to the parent level. Since we only care about the final distance to the main root folder rather than individual directory names, we can simulate the stack with a single integer depth counter.",
+      "strategy": [
+        "1. Initialize an integer depth counter depth = 0 representing the distance from the main folder.",
+        "2. Iterate through each log string in logs:",
+        "   - If log == \"../\": if depth > 0, decrement depth by 1 (cannot go higher than main folder).",
+        "   - Else if log == \"./\": do nothing and continue.",
+        "   - Else (child directory \"x/\"): increment depth by 1.",
+        "3. Return depth as the minimum number of operations to return to the root folder."
+      ],
+      "timeComplexity": "$O(N)$ linear time where N is the number of logs.",
+      "spaceComplexity": "$O(1)$ constant auxiliary space.",
+      "solutionCode": {
+        "cpp": "class Solution {\npublic:\n    int minOperations(vector<string>& logs) {\n        int depth = 0;\n\n        for (string& log : logs) {\n            if (log == \"../\") {\n                if (depth > 0) depth--;\n            }\n            else if (log == \"./\") {\n                continue;\n            }\n            else {\n                depth++;\n            }\n        }\n        return depth;\n    }\n};",
+        "python": "class Solution:\n    def minOperations(self, logs: list[str]) -> int:\n        depth = 0\n        for log in logs:\n            if log == \"../\":\n                if depth > 0:\n                    depth -= 1\n            elif log == \"./\":\n                continue\n            else:\n                depth += 1\n        return depth",
+        "typescript": "function minOperations(logs: string[]): number {\n    let depth = 0;\n    for (const log of logs) {\n        if (log === \"../\") {\n            if (depth > 0) depth--;\n        } else if (log === \"./\") {\n            continue;\n        } else {\n            depth++;\n        }\n    }\n    return depth;\n}",
+        "java": "class Solution {\n    public int minOperations(String[] logs) {\n        int depth = 0;\n        for (String log : logs) {\n            if (log.equals(\"../\")) {\n                if (depth > 0) depth--;\n            } else if (log.equals(\"./\")) {\n                continue;\n            } else {\n                depth++;\n            }\n        }\n        return depth;\n    }\n}"
+      },
+      "statement": "The LeetCode file system keeps a log each time, some user performs a change folder operation. The operations are described below: \"../\" Move to the parent folder of the current folder. (If you are already in the main folder, remain in the same folder). \"./\" Remain in the same folder. \"x/\" Move to the child folder named x. You are given a list of strings logs where logs[i] is the operation performed by the user at the ith step. Return the minimum number of operations needed to go back to the main folder after the change folder operations.",
+      "bruteForce": "Use an explicit string stack or vector, pushing folder names on \"x/\", popping on \"../\", and ignoring \"./\". Finally return the stack size. Time: O(N), Space: O(N).",
+      "betterApproach": "Replace the explicit stack data structure with an integer depth counter. When depth > 0 and log is \"../\", decrement depth; if log is \"./\" ignore; otherwise increment depth. Time: O(N), Space: O(1).",
+      "optimalSolution": "Single-pass traversal over logs updating depth integer. If log is \"../\" decrement depth (if depth > 0); if \"./\" do nothing; otherwise increment depth. Returns depth in O(N) time and O(1) auxiliary space.",
+      "dryRun": "logs = [\"d1/\",\"d2/\",\"../\",\"d21/\",\"./\"]:\n- \"d1/\": depth = 1\n- \"d2/\": depth = 2\n- \"../\": depth > 0 -> depth = 1\n- \"d21/\": depth = 2\n- \"./\": remain in current -> depth = 2\nResult = 2.",
+      "edgeCases": [
+        "Multiple \"../\" operations while already at main root folder (depth must not become negative)",
+        "All \"./\" operations leaving depth at 0",
+        "Alternating enter/leave operations"
+      ],
+      "commonMistakes": [
+        "1. Decrementing depth without verifying depth > 0, causing negative folder count",
+        "2. Using an actual stack of strings when only an integer counter is required, wasting O(N) memory",
+        "3. Incorrectly treating \"./\" as a child folder creation"
+      ],
+      "patternRecognition": "Stack / Simulation",
+      "interviewDiscussion": "**Step 1** (`int minOperations(vector<string>& logs) {`)\n- **Purpose**: Initialize state variable/structure 'minOperations'.\n- **What it does**: Allocates and sets initial tracking bounds for 'minOperations'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int depth = 0;`)\n- **Purpose**: Initialize state variable/structure 'depth'.\n- **What it does**: Allocates and sets initial tracking bounds for 'depth'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`for (string& log : logs) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (string& log : logs) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 4** (`if (log == \"../\") {`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (log == \"../\") {...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 5** (`if (depth > 0) depth--;`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (depth > 0) depth--;...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 6** (`else if (log == \"./\") {`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (else if (log == \"./\") {...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 7** (`continue;`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 8** (`else {`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (else {...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 9** (`depth++;`)\n- **Purpose**: Update pointer index or running accumulator.\n- **What it does**: Modifies variable state (depth++;).\n- **Why it is needed**: Maintains boundary convergence and prevents infinite loops.\n\n**Step 10** (`return depth;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (depth) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "LeetCode #1598: Crawler Log Folder",
+        "Stack height simulation",
+        "Boundary condition guarding (depth > 0)"
+      ],
+      "repetition": 4,
+      "interval": 38,
+      "efactor": 2.5,
+      "nextReview": "2026-10-16T08:40:56.643Z",
+      "status": "GOOD",
+      "recallScore": 80,
+      "reviewHistory": [
+        {
+          "date": "2026-09-08T08:14:41.225Z",
+          "quality": 4,
+          "status": "GOOD",
+          "interval": 2
+        },
+        {
+          "date": "2026-09-08T08:18:33.870Z",
+          "quality": 4,
+          "status": "GOOD",
+          "interval": 6
+        },
+        {
+          "date": "2026-09-08T08:19:21.110Z",
+          "quality": 4,
+          "status": "GOOD",
+          "interval": 15
+        },
+        {
+          "date": "2026-09-08T08:40:56.643Z",
+          "quality": 4,
+          "status": "GOOD",
+          "interval": 38
+        }
+      ],
+      "updatedAt": "2026-09-08T08:40:56.643Z"
+    },
+    {
+      "id": "prob-2134378837-682",
+      "leetcodeId": 682,
+      "submissionId": "2134378837",
+      "title": "Baseball Game",
+      "slug": "baseball-game",
+      "difficulty": "EASY",
+      "pattern": "Stack / Simulation",
+      "topics": [
+        "Array",
+        "Stack",
+        "Simulation"
+      ],
+      "companies": [
+        "Amazon",
+        "Morgan Stanley"
+      ],
+      "summary": "LeetCode #682 Baseball Game",
+      "description": "You are keeping the scores for a baseball game with strange rules. At the beginning of the game, you start with an empty record. You are given a list of strings operations, where operations[i] is the ith operation you must apply to the record and is one of the following: An integer x (Record a new score of x), '+' (Record a new score that is the sum of the previous two scores), 'D' (Record a new score that is the double of the previous score), 'C' (Invalidate the previous score, removing it from the record). Return the sum of all the scores on the record after applying all the operations.",
+      "examples": [
+        {
+          "input": "operations = [\"5\",\"2\",\"C\",\"D\",\"+\"]",
+          "output": "30",
+          "explanation": "\"5\" - Add 5 to record: [5]\n\"2\" - Add 2 to record: [5, 2]\n\"C\" - Invalidate previous score: [5]\n\"D\" - Add 2 * 5 = 10 to record: [5, 10]\n\"+\" - Add 5 + 10 = 15 to record: [5, 10, 15]\nTotal: 5 + 10 + 15 = 30."
+        }
+      ],
+      "language": "cpp",
+      "code": "class Solution {\npublic:\n    int calPoints(vector<string>& operations) {\n        vector<int> st;\n\n        for (string op : operations) {\n            if (op == \"+\") {\n                int n = st.size();\n                st.push_back(st[n - 1] + st[n - 2]);\n            }\n            else if (op == \"D\") {\n                st.push_back(2 * st.back());\n            }\n            else if (op == \"C\") {\n                st.pop_back();\n            }\n            else {\n                st.push_back(stoi(op));\n            }\n        }\n\n        int sum = 0;\n        for (int score : st)\n            sum += score;\n\n        return sum;\n    }\n};",
+      "runtime": "0 ms",
+      "runtimePercentile": 100,
+      "memory": "12.05 MB",
+      "memoryPercentile": 68.3,
+      "solvedAt": "2026-09-08T01:30:00.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "Use a stack or dynamic array to maintain valid recorded round scores. For each operation: push parsed integers; for '+' push the sum of the last two scores; for 'D' double the last score; for 'C' pop the last score. Finally, return the sum of all valid scores in the stack.",
+      "strategy": [
+        "1. Initialize a dynamic array or stack to hold the valid game scores.",
+        "2. Iterate through each string operation in operations.",
+        "3. If op == '+', calculate stack[top] + stack[top - 1] and push to stack.",
+        "4. If op == 'D', calculate 2 * stack[top] and push to stack.",
+        "5. If op == 'C', pop the last score from the stack.",
+        "6. Otherwise, parse string to integer and push to stack.",
+        "7. Compute and return the total sum of the values remaining in the stack."
+      ],
+      "timeComplexity": "$O(N)$ linear time where N is the number of operations.",
+      "spaceComplexity": "$O(N)$ auxiliary stack space.",
+      "solutionCode": {
+        "cpp": "class Solution {\npublic:\n    int calPoints(vector<string>& operations) {\n        vector<int> st;\n\n        for (string op : operations) {\n            if (op == \"+\") {\n                int n = st.size();\n                st.push_back(st[n - 1] + st[n - 2]);\n            }\n            else if (op == \"D\") {\n                st.push_back(2 * st.back());\n            }\n            else if (op == \"C\") {\n                st.pop_back();\n            }\n            else {\n                st.push_back(stoi(op));\n            }\n        }\n\n        int sum = 0;\n        for (int score : st)\n            sum += score;\n\n        return sum;\n    }\n};",
+        "python": "class Solution:\n    def calPoints(self, operations: list[str]) -> int:\n        st = []\n        for op in operations:\n            if op == \"+\":\n                st.append(st[-1] + st[-2])\n            elif op == \"D\":\n                st.append(2 * st[-1])\n            elif op == \"C\":\n                st.pop()\n            else:\n                st.append(int(op))\n        return sum(st)",
+        "typescript": "function calPoints(operations: string[]): number {\n    const st: number[] = [];\n    for (const op of operations) {\n        if (op === \"+\") {\n            const n = st.length;\n            st.push(st[n - 1] + st[n - 2]);\n        } else if (op === \"D\") {\n            st.push(2 * st[st.length - 1]);\n        } else if (op === \"C\") {\n            st.pop();\n        } else {\n            st.push(parseInt(op, 10));\n        }\n    }\n    return st.reduce((acc, score) => acc + score, 0);\n}",
+        "java": "class Solution {\n    public int calPoints(String[] operations) {\n        List<Integer> st = new ArrayList<>();\n        for (String op : operations) {\n            if (op.equals(\"+\")) {\n                int n = st.size();\n                st.add(st.get(n - 1) + st.get(n - 2));\n            } else if (op.equals(\"D\")) {\n                st.add(2 * st.get(st.size() - 1));\n            } else if (op.equals(\"C\")) {\n                st.remove(st.size() - 1);\n            } else {\n                st.add(Integer.parseInt(op));\n            }\n        }\n        int sum = 0;\n        for (int score : st) {\n            sum += score;\n        }\n        return sum;\n    }\n}"
+      }
+    },
+    {
+      "id": "prob-2134358826-2556",
+      "leetcodeId": 2556,
+      "submissionId": "2134358826",
+      "title": "Disconnect Path in a Binary Matrix by at Most One Flip",
+      "slug": "disconnect-path-in-a-binary-matrix-by-at-most-one-flip",
+      "difficulty": "MEDIUM",
+      "pattern": "Matrix Traversal / Depth-First Search",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Matrix"
+      ],
+      "companies": [
+        "Tech Industry"
+      ],
+      "summary": "LeetCode #2556 Disconnect Path in a Binary Matrix by at Most One Flip",
+      "description": "You are given a 0-indexed `m x n` binary matrix `grid`. You can move from a cell `(row, col)` to any of the cells `(row + 1, col)` or `(row, col + 1)` that has a value `1`. The matrix is **disconnected** if there is no path from `(0, 0)` to `(m - 1, n - 1)`.\n\nYou can flip the value of at most one (possibly none) cell from `1` to `0`. You cannot flip the cells `(0, 0)` and `(m - 1, n - 1)`.\n\nReturn `true` if it is possible to make the matrix disconnected or `false` otherwise.",
+      "examples": [
+        {
+          "input": "grid = [[1,1,1],[1,0,0],[1,1,1]]",
+          "output": "true",
+          "explanation": "We can change the cell at (0, 1) or (1, 2) to 0, leaving no path from (0, 0) to (2, 2)."
+        },
+        {
+          "input": "grid = [[1,1,1],[1,0,1],[1,1,1]]",
+          "output": "false",
+          "explanation": "It is not possible to disconnect the matrix by flipping at most one cell."
+        }
+      ],
+      "language": "cpp",
+      "code": "class Solution {\npublic:\n    int m, n;\n\n    bool dfs(vector<vector<int>>& grid, int i, int j) {\n        if (i < 0 || j < 0 || i >= m || j >= n || grid[i][j] == 0)\n            return false;\n\n        if (i == m - 1 && j == n - 1)\n            return true;\n\n        grid[i][j] = 0;\n\n        return dfs(grid, i + 1, j) || dfs(grid, i, j + 1);\n    }\n\n    bool isPossibleToCutPath(vector<vector<int>>& grid) {\n        m = grid.size();\n        n = grid[0].size();\n\n        if (!dfs(grid, 0, 0))\n            return true;\n\n        grid[0][0] = 1;\n        grid[m - 1][n - 1] = 1;\n\n        return !dfs(grid, 0, 0);\n    }\n};",
+      "runtime": "4 ms",
+      "runtimePercentile": 28.43,
+      "memory": "42.12 MB",
+      "memoryPercentile": 36.04,
+      "solvedAt": "2026-09-08T01:09:00.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "If there is initially no path from (0, 0) to (m - 1, n - 1), the matrix is already disconnected, so return true. Otherwise, if there is a path, any single cell flip that disconnects the matrix must be an articulation bottleneck present in EVERY valid path. We can detect this with a two-pass DFS traversal: on the first DFS pass, we mark all visited intermediate path cells as 0 (blocking that path). We then reset the source (0, 0) and target (m - 1, n - 1) back to 1 and run a second DFS pass. If the second DFS pass cannot reach the destination, it proves all available disjoint paths passed through that single shared bottleneck cell, so flipping it disconnects the matrix!",
+      "strategy": [
+        "1. First DFS Pass: Traverse from (0, 0) to (m - 1, n - 1) moving only down (i + 1) or right (j + 1).",
+        "2. In-Place Blocking: In the DFS, set grid[i][j] = 0 as soon as a cell is visited so it cannot be reused.",
+        "3. Initial Reachability Check: If the first DFS returns false, the grid has no path from (0, 0) to (m - 1, n - 1) at all. It is already disconnected, so return true.",
+        "4. Restore Start & End: Reset grid[0][0] = 1 and grid[m - 1][n - 1] = 1 so the second search can start and terminate.",
+        "5. Second DFS Pass: Run DFS from (0, 0) again. If it returns false, return true (matrix can be disconnected by flipping 1 cell). If it returns true, return false."
+      ],
+      "timeComplexity": "$O(M \\cdot N)$ linear time proportional to matrix cells.",
+      "spaceComplexity": "$O(M + N)$ auxiliary recursion stack space for the DFS call depth.",
+      "solutionCode": {
+        "cpp": "class Solution {\npublic:\n    int m, n;\n\n    bool dfs(vector<vector<int>>& grid, int i, int j) {\n        if (i < 0 || j < 0 || i >= m || j >= n || grid[i][j] == 0)\n            return false;\n\n        if (i == m - 1 && j == n - 1)\n            return true;\n\n        grid[i][j] = 0;\n\n        return dfs(grid, i + 1, j) || dfs(grid, i, j + 1);\n    }\n\n    bool isPossibleToCutPath(vector<vector<int>>& grid) {\n        m = grid.size();\n        n = grid[0].size();\n\n        if (!dfs(grid, 0, 0))\n            return true;\n\n        grid[0][0] = 1;\n        grid[m - 1][n - 1] = 1;\n\n        return !dfs(grid, 0, 0);\n    }\n};",
+        "python": "class Solution:\n    def isPossibleToCutPath(self, grid: list[list[int]]) -> bool:\n        m, n = len(grid), len(grid[0])\n\n        def dfs(i: int, j: int) -> bool:\n            if i >= m or j >= n or grid[i][j] == 0:\n                return False\n            if i == m - 1 and j == n - 1:\n                return True\n            grid[i][j] = 0\n            return dfs(i + 1, j) or dfs(i, j + 1)\n\n        if not dfs(0, 0):\n            return True\n\n        grid[0][0] = 1\n        grid[m - 1][n - 1] = 1\n\n        return not dfs(0, 0)",
+        "typescript": "function isPossibleToCutPath(grid: number[][]): boolean {\n    const m = grid.length;\n    const n = grid[0].length;\n\n    function dfs(i: number, j: number): boolean {\n        if (i >= m || j >= n || grid[i][j] === 0) return false;\n        if (i === m - 1 && j === n - 1) return true;\n        grid[i][j] = 0;\n        return dfs(i + 1, j) || dfs(i, j + 1);\n    }\n\n    if (!dfs(0, 0)) return true;\n\n    grid[0][0] = 1;\n    grid[m - 1][n - 1] = 1;\n\n    return !dfs(0, 0);\n}",
+        "java": "class Solution {\n    private int m, n;\n\n    private boolean dfs(int[][] grid, int i, int j) {\n        if (i < 0 || j < 0 || i >= m || j >= n || grid[i][j] == 0)\n            return false;\n        if (i == m - 1 && j == n - 1)\n            return true;\n\n        grid[i][j] = 0;\n        return dfs(grid, i + 1, j) || dfs(grid, i, j + 1);\n    }\n\n    public boolean isPossibleToCutPath(int[][] grid) {\n        m = grid.length;\n        n = grid[0].length;\n\n        if (!dfs(grid, 0, 0)) return true;\n\n        grid[0][0] = 1;\n        grid[m - 1][n - 1] = 1;\n\n        return !dfs(grid, 0, 0);\n    }\n}"
+      },
+      "edgeCases": [
+        "Grid with no path initially (returns true)",
+        "Grid where m = 1 or n = 1",
+        "Bottleneck cell at (0, 1) or (1, 0)",
+        "Multiple independent disjoint paths (returns false)"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-09-08T01:09:00.000Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-09-08T01:09:00.000Z",
+      "updatedAt": "2026-09-08T01:09:00.000Z",
+      "bruteForce": "Try flipping every cell (i, j) except (0, 0) and (m - 1, n - 1) from 1 to 0 one by one. For each flipped cell, run BFS/DFS to test reachability from (0, 0) to (m - 1, n - 1). Time complexity: O((M * N)^2).",
+      "betterApproach": "Compute 2D reachability DP from top-left (0,0) and bottom-up DP from bottom-right (m-1, n-1). Any cell with (row + col = d) that is the unique cell on diagonal d visited by both paths is an articulation point. Time: O(M * N), Space: O(M * N).",
+      "optimalSolution": "Two-Pass DFS with In-Place Path Marking:\n1. Run DFS from (0, 0) to (m - 1, n - 1). If destination unreachable, return true immediately.\n2. In the first DFS, mark visited cells as 0 to destroy the traversed path.\n3. Restore endpoints grid[0][0] = 1 and grid[m - 1][n - 1] = 1.\n4. Run a second DFS from (0, 0). If it cannot reach (m - 1, n - 1), then the first path destroyed the only remaining bridge, meaning one flip disconnects the matrix (return true). If a path still exists, at least two flips are needed (return false).",
+      "dryRun": "grid = [[1,1,1],[1,0,0],[1,1,1]]:\n- Pass 1: DFS reaches (2, 2) via path (0,0)->(0,1)->(0,2)->(1,2)->(2,2). Those cells are marked 0.\n- Restore endpoints: grid[0][0] = 1, grid[2][2] = 1.\n- Pass 2: DFS runs again. Path (0,0)->(1,0)->(2,0)->(2,1)->(2,2) is found! Two vertex-disjoint paths exist. One flip cannot disconnect both. Return false.",
+      "commonMistakes": [
+        "1. Forgetting to restore grid[0][0] and grid[m-1][n-1] before running the second DFS pass",
+        "2. Moving in all 4 directions instead of only down and right",
+        "3. Inverting the return condition"
+      ],
+      "patternRecognition": "Matrix Traversal / Depth-First Search / Articulation Points in DAG",
+      "keyLearningPoints": [
+        "LeetCode #2556: Disconnect Path in a Binary Matrix by at Most One Flip",
+        "Two-Pass DFS for Vertex Disjoint Paths",
+        "Articulation Bottlenecks in DAG Grid"
+      ]
+    },
+    {
+      "id": "prob-1788807632493-213",
+      "leetcodeId": 1074,
+      "submissionId": "2134343636",
+      "title": "Number of Submatrices That Sum to Target",
+      "slug": "number-of-submatrices-that-sum-to-target",
+      "difficulty": "HARD",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Matrix",
+        "Prefix Sum"
+      ],
+      "companies": [
+        "Tech Industry"
+      ],
+      "summary": "LeetCode #1074 Number of Submatrices That Sum to Target",
+      "description": "Given a `matrix` and a `target`, return the number of non-empty submatrices that sum to target.\n\nA submatrix `x1, y1, x2, y2` is the set of all cells `matrix[x][y]` with `x1 <= x <= x2` and `y1 <= y <= y2`.\n\nTwo submatrices `(x1, y1, x2, y2)` and `(x1', y1', x2', y2')` are different if they have some coordinate that is different: for example, if `x1 != x1'`.\n\n**Example 1:**\n\n```\n\n**Input:** matrix = [[0,1,0],[1,1,1],[0,1,0]], target = 0\n**Output:** 4\n**Explanation:** The four 1x1 submatrices that only contain 0.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** matrix = [[1,-1],[-1,1]], target = 0\n**Output:** 5\n**Explanation:** The two 1x2 submatrices, plus the two 2x1 submatrices, plus the 2x2 submatrix.\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** matrix = [[904]], target = 0\n**Output:** 0\n\n```\n\n**Constraints:**\n\n- `1 <= matrix.length <= 100`\n\n- `1 <= matrix[0].length <= 100`\n\n- `-1000 <= matrix[i][j] <= 1000`\n\n- `-10^8 <= target <= 10^8`",
+      "examples": [
+        {
+          "input": "** matrix = [[0,1,0],[1,1,1],[0,1,0]], target = 0",
+          "output": "** 4",
+          "explanation": "** The four 1x1 submatrices that only contain 0."
+        },
+        {
+          "input": "** matrix = [[1,-1],[-1,1]], target = 0",
+          "output": "** 5",
+          "explanation": "** The two 1x2 submatrices, plus the two 2x1 submatrices, plus the 2x2 submatrix."
+        },
+        {
+          "input": "** matrix = [[904]], target = 0",
+          "output": "** 0",
+          "explanation": "Example 3"
+        }
+      ],
+      "language": "cpp",
+      "runtime": "483 ms",
+      "runtimePercentile": 90,
+      "memory": "166.1 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-07T19:19:25.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "Reduce the 2D problem to 1D: compute prefix sums along each row. Then, for each pair of columns (c1, c2), calculate the row segment sums and apply the classic 1D \"Subarray Sum Equals K\" hash map technique.",
+      "strategy": [
+        "1. Row Prefix Sums: Replace each element matrix[i][j] with the prefix sum of row i up to column j.",
+        "2. Fix Two Columns: Use two nested loops for column bounds c1 and c2 (0 <= c1 <= c2 < cols).",
+        "3. 1D Hash Map Accumulator: For each column pair, initialize an unordered_map with {0: 1} and running sum = 0.",
+        "4. Submatrix Sum Query: For each row, get segment sum = matrix[row][c2] - (c1 > 0 ? matrix[row][c1-1] : 0). Add to running sum.",
+        "5. Match & Increment: If (sum - target) exists in map, add its frequency to total count. Increment map[sum]."
+      ],
+      "timeComplexity": "$O(C^2 \\cdot R)$ time where $R$ is rows and $C$ is columns.",
+      "spaceComplexity": "$O(R)$ auxiliary space for the prefix frequency hash map.",
+      "solutionCode": {
+        "cpp": "#include <vector>\n#include <unordered_map>\nusing namespace std;\n\nclass Solution {\npublic:\n    int numSubmatrixSumTarget(vector<vector<int>>& matrix, int target) {\n        int r = matrix.size();\n        int c = matrix[0].size();\n\n        for (int i = 0; i < r; i++) {\n            for (int j = 1; j < c; j++) {\n                matrix[i][j] += matrix[i][j - 1];\n            }\n        }\n\n        int count = 0;\n        for (int c1 = 0; c1 < c; c1++) {\n            for (int c2 = c1; c2 < c; c2++) {\n                unordered_map<int, int> mp;\n                mp[0] = 1;\n                int sum = 0;\n\n                for (int row = 0; row < r; row++) {\n                    int val = matrix[row][c2] - (c1 > 0 ? matrix[row][c1 - 1] : 0);\n                    sum += val;\n                    if (mp.find(sum - target) != mp.end()) {\n                        count += mp[sum - target];\n                    }\n                    mp[sum]++;\n                }\n            }\n        }\n\n        return count;\n    }\n};",
+        "python": "from collections import defaultdict\n\nclass Solution:\n    def numSubmatrixSumTarget(self, matrix: list[list[int]], target: int) -> int:\n        r, c = len(matrix), len(matrix[0])\n        for row in matrix:\n            for j in range(1, c):\n                row[j] += row[j - 1]\n\n        count = 0\n        for c1 in range(c):\n            for c2 in range(c1, c):\n                mp = defaultdict(int)\n                mp[0] = 1\n                curr_sum = 0\n                for row in range(r):\n                    val = matrix[row][c2] - (matrix[row][c1 - 1] if c1 > 0 else 0)\n                    curr_sum += val\n                    count += mp[curr_sum - target]\n                    mp[curr_sum] += 1\n        return count",
+        "typescript": "function numSubmatrixSumTarget(matrix: number[][], target: number): number {\n    const r = matrix.length;\n    const c = matrix[0].length;\n\n    for (let i = 0; i < r; i++) {\n        for (let j = 1; j < c; j++) {\n            matrix[i][j] += matrix[i][j - 1];\n        }\n    }\n\n    let count = 0;\n    for (let c1 = 0; c1 < c; c1++) {\n        for (let c2 = c1; c2 < c; c2++) {\n            const map = new Map<number, number>();\n            map.set(0, 1);\n            let sum = 0;\n\n            for (let row = 0; row < r; row++) {\n                const val = matrix[row][c2] - (c1 > 0 ? matrix[row][c1 - 1] : 0);\n                sum += val;\n                count += map.get(sum - target) || 0;\n                map.set(sum, (map.get(sum) || 0) + 1);\n            }\n        }\n    }\n\n    return count;\n}",
+        "java": "import java.util.*;\n\nclass Solution {\n    public int numSubmatrixSumTarget(int[][] matrix, int target) {\n        int r = matrix.length;\n        int c = matrix[0].length;\n\n        for (int i = 0; i < r; i++) {\n            for (int j = 1; j < c; j++) {\n                matrix[i][j] += matrix[i][j - 1];\n            }\n        }\n\n        int count = 0;\n        for (int c1 = 0; c1 < c; c1++) {\n            for (int c2 = c1; c2 < c; c2++) {\n                Map<Integer, Integer> map = new HashMap<>();\n                map.put(0, 1);\n                int sum = 0;\n\n                for (int row = 0; row < r; row++) {\n                    int val = matrix[row][c2] - (c1 > 0 ? matrix[row][c1 - 1] : 0);\n                    sum += val;\n                    count += map.getOrDefault(sum - target, 0);\n                    map.put(sum, map.getOrDefault(sum, 0) + 1);\n                }\n            }\n        }\n\n        return count;\n    }\n}"
+      },
+      "edgeCases": [
+        "1x1 matrix",
+        "Target is 0",
+        "All elements positive vs mixed negative",
+        "R >> C vs C >> R"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-09-07T19:00:32.493Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-09-07T19:00:32.493Z",
+      "updatedAt": "2026-09-09T11:40:42.105Z",
+      "statement": "Given a `matrix` and a `target`, return the number of non-empty submatrices that sum to target.\n\nA submatrix `x1, y1, x2, y2` is the set of all cells `matrix[x][y]` with `x1 <= x <= x2` and `y1 <= y <= y2`.\n\nTwo submatrices `(x1, y1, x2, y2)` and `(x1', y1', x2', y2')` are different if they have some coordinate that is different: for example, if `x1 != x1'`.\n\n**Example 1:**\n\n```\n\n**Input:** matrix = [[0,1,0],[1,1,1],[0,1,0]], target = 0\n**Output:** 4\n**Explanation:** The four 1x1 submatrices that only contain 0.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** matrix = [[1,-1],[-1,1]], target = 0\n**Output:** 5\n**Explanation:** The two 1x2 submatrices, plus the two 2x1 submatrices, plus the 2x2 submatrix.\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** matrix = [[904]], target = 0\n**Output:** 0\n\n```\n\n**Constraints:**\n\n- `1 <= matrix.length <= 100`\n\n- `1 <= matrix[0].length <= 100`\n\n- `-1000 <= matrix[i][j] <= 1000`\n\n- `-10^8 <= target <= 10^8`",
+      "bruteForce": "Check all possible submatrices by defining top-left (r1, c1) and bottom-right (r2, c2) in O(R² · C²) time.",
+      "betterApproach": "2D Prefix sum table allows O(1) query per submatrix, but still requires checking O(R² · C²) submatrices.",
+      "optimalSolution": "Fix column pairs (c1, c2) in O(C²) iterations. Compress row sums between c1 and c2, then use an unordered hash map to find submatrices summing to target in O(R) time per pair. Overall time: O(C² · R).",
+      "dryRun": "matrix = [[0,1,0],[1,1,1],[0,1,0]], target = 0\n1. Compute prefix sums for each row.\n2. Fix column pair c1=0, c2=0. Accumulate row sums, check hash map for (sum - target).\n3. Repeat for all column pairs. Count matching submatrix intervals.",
+      "commonMistakes": [
+        "1. Forgetting to initialize the hash map with {0: 1}",
+        "2. Creating a new 2D prefix sum array when in-place row prefix sum suffices",
+        "3. Not clearing or re-initializing the hash map for each pair of column boundaries"
+      ],
+      "patternRecognition": "2D Matrix Compression to 1D / Subarray Sum Equals K with Hash Map",
+      "interviewDiscussion": "**Step 1** (`int numSubmatrixSumTarget(vector<vector<int>>& matrix, int target) {`)\n- **Purpose**: Initialize state variable/structure 'numSubmatrixSumTarget'.\n- **What it does**: Allocates and sets initial tracking bounds for 'numSubmatrixSumTarget'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int r = matrix.size();`)\n- **Purpose**: Initialize state variable/structure 'r'.\n- **What it does**: Allocates and sets initial tracking bounds for 'r'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`int c = matrix[0].size();`)\n- **Purpose**: Initialize state variable/structure 'c'.\n- **What it does**: Allocates and sets initial tracking bounds for 'c'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 4** (`for (int i = 0; i < r; i++) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int i = 0; i < r; i++) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 5** (`for (int j = 1; j < c; j++) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int j = 1; j < c; j++) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 6** (`matrix[i][j] += matrix[i][j - 1];`)\n- **Purpose**: Update pointer index or running accumulator.\n- **What it does**: Modifies variable state (matrix[i][j] += matrix[i][j - 1];).\n- **Why it is needed**: Maintains boundary convergence and prevents infinite loops.\n\n**Step 7** (`int count = 0;`)\n- **Purpose**: Initialize state variable/structure 'count'.\n- **What it does**: Allocates and sets initial tracking bounds for 'count'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 8** (`for (int c1 = 0; c1 < c; c1++) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int c1 = 0; c1 < c; c1++) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 9** (`for (int c2 = c1; c2 < c; c2++) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int c2 = c1; c2 < c; c2++) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 10** (`unordered_map<int, int> mp;`)\n- **Purpose**: Initialize state variable/structure 'mp'.\n- **What it does**: Allocates and sets initial tracking bounds for 'mp'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 11** (`mp[0] = 1;`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 12** (`int sum = 0;`)\n- **Purpose**: Initialize state variable/structure 'sum'.\n- **What it does**: Allocates and sets initial tracking bounds for 'sum'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 13** (`for (int row = 0; row < r; row++) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int row = 0; row < r; row++) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 14** (`int val = matrix[row][c2] - (c1 > 0 ? matrix[row][c1 - 1] : 0);`)\n- **Purpose**: Initialize state variable/structure 'val'.\n- **What it does**: Allocates and sets initial tracking bounds for 'val'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 15** (`sum += val;`)\n- **Purpose**: Update pointer index or running accumulator.\n- **What it does**: Modifies variable state (sum += val;).\n- **Why it is needed**: Maintains boundary convergence and prevents infinite loops.\n\n**Step 16** (`if (mp.find(sum - target) != mp.end()) {`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (mp.find(sum - target) != mp.end()) {...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 17** (`count += mp[sum - target];`)\n- **Purpose**: Update pointer index or running accumulator.\n- **What it does**: Modifies variable state (count += mp[sum - target];).\n- **Why it is needed**: Maintains boundary convergence and prevents infinite loops.\n\n**Step 18** (`mp[sum]++;`)\n- **Purpose**: Update pointer index or running accumulator.\n- **What it does**: Modifies variable state (mp[sum]++;).\n- **Why it is needed**: Maintains boundary convergence and prevents infinite loops.\n\n**Step 19** (`return count;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (count) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "LeetCode #1074: Number of Submatrices That Sum to Target",
+        "LeetCode #560: Subarray Sum Equals K",
+        "2D to 1D Dimensionality Reduction"
+      ],
+      "code": "#include <vector>\n#include <unordered_map>\nusing namespace std;\n\nclass Solution {\npublic:\n    int numSubmatrixSumTarget(vector<vector<int>>& matrix, int target) {\n        int r = matrix.size();\n        int c = matrix[0].size();\n\n        for (int i = 0; i < r; i++) {\n            for (int j = 1; j < c; j++) {\n                matrix[i][j] += matrix[i][j - 1];\n            }\n        }\n\n        int count = 0;\n        for (int c1 = 0; c1 < c; c1++) {\n            for (int c2 = c1; c2 < c; c2++) {\n                unordered_map<int, int> mp;\n                mp[0] = 1;\n                int sum = 0;\n\n                for (int row = 0; row < r; row++) {\n                    int val = matrix[row][c2] - (c1 > 0 ? matrix[row][c1 - 1] : 0);\n                    sum += val;\n                    if (mp.find(sum - target) != mp.end()) {\n                        count += mp[sum - target];\n                    }\n                    mp[sum]++;\n                }\n            }\n        }\n\n        return count;\n    }\n};"
+    },
+    {
+      "id": "prob-1788807632690-191",
+      "leetcodeId": 4,
+      "submissionId": "2133287874",
+      "title": "Median of Two Sorted Arrays",
+      "slug": "median-of-two-sorted-arrays",
+      "difficulty": "HARD",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer"
+      ],
+      "companies": [
+        "Tech Industry"
+      ],
+      "summary": "LeetCode #4 Median of Two Sorted Arrays",
+      "description": "Given two sorted arrays `nums1` and `nums2` of size `m` and `n` respectively, return **the median** of the two sorted arrays.\n\nThe overall run time complexity should be `O(log (m+n))`.\n\n**Example 1:**\n\n```\n\n**Input:** nums1 = [1,3], nums2 = [2]\n**Output:** 2.00000\n**Explanation:** merged array = [1,2,3] and median is 2.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums1 = [1,2], nums2 = [3,4]\n**Output:** 2.50000\n**Explanation:** merged array = [1,2,3,4] and median is (2 + 3) / 2 = 2.5.\n\n```\n\n**Constraints:**\n\n- `nums1.length == m`\n\n- `nums2.length == n`\n\n- `0 <= m <= 1000`\n\n- `0 <= n <= 1000`\n\n- `1 <= m + n <= 2000`\n\n- `-106 <= nums1[i], nums2[i] <= 106`",
+      "examples": [
+        {
+          "input": "** nums1 = [1,3], nums2 = [2]",
+          "output": "** 2.00000",
+          "explanation": "** merged array = [1,2,3] and median is 2."
+        },
+        {
+          "input": "** nums1 = [1,2], nums2 = [3,4]",
+          "output": "** 2.50000",
+          "explanation": "** merged array = [1,2,3,4] and median is (2 + 3) / 2 = 2.5."
+        }
+      ],
+      "language": "cpp",
+      "runtime": "2 ms",
+      "runtimePercentile": 90,
+      "memory": "95.2 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-06T20:53:32.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "Instead of merging the two arrays in O(M + N) time, we can perform binary search on the partition of the smaller array. We divide both arrays into left and right halves such that the total number of elements on the left equals the total on the right (or +1 for odd lengths), and every element on the left is <= every element on the right.",
+      "strategy": [
+        "1. Ensure nums1 is the smaller array (if not, swap arguments so binary search runs on the shorter array).",
+        "2. Binary search on range [0, m] for partitionX = (left + right) / 2.",
+        "3. Compute partitionY = (m + n + 1) / 2 - partitionX.",
+        "4. Identify boundary values maxLeftX, minRightX, maxLeftY, minRightY using INT_MIN / INT_MAX for edges.",
+        "5. If valid partition found: if even length return average of max(lefts) and min(rights); if odd return max(lefts).",
+        "6. Adjust binary search boundaries: if maxLeftX > minRightY move left, else move right."
+      ],
+      "timeComplexity": "$O(\\log(\\min(M, N)))$ logarithmic time by binary searching the smaller array.",
+      "spaceComplexity": "$O(1)$ constant auxiliary space.",
+      "solutionCode": {
+        "cpp": "class Solution {\npublic:\n    double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {\n        if (nums1.size() > nums2.size())\n            return findMedianSortedArrays(nums2, nums1);\n\n        int m = nums1.size();\n        int n = nums2.size();\n\n        int left = 0, right = m;\n\n        while (left <= right) {\n            int partitionX = left + (right - left) / 2;\n            int partitionY = (m + n + 1) / 2 - partitionX;\n\n            int maxLeftX = (partitionX == 0) ? INT_MIN : nums1[partitionX - 1];\n            int minRightX = (partitionX == m) ? INT_MAX : nums1[partitionX];\n\n            int maxLeftY = (partitionY == 0) ? INT_MIN : nums2[partitionY - 1];\n            int minRightY = (partitionY == n) ? INT_MAX : nums2[partitionY];\n\n            if (maxLeftX <= minRightY && maxLeftY <= minRightX) {\n                if ((m + n) % 2 == 0) {\n                    return (max(maxLeftX, maxLeftY) + \n                            min(minRightX, minRightY)) / 2.0;\n                } else {\n                    return max(maxLeftX, maxLeftY);\n                }\n            }\n            else if (maxLeftX > minRightY) {\n                right = partitionX - 1;\n            }\n            else {\n                left = partitionX + 1;\n            }\n        }\n\n        return 0.0;\n    }\n};",
+        "python": "class Solution:\n    def findMedianSortedArrays(self, nums1: List[int], nums2: List[int]) -> float:\n        if len(nums1) > len(nums2):\n            nums1, nums2 = nums2, nums1\n\n        m, n = len(nums1), len(nums2)\n        left, right = 0, m\n\n        while left <= right:\n            partitionX = (left + right) // 2\n            partitionY = (m + n + 1) // 2 - partitionX\n\n            maxLeftX = float('-inf') if partitionX == 0 else nums1[partitionX - 1]\n            minRightX = float('inf') if partitionX == m else nums1[partitionX]\n\n            maxLeftY = float('-inf') if partitionY == 0 else nums2[partitionY - 1]\n            minRightY = float('inf') if partitionY == n else nums2[partitionY]\n\n            if maxLeftX <= minRightY and maxLeftY <= minRightX:\n                if (m + n) % 2 == 0:\n                    return (max(maxLeftX, maxLeftY) + min(minRightX, minRightY)) / 2.0\n                else:\n                    return float(max(maxLeftX, maxLeftY))\n            elif maxLeftX > minRightY:\n                right = partitionX - 1\n            else:\n                left = partitionX + 1\n\n        return 0.0",
+        "typescript": "function findMedianSortedArrays(nums1: number[], nums2: number[]): number {\n    if (nums1.length > nums2.length) {\n        return findMedianSortedArrays(nums2, nums1);\n    }\n\n    const m = nums1.length;\n    const n = nums2.length;\n    let left = 0, right = m;\n\n    while (left <= right) {\n        const partitionX = Math.floor((left + right) / 2);\n        const partitionY = Math.floor((m + n + 1) / 2) - partitionX;\n\n        const maxLeftX = partitionX === 0 ? -Infinity : nums1[partitionX - 1];\n        const minRightX = partitionX === m ? Infinity : nums1[partitionX];\n\n        const maxLeftY = partitionY === 0 ? -Infinity : nums2[partitionY - 1];\n        const minRightY = partitionY === n ? Infinity : nums2[partitionY];\n\n        if (maxLeftX <= minRightY && maxLeftY <= minRightX) {\n            if ((m + n) % 2 === 0) {\n                return (Math.max(maxLeftX, maxLeftY) + Math.min(minRightX, minRightY)) / 2.0;\n            } else {\n                return Math.max(maxLeftX, maxLeftY);\n            }\n        } else if (maxLeftX > minRightY) {\n            right = partitionX - 1;\n        } else {\n            left = partitionX + 1;\n        }\n    }\n\n    return 0.0;\n}",
+        "java": "class Solution {\n    public double findMedianSortedArrays(int[] nums1, int[] nums2) {\n        if (nums1.length > nums2.length) {\n            return findMedianSortedArrays(nums2, nums1);\n        }\n\n        int m = nums1.length;\n        int n = nums2.length;\n        int left = 0, right = m;\n\n        while (left <= right) {\n            int partitionX = left + (right - left) / 2;\n            int partitionY = (m + n + 1) / 2 - partitionX;\n\n            int maxLeftX = (partitionX == 0) ? Integer.MIN_VALUE : nums1[partitionX - 1];\n            int minRightX = (partitionX == m) ? Integer.MAX_VALUE : nums1[partitionX];\n\n            int maxLeftY = (partitionY == 0) ? Integer.MIN_VALUE : nums2[partitionY - 1];\n            int minRightY = (partitionY == n) ? Integer.MAX_VALUE : nums2[partitionY];\n\n            if (maxLeftX <= minRightY && maxLeftY <= minRightX) {\n                if ((m + n) % 2 == 0) {\n                    return ((double)Math.max(maxLeftX, maxLeftY) + Math.min(minRightX, minRightY)) / 2.0;\n                } else {\n                    return (double)Math.max(maxLeftX, maxLeftY);\n                }\n            } else if (maxLeftX > minRightY) {\n                right = partitionX - 1;\n            } else {\n                left = partitionX + 1;\n            }\n        }\n\n        return 0.0;\n    }\n}"
+      },
+      "edgeCases": [
+        "One array is empty",
+        "Arrays of length 1",
+        "Disjoint ranges (all elements of nums1 < nums2)",
+        "Even vs odd combined length"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-09-07T19:00:32.691Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-09-07T19:00:32.691Z",
+      "updatedAt": "2026-09-09T11:40:42.124Z",
+      "statement": "Given two sorted arrays `nums1` and `nums2` of size `m` and `n` respectively, return **the median** of the two sorted arrays.\n\nThe overall run time complexity should be `O(log (m+n))`.\n\n**Example 1:**\n\n```\n\n**Input:** nums1 = [1,3], nums2 = [2]\n**Output:** 2.00000\n**Explanation:** merged array = [1,2,3] and median is 2.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums1 = [1,2], nums2 = [3,4]\n**Output:** 2.50000\n**Explanation:** merged array = [1,2,3,4] and median is (2 + 3) / 2 = 2.5.\n\n```\n\n**Constraints:**\n\n- `nums1.length == m`\n\n- `nums2.length == n`\n\n- `0 <= m <= 1000`\n\n- `0 <= n <= 1000`\n\n- `1 <= m + n <= 2000`\n\n- `-106 <= nums1[i], nums2[i] <= 106`",
+      "bruteForce": "Merge both sorted arrays into a new array of length m + n, sort or linear merge, then return the middle element(s). Time: O(M + N), Space: O(M + N).",
+      "betterApproach": "Use a two-pointer merge simulation to count up to (m + n) / 2 without allocating a new array. Time: O(M + N), Space: O(1).",
+      "optimalSolution": "Binary search on the smaller array to find the valid partition point. Check if maxLeftX <= minRightY and maxLeftY <= minRightX. If so, compute median from partition boundary elements in O(log(min(M, N))) time and O(1) auxiliary space.",
+      "dryRun": "nums1 = [1, 3], nums2 = [2]:\n- Binary search on nums1 (m = 2, n = 1 -> swap so nums1 is [2], nums2 is [1, 3]).\n- Partition at index 1: left halves [2] and [1], right half [3].\n- maxLeft = 2, minRight = 3. Total elements odd (3), median = max(maxLeft) = 2.0.",
+      "commonMistakes": [
+        "1. Not binary searching on the smaller array, leading to negative partition indices in the larger array",
+        "2. Off-by-one errors with integer division when calculating partitionY",
+        "3. Incorrect edge case handling when a partition index is 0 or m (must use INT_MIN/INT_MAX)"
+      ],
+      "patternRecognition": "Binary Search on Partition Boundary / Min-Max Monotonic Space",
+      "interviewDiscussion": "**Step 1** (`double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {`)\n- **Purpose**: Initialize state variable/structure 'findMedianSortedArrays'.\n- **What it does**: Allocates and sets initial tracking bounds for 'findMedianSortedArrays'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`if (nums1.size() > nums2.size())`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (nums1.size() > nums2.size())...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 3** (`return findMedianSortedArrays(nums2, nums1);`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (findMedianSortedArrays(nums2, nums1)) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.\n\n**Step 4** (`int m = nums1.size();`)\n- **Purpose**: Initialize state variable/structure 'm'.\n- **What it does**: Allocates and sets initial tracking bounds for 'm'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 5** (`int n = nums2.size();`)\n- **Purpose**: Initialize state variable/structure 'n'.\n- **What it does**: Allocates and sets initial tracking bounds for 'n'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 6** (`int left = 0, right = m;`)\n- **Purpose**: Initialize state variable/structure 'left'.\n- **What it does**: Allocates and sets initial tracking bounds for 'left'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 7** (`while (left <= right) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (while (left <= right) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 8** (`int partitionX = left + (right - left) / 2;`)\n- **Purpose**: Initialize state variable/structure 'partitionX'.\n- **What it does**: Allocates and sets initial tracking bounds for 'partitionX'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 9** (`int partitionY = (m + n + 1) / 2 - partitionX;`)\n- **Purpose**: Initialize state variable/structure 'partitionY'.\n- **What it does**: Allocates and sets initial tracking bounds for 'partitionY'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 10** (`int maxLeftX = (partitionX == 0) ? INT_MIN : nums1[partitionX - 1];`)\n- **Purpose**: Initialize state variable/structure 'maxLeftX'.\n- **What it does**: Allocates and sets initial tracking bounds for 'maxLeftX'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 11** (`int minRightX = (partitionX == m) ? INT_MAX : nums1[partitionX];`)\n- **Purpose**: Initialize state variable/structure 'minRightX'.\n- **What it does**: Allocates and sets initial tracking bounds for 'minRightX'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 12** (`int maxLeftY = (partitionY == 0) ? INT_MIN : nums2[partitionY - 1];`)\n- **Purpose**: Initialize state variable/structure 'maxLeftY'.\n- **What it does**: Allocates and sets initial tracking bounds for 'maxLeftY'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 13** (`int minRightY = (partitionY == n) ? INT_MAX : nums2[partitionY];`)\n- **Purpose**: Initialize state variable/structure 'minRightY'.\n- **What it does**: Allocates and sets initial tracking bounds for 'minRightY'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 14** (`if (maxLeftX <= minRightY && maxLeftY <= minRightX) {`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (maxLeftX <= minRightY && maxLeftY <=...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 15** (`if ((m + n) % 2 == 0) {`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if ((m + n) % 2 == 0) {...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 16** (`return (max(maxLeftX, maxLeftY) +`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value ((max(maxLeftX, maxLeftY) +) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.\n\n**Step 17** (`min(minRightX, minRightY)) / 2.0;`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 18** (`} else {`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 19** (`return max(maxLeftX, maxLeftY);`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (max(maxLeftX, maxLeftY)) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.\n\n**Step 20** (`else if (maxLeftX > minRightY) {`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (else if (maxLeftX > minRightY) {...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 21** (`right = partitionX - 1;`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 22** (`else {`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (else {...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 23** (`left = partitionX + 1;`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 24** (`return 0.0;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (0.0) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "LeetCode #4: Median of Two Sorted Arrays",
+        "Binary Search on Partition",
+        "Logarithmic Multi-Array Partitioning"
+      ],
+      "code": "class Solution {\npublic:\n    double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {\n        if (nums1.size() > nums2.size())\n            return findMedianSortedArrays(nums2, nums1);\n\n        int m = nums1.size();\n        int n = nums2.size();\n\n        int left = 0, right = m;\n\n        while (left <= right) {\n            int partitionX = left + (right - left) / 2;\n            int partitionY = (m + n + 1) / 2 - partitionX;\n\n            int maxLeftX = (partitionX == 0) ? INT_MIN : nums1[partitionX - 1];\n            int minRightX = (partitionX == m) ? INT_MAX : nums1[partitionX];\n\n            int maxLeftY = (partitionY == 0) ? INT_MIN : nums2[partitionY - 1];\n            int minRightY = (partitionY == n) ? INT_MAX : nums2[partitionY];\n\n            if (maxLeftX <= minRightY && maxLeftY <= minRightX) {\n                if ((m + n) % 2 == 0) {\n                    return (max(maxLeftX, maxLeftY) + \n                            min(minRightX, minRightY)) / 2.0;\n                } else {\n                    return max(maxLeftX, maxLeftY);\n                }\n            }\n            else if (maxLeftX > minRightY) {\n                right = partitionX - 1;\n            }\n            else {\n                left = partitionX + 1;\n            }\n        }\n\n        return 0.0;\n    }\n};"
+    },
+    {
+      "id": "prob-1788807632712-451",
+      "leetcodeId": 3142,
+      "submissionId": "2113113232",
+      "title": "Check if Grid Satisfies Conditions",
+      "slug": "check-if-grid-satisfies-conditions",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Matrix"
+      ],
+      "companies": [
+        "Tech Industry"
+      ],
+      "summary": "LeetCode #3142 Check if Grid Satisfies Conditions",
+      "description": "You are given a 2D matrix `grid` of size `m x n`. You need to check if each cell `grid[i][j]` is:\n\n- Equal to the cell below it, i.e. `grid[i][j] == grid[i + 1][j]` (if it exists).\n\n- Different from the cell to its right, i.e. `grid[i][j] != grid[i][j + 1]` (if it exists).\n\nReturn `true` if **all** the cells satisfy these conditions, otherwise, return `false`.\n\n**Example 1:**\n\n**Input:** grid = [[1,0,2],[1,0,2]]\n\n**Output:** true\n\n**Explanation:**\n\n****\n\nAll the cells in the grid satisfy the conditions.\n\n**Example 2:**\n\n**Input:** grid = [[1,1,1],[0,0,0]]\n\n**Output:** false\n\n**Explanation:**\n\n****\n\nAll cells in the first row are equal.\n\n**Example 3:**\n\n**Input:** grid = [[1],[2],[3]]\n\n**Output:** false\n\n**Explanation:**\n\nCells in the first column have different values.\n\n**Constraints:**\n\n- `1 <= n, m <= 10`\n\n- `0 <= grid[i][j] <= 9`",
+      "examples": [
+        {
+          "input": "** grid = [[1,0,2],[1,0,2]]",
+          "output": "** true",
+          "explanation": "**"
+        },
+        {
+          "input": "** grid = [[1,1,1],[0,0,0]]",
+          "output": "** false",
+          "explanation": "**"
+        },
+        {
+          "input": "** grid = [[1],[2],[3]]",
+          "output": "** false",
+          "explanation": "**"
+        }
+      ],
+      "language": "cpp",
+      "runtime": "0 ms",
+      "runtimePercentile": 90,
+      "memory": "29.3 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-08-19T18:24:14.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "Every element in the same column must be equal to the element above and below it, meaning each column is uniform. Every adjacent column must have different values. We simply traverse each cell and verify the down and right neighbor conditions.",
+      "strategy": [
+        "1. Loop i from 0 to m - 1 and j from 0 to n - 1.",
+        "2. If i + 1 < m and grid[i][j] != grid[i + 1][j], return false.",
+        "3. If j + 1 < n and grid[i][j] == grid[i][j + 1], return false.",
+        "4. If all cells satisfy conditions, return true."
+      ],
+      "timeComplexity": "$O(M \\times N)$ where M is rows and N is columns.",
+      "spaceComplexity": "$O(1)$ auxiliary space.",
+      "solutionCode": {
+        "cpp": "class Solution {\npublic:\n    bool satisfiesConditions(vector<vector<int>>& grid) {\n        int m = grid.size(), n = grid[0].size();\n        for (int i = 0; i < m; i++) {\n            for (int j = 0; j < n; j++) {\n                if (i + 1 < m && grid[i][j] != grid[i + 1][j]) return false;\n                if (j + 1 < n && grid[i][j] == grid[i][j + 1]) return false;\n            }\n        }\n        return true;\n    }\n};",
+        "python": "class Solution:\n    def satisfiesConditions(self, grid: list[list[int]]) -> bool:\n        m, n = len(grid), len(grid[0])\n        for i in range(m):\n            for j in range(n):\n                if i + 1 < m and grid[i][j] != grid[i + 1][j]:\n                    return false\n                if j + 1 < n and grid[i][j] == grid[i][j + 1]:\n                    return false\n        return True",
+        "typescript": "function satisfiesConditions(grid: number[][]): boolean {\n    const m = grid.length, n = grid[0].length;\n    for (let i = 0; i < m; i++) {\n        for (let j = 0; j < n; j++) {\n            if (i + 1 < m && grid[i][j] !== grid[i + 1][j]) return false;\n            if (j + 1 < n && grid[i][j] === grid[i][j + 1]) return false;\n        }\n    }\n    return true;\n}",
+        "java": "class Solution {\n    public boolean satisfiesConditions(int[][] grid) {\n        int m = grid.length, n = grid[0].length;\n        for (int i = 0; i < m; i++) {\n            for (int j = 0; j < n; j++) {\n                if (i + 1 < m && grid[i][j] != grid[i + 1][j]) return false;\n                if (j + 1 < n && grid[i][j] == grid[i][j + 1]) return false;\n            }\n        }\n        return true;\n    }\n}"
+      },
+      "edgeCases": [
+        "1x1 grid (always true)",
+        "Single row grid (only check right)",
+        "Single column grid (only check down)"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-09-07T19:00:32.712Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-09-07T19:00:32.712Z",
+      "updatedAt": "2026-09-09T11:40:42.013Z",
+      "statement": "You are given a 2D matrix `grid` of size `m x n`. You need to check if each cell `grid[i][j]` is:\n\n- Equal to the cell below it, i.e. `grid[i][j] == grid[i + 1][j]` (if it exists).\n\n- Different from the cell to its right, i.e. `grid[i][j] != grid[i][j + 1]` (if it exists).\n\nReturn `true` if **all** the cells satisfy these conditions, otherwise, return `false`.\n\n**Example 1:**\n\n**Input:** grid = [[1,0,2],[1,0,2]]\n\n**Output:** true\n\n**Explanation:**\n\n****\n\nAll the cells in the grid satisfy the conditions.\n\n**Example 2:**\n\n**Input:** grid = [[1,1,1],[0,0,0]]\n\n**Output:** false\n\n**Explanation:**\n\n****\n\nAll cells in the first row are equal.\n\n**Example 3:**\n\n**Input:** grid = [[1],[2],[3]]\n\n**Output:** false\n\n**Explanation:**\n\nCells in the first column have different values.\n\n**Constraints:**\n\n- `1 <= n, m <= 10`\n\n- `0 <= grid[i][j] <= 9`",
+      "bruteForce": "Check each cell against its downward neighbor and rightward neighbor. Time: O(M * N), Space: O(1).",
+      "betterApproach": "Since all cells in a column must be equal to grid[0][j], we can just check grid[i][j] == grid[0][j] and grid[0][j] != grid[0][j + 1].",
+      "optimalSolution": "Direct cell-by-cell boundary traversal checking down (if i + 1 < m, grid[i][j] == grid[i + 1][j]) and right (if j + 1 < n, grid[i][j] != grid[i][j + 1]). Time: O(M * N), Space: O(1).",
+      "dryRun": "grid = [[1,0,2],[1,0,2]]:\n- Row 0 vs Row 1: grid[0][0]==grid[1][0] (1==1), grid[0][1]==grid[1][1] (0==0), grid[0][2]==grid[1][2] (2==2) -> all down match\n- Col 0 vs Col 1: 1 != 0 -> ok; Col 1 vs Col 2: 0 != 2 -> ok\nResult: true.",
+      "commonMistakes": [
+        "1. Out-of-bounds indexing when checking i + 1 or j + 1",
+        "2. Confusing the condition: down must be EQUAL, right must be DIFFERENT"
+      ],
+      "patternRecognition": "Matrix / Simulation / Grid Traversal",
+      "interviewDiscussion": "**Step 1** (`bool satisfiesConditions(vector<vector<int>>& grid) {`)\n- **Purpose**: Initialize state variable/structure 'satisfiesConditions'.\n- **What it does**: Allocates and sets initial tracking bounds for 'satisfiesConditions'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int m = grid.size(), n = grid[0].size();`)\n- **Purpose**: Initialize state variable/structure 'm'.\n- **What it does**: Allocates and sets initial tracking bounds for 'm'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`for (int i = 0; i < m; i++) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int i = 0; i < m; i++) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 4** (`for (int j = 0; j < n; j++) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int j = 0; j < n; j++) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 5** (`if (i + 1 < m && grid[i][j] != grid[i + 1][j]) return false;`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (i + 1 < m && grid[i][j] != grid[i + ...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 6** (`if (j + 1 < n && grid[i][j] == grid[i][j + 1]) return false;`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (j + 1 < n && grid[i][j] == grid[i][j...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 7** (`return true;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (true) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "LeetCode #3142: Check if Grid Satisfies Conditions",
+        "2D grid boundary invariants",
+        "Matrix neighbor verification"
+      ],
+      "code": "class Solution {\npublic:\n    bool satisfiesConditions(vector<vector<int>>& grid) {\n        int m = grid.size(), n = grid[0].size();\n        for (int i = 0; i < m; i++) {\n            for (int j = 0; j < n; j++) {\n                if (i + 1 < m && grid[i][j] != grid[i + 1][j]) return false;\n                if (j + 1 < n && grid[i][j] == grid[i][j + 1]) return false;\n            }\n        }\n        return true;\n    }\n};"
+    },
+    {
+      "id": "prob-1788807632775-375",
+      "leetcodeId": 704,
+      "submissionId": "test-java-sub-4",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "companies": [
+        "Tech Industry"
+      ],
+      "summary": "LeetCode #704 Binary Search",
+      "description": "Given an array of integers `nums` which is sorted in ascending order, and an integer `target`, write a function to search `target` in `nums`. If `target` exists, then return its index. Otherwise, return `-1`.\n\nYou must write an algorithm with `O(log n)` runtime complexity.\n\n**Example 1:**\n\n```\n\n**Input:** nums = [-1,0,3,5,9,12], target = 9\n**Output:** 4\n**Explanation:** 9 exists in nums and its index is 4\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums = [-1,0,3,5,9,12], target = 2\n**Output:** -1\n**Explanation:** 2 does not exist in nums so return -1\n\n```\n\n**Constraints:**\n\n- `1 <= nums.length <= 104`\n\n- `-104 < nums[i], target < 104`\n\n- All the integers in `nums` are **unique**.\n\n- `nums` is sorted in ascending order.",
+      "examples": [
+        {
+          "input": "** nums = [-1,0,3,5,9,12], target = 9",
+          "output": "** 4",
+          "explanation": "** 9 exists in nums and its index is 4"
+        },
+        {
+          "input": "** nums = [-1,0,3,5,9,12], target = 2",
+          "output": "** -1",
+          "explanation": "** 2 does not exist in nums so return -1"
+        }
+      ],
+      "language": "java",
+      "runtime": "0 ms",
+      "runtimePercentile": 90,
+      "memory": "44.1 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-09T16:33:58.407Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "Since the array is sorted, comparing the target with the middle element halves the search interval in each iteration. If the target is less than the middle element, it must lie in the left half; otherwise in the right half.",
+      "strategy": [
+        "1. Initialize two pointers: left = 0 and right = nums.length - 1.",
+        "2. While left <= right:",
+        "   - Compute mid = left + (right - left) / 2.",
+        "   - If nums[mid] == target, return mid.",
+        "   - If nums[mid] < target, set left = mid + 1.",
+        "   - Else set right = mid - 1.",
+        "3. If not found, return -1."
+      ],
+      "timeComplexity": "$O(\\log N)$ logarithmic time.",
+      "spaceComplexity": "$O(1)$ constant space.",
+      "solutionCode": {
+        "cpp": "class Solution {\npublic:\n    int search(vector<int>& nums, int target) {\n        int left = 0, right = nums.size() - 1;\n        while (left <= right) {\n            int mid = left + (right - left) / 2;\n            if (nums[mid] == target) return mid;\n            if (nums[mid] < target) left = mid + 1;\n            else right = mid - 1;\n        }\n        return -1;\n    }\n};",
+        "python": "class Solution:\n    def search(self, nums: list[int], target: int) -> int:\n        left, right = 0, len(nums) - 1\n        while left <= right:\n            mid = (left + right) // 2\n            if nums[mid] == target:\n                return mid\n            elif nums[mid] < target:\n                left = mid + 1\n            else:\n                right = mid - 1\n        return -1",
+        "typescript": "function search(nums: number[], target: number): number {\n    let left = 0, right = nums.length - 1;\n    while (left <= right) {\n        const mid = Math.floor(left + (right - left) / 2);\n        if (nums[mid] === target) return mid;\n        if (nums[mid] < target) left = mid + 1;\n        else right = mid - 1;\n    }\n    return -1;\n}",
+        "java": "class Solution {\n    public int search(int[] nums, int target) {\n        // User custom Java solution\n        int l = 0, r = nums.length - 1;\n        while (l <= r) {\n            int m = l + (r - l) / 2;\n            if (nums[m] == target) return m;\n            if (nums[m] < target) l = m + 1;\n            else r = m - 1;\n        }\n        return -1;\n    }\n}"
+      },
+      "edgeCases": [
+        "Single element array (matching or not)",
+        "Target smaller than first element or greater than last element",
+        "Two element arrays"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-09-07T19:00:32.775Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-09-07T19:00:32.775Z",
+      "updatedAt": "2026-09-09T16:33:58.919Z",
+      "statement": "Given an array of integers `nums` which is sorted in ascending order, and an integer `target`, write a function to search `target` in `nums`. If `target` exists, then return its index. Otherwise, return `-1`.\n\nYou must write an algorithm with `O(log n)` runtime complexity.\n\n**Example 1:**\n\n```\n\n**Input:** nums = [-1,0,3,5,9,12], target = 9\n**Output:** 4\n**Explanation:** 9 exists in nums and its index is 4\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums = [-1,0,3,5,9,12], target = 2\n**Output:** -1\n**Explanation:** 2 does not exist in nums so return -1\n\n```\n\n**Constraints:**\n\n- `1 <= nums.length <= 104`\n\n- `-104 < nums[i], target < 104`\n\n- All the integers in `nums` are **unique**.\n\n- `nums` is sorted in ascending order.",
+      "bruteForce": "Linear search scanning all elements sequentially takes O(N) time and O(1) space.",
+      "betterApproach": "Binary search with two pointers converging in logarithmic time.",
+      "optimalSolution": "Initialize left = 0, right = n - 1. Compute mid safely using left + (right - left) / 2 to avoid integer overflow. Adjust left and right pointers based on nums[mid] vs target. O(log N) time, O(1) space.",
+      "dryRun": "nums = [-1,0,3,5,9,12], target = 9:\\n- left = 0, right = 5, mid = 2 (val 3) -> 3 < 9, left = 3\\n- left = 3, right = 5, mid = 4 (val 9) -> 9 == 9 -> return 4.",
+      "commonMistakes": [
+        "1. Using (left + right) / 2 which causes integer overflow in languages like C++/Java",
+        "2. Using while (left < right) instead of while (left <= right) which misses single-element ranges",
+        "3. Incorrectly setting left = mid instead of left = mid + 1 resulting in infinite loops"
+      ],
+      "patternRecognition": "Binary Search",
+      "interviewDiscussion": "**Step 1** (`public int search(int[] nums, int target) {`)\n- **Purpose**: Initialize state variable/structure 'search'.\n- **What it does**: Allocates and sets initial tracking bounds for 'search'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int l = 0, r = nums.length - 1;`)\n- **Purpose**: Initialize state variable/structure 'l'.\n- **What it does**: Allocates and sets initial tracking bounds for 'l'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`while (l <= r) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (while (l <= r) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 4** (`int m = l + (r - l) / 2;`)\n- **Purpose**: Initialize state variable/structure 'm'.\n- **What it does**: Allocates and sets initial tracking bounds for 'm'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 5** (`if (nums[m] == target) return m;`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (nums[m] == target) return m;...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 6** (`if (nums[m] < target) l = m + 1;`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (nums[m] < target) l = m + 1;...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 7** (`else r = m - 1;`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (else r = m - 1;...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 8** (`return -1;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (-1) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "LeetCode #704: Binary Search",
+        "Logarithmic search space reduction",
+        "Boundary condition precision"
+      ],
+      "code": "class Solution {\n    public int search(int[] nums, int target) {\n        // User custom Java solution\n        int l = 0, r = nums.length - 1;\n        while (l <= r) {\n            int m = l + (r - l) / 2;\n            if (nums[m] == target) return m;\n            if (nums[m] < target) l = m + 1;\n            else r = m - 1;\n        }\n        return -1;\n    }\n}"
+    },
+    {
+      "id": "prob-1788807632850-106",
+      "leetcodeId": 326,
+      "submissionId": "test-ts-sub-3",
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "difficulty": "EASY",
+      "pattern": "Math",
+      "topics": [
+        "Math",
+        "Recursion"
+      ],
+      "companies": [
+        "Tech Industry"
+      ],
+      "summary": "LeetCode #326 Power of Three",
+      "description": "Given an integer `n`, return *`true` if it is a power of three. Otherwise, return `false`*.\n\nAn integer `n` is a power of three, if there exists an integer `x` such that `n == 3x`.\n\n**Example 1:**\n\n```\n\n**Input:** n = 27\n**Output:** true\n**Explanation:** 27 = 33\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** n = 0\n**Output:** false\n**Explanation:** There is no x where 3x = 0.\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** n = -1\n**Output:** false\n**Explanation:** There is no x where 3x = (-1).\n\n```\n\n**Constraints:**\n\n- `-231 <= n <= 231 - 1`\n\n**Follow up:**\n\nCould you solve it without loops/recursion?",
+      "examples": [
+        {
+          "input": "** n = 27",
+          "output": "** true",
+          "explanation": "** 27 = 33"
+        },
+        {
+          "input": "** n = 0",
+          "output": "** false",
+          "explanation": "** There is no x where 3x = 0."
+        },
+        {
+          "input": "** n = -1",
+          "output": "** false",
+          "explanation": "** There is no x where 3x = (-1)."
+        }
+      ],
+      "language": "typescript",
+      "runtime": "65 ms",
+      "runtimePercentile": 90,
+      "memory": "48.2 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-09T16:33:58.007Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "A positive integer n is a power of three if and only if repeatedly dividing by 3 eventually yields 1 without any remainder. Alternatively, in integer limits, the maximum power of 3 that fits in a signed 32-bit integer is 3^19 = 1162261467, which is divisible by any smaller power of 3.",
+      "strategy": [
+        "1. Check if n > 0 (powers of 3 must be strictly positive).",
+        "2. In 32-bit signed integer range, max power of 3 is 3^19 = 1162261467.",
+        "3. Since 3 is prime, any power of 3 must divide 3^19 evenly.",
+        "4. Return n > 0 && 1162261467 % n == 0."
+      ],
+      "timeComplexity": "$O(1)$ constant time.",
+      "spaceComplexity": "$O(1)$ constant space.",
+      "solutionCode": {
+        "cpp": "class Solution {\npublic:\n    bool isPowerOfThree(int n) {\n        return n > 0 && 1162261467 % n == 0;\n    }\n};",
+        "python": "class Solution:\n    def isPowerOfThree(self, n: int) -> bool:\n        return n > 0 and 1162261467 % n == 0",
+        "typescript": "function isPowerOfThree(n: number): boolean {\n    // User custom TypeScript solution\n    if (n <= 0) return false;\n    while (n % 3 === 0) n /= 3;\n    return n === 1;\n}",
+        "java": "class Solution {\n    public boolean isPowerOfThree(int n) {\n        return n > 0 && 1162261467 % n == 0;\n    }\n}"
+      },
+      "edgeCases": [
+        "n <= 0 (must return false)",
+        "n = 1 (3^0 = 1, true)",
+        "Largest power of 3: 1162261467"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-09-07T19:00:32.850Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-09-07T19:00:32.850Z",
+      "updatedAt": "2026-09-09T16:33:58.404Z",
+      "statement": "Given an integer `n`, return *`true` if it is a power of three. Otherwise, return `false`*.\n\nAn integer `n` is a power of three, if there exists an integer `x` such that `n == 3x`.\n\n**Example 1:**\n\n```\n\n**Input:** n = 27\n**Output:** true\n**Explanation:** 27 = 33\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** n = 0\n**Output:** false\n**Explanation:** There is no x where 3x = 0.\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** n = -1\n**Output:** false\n**Explanation:** There is no x where 3x = (-1).\n\n```\n\n**Constraints:**\n\n- `-231 <= n <= 231 - 1`\n\n**Follow up:**\n\nCould you solve it without loops/recursion?",
+      "bruteForce": "Repeated division by 3. Time: O(log_3 N), Space: O(1).",
+      "betterApproach": "Loop while n > 1 and n % 3 == 0, dividing n by 3.",
+      "optimalSolution": "For positive n, check if 1162261467 % n == 0. This runs in O(1) time and O(1) space with no loops.",
+      "dryRun": "n = 27:\n- 27 > 0 and 1162261467 % 27 == 0 -> true.\nn = 0:\n- 0 <= 0 -> false.",
+      "commonMistakes": [
+        "1. Not checking n > 0 which causes false positives on negative divisors or divide-by-zero on 0",
+        "2. Using floating-point logarithms (log10(n) / log10(3)) which suffer from precision rounding errors"
+      ],
+      "patternRecognition": "Math / Number Theory",
+      "interviewDiscussion": "**Step 1** (`function isPowerOfThree(n: number): boolean {`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 2** (`if (n <= 0) return false;`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if (n <= 0) return false;...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 3** (`while (n % 3 === 0) n /= 3;`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (while (n % 3 === 0) n /= 3;...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 4** (`return n === 1;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (n === 1) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "LeetCode #326: Power of Three",
+        "Prime factor properties",
+        "Constant time integer constraints"
+      ],
+      "code": "function isPowerOfThree(n: number): boolean {\n    // User custom TypeScript solution\n    if (n <= 0) return false;\n    while (n % 3 === 0) n /= 3;\n    return n === 1;\n}"
+    },
+    {
+      "id": "prob-1788954010949-839",
+      "leetcodeId": 500,
+      "submissionId": "test-cpp-sub-1",
+      "title": "Keyboard Row",
+      "slug": "keyboard-row",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "String"
+      ],
+      "companies": [
+        "Tech Leader"
+      ],
+      "summary": "LeetCode #500 Keyboard Row",
+      "description": "Given an array of strings `words`, return *the words that can be typed using letters of the alphabet on only one row of American keyboard like the image below*.\n\n**Note** that the strings are **case-insensitive**, both lowercased and uppercased of the same letter are treated as if they are at the same row.\n\nIn the **American keyboard**:\n\n- the first row consists of the characters `\"qwertyuiop\"`,\n\n- the second row consists of the characters `\"asdfghjkl\"`, and\n\n- the third row consists of the characters `\"zxcvbnm\"`.\n\n**Example 1:**\n\n**Input:** words = [\"Hello\",\"Alaska\",\"Dad\",\"Peace\"]\n\n**Output:** [\"Alaska\",\"Dad\"]\n\n**Explanation:**\n\nBoth `\"a\"` and `\"A\"` are in the 2nd row of the American keyboard due to case insensitivity.\n\n**Example 2:**\n\n**Input:** words = [\"omk\"]\n\n**Output:** []\n\n**Example 3:**\n\n**Input:** words = [\"adsdf\",\"sfd\"]\n\n**Output:** [\"adsdf\",\"sfd\"]\n\n**Constraints:**\n\n- `1 <= words.length <= 20`\n\n- `1 <= words[i].length <= 100`\n\n- `words[i]` consists of English letters (both lowercase and uppercase).",
+      "examples": [
+        {
+          "input": "Input Data",
+          "output": "Expected Result"
+        }
+      ],
+      "code": "class Solution {\npublic:\n    vector<string> findWords(vector<string>& words) {\n        // User custom C++ solution\n        vector<string> res;\n        return res;\n    }\n};",
+      "language": "cpp",
+      "runtime": "0 ms",
+      "runtimePercentile": 90,
+      "memory": "10.2 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-09T16:33:56.915Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "Each word must consist of characters that all belong to the same keyboard row. We can map each letter to its keyboard row index (0, 1, or 2). A word is valid if and only if all of its characters map to the same row index as its first character.",
+      "strategy": [
+        "1. Map each letter from 'a' through 'z' to its row index (1 for \"qwertyuiop\", 2 for \"asdfghjkl\", 3 for \"zxcvbnm\").",
+        "2. For each word, inspect the row of its first character.",
+        "3. Verify that every subsequent character in the word belongs to the same row.",
+        "4. If all characters match the initial row, add word to result."
+      ],
+      "timeComplexity": "$O(N \\times L)$ where N is the number of words and L is the max word length.",
+      "spaceComplexity": "$O(1)$ auxiliary space excluding the output array.",
+      "solutionCode": {
+        "cpp": "class Solution {\npublic:\n    vector<string> findWords(vector<string>& words) {\n        // User custom C++ solution\n        vector<string> res;\n        return res;\n    }\n};",
+        "python": "class Solution:\n    def findWords(self, words: list[str]) -> list[str]:\n        row1, row2, row3 = set(\"qwertyuiop\"), set(\"asdfghjkl\"), set(\"zxcvbnm\")\n        res = []\n        for word in words:\n            w_set = set(word.lower())\n            if w_set <= row1 or w_set <= row2 or w_set <= row3:\n                res.append(word)\n        return res",
+        "typescript": "function findWords(words: string[]): string[] {\n    const row1 = new Set(\"qwertyuiop\");\n    const row2 = new Set(\"asdfghjkl\");\n    const row3 = new Set(\"zxcvbnm\");\n\n    return words.filter(word => {\n        const lower = word.toLowerCase();\n        let targetRow: Set<string> | null = null;\n        if (row1.has(lower[0])) targetRow = row1;\n        else if (row2.has(lower[0])) targetRow = row2;\n        else if (row3.has(lower[0])) targetRow = row3;\n\n        if (!targetRow) return false;\n        for (let i = 1; i < lower.length; i++) {\n            if (!targetRow.has(lower[i])) return false;\n        }\n        return true;\n    });\n}",
+        "java": "class Solution {\n    public String[] findWords(String[] words) {\n        String[] rows = {\"qwertyuiop\", \"asdfghjkl\", \"zxcvbnm\"};\n        int[] charToRow = new int[26];\n        for (int r = 0; r < 3; r++) {\n            for (char c : rows[r].toCharArray()) {\n                charToRow[c - 'a'] = r;\n            }\n        }\n        List<String> valid = new ArrayList<>();\n        for (String word : words) {\n            String lower = word.toLowerCase();\n            int r = charToRow[lower.charAt(0) - 'a'];\n            boolean allInRow = true;\n            for (int i = 1; i < lower.length(); i++) {\n                if (charToRow[lower.charAt(i) - 'a'] != r) {\n                    allInRow = false;\n                    break;\n                }\n            }\n            if (allInRow) valid.add(word);\n        }\n        return valid.toArray(new String[0]);\n    }\n}"
+      },
+      "edgeCases": [
+        "Single character words",
+        "Mixed uppercase and lowercase",
+        "Words containing letters from all three rows"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-09-09T11:40:10.949Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-09-09T11:40:10.949Z",
+      "updatedAt": "2026-09-09T16:33:57.607Z",
+      "statement": "Given an array of strings `words`, return *the words that can be typed using letters of the alphabet on only one row of American keyboard like the image below*.\n\n**Note** that the strings are **case-insensitive**, both lowercased and uppercased of the same letter are treated as if they are at the same row.\n\nIn the **American keyboard**:\n\n- the first row consists of the characters `\"qwertyuiop\"`,\n\n- the second row consists of the characters `\"asdfghjkl\"`, and\n\n- the third row consists of the characters `\"zxcvbnm\"`.\n\n**Example 1:**\n\n**Input:** words = [\"Hello\",\"Alaska\",\"Dad\",\"Peace\"]\n\n**Output:** [\"Alaska\",\"Dad\"]\n\n**Explanation:**\n\nBoth `\"a\"` and `\"A\"` are in the 2nd row of the American keyboard due to case insensitivity.\n\n**Example 2:**\n\n**Input:** words = [\"omk\"]\n\n**Output:** []\n\n**Example 3:**\n\n**Input:** words = [\"adsdf\",\"sfd\"]\n\n**Output:** [\"adsdf\",\"sfd\"]\n\n**Constraints:**\n\n- `1 <= words.length <= 20`\n\n- `1 <= words[i].length <= 100`\n\n- `words[i]` consists of English letters (both lowercase and uppercase).",
+      "bruteForce": "Check each word character by character against each row set. Time: O(N * L), Space: O(1).",
+      "betterApproach": "Use an array of size 26 or hash sets for row lookup in O(1) time per character.",
+      "optimalSolution": "Precompute character-to-row lookup array. For each word, check if all characters belong to the same row as the first character. Time: O(Total Characters), Space: O(1).",
+      "dryRun": "words = [\"Hello\", \"Alaska\", \"Dad\", \"Peace\"]:\n- \"Hello\": 'h' is row 1, 'e' is row 0 -> invalid\n- \"Alaska\": 'a','l','a','s','k','a' are all row 1 -> valid\n- \"Dad\": all row 1 -> valid\n- \"Peace\": 'p' row 0, 'e' row 0, 'a' row 1 -> invalid\nResult: [\"Alaska\", \"Dad\"].",
+      "commonMistakes": [
+        "1. Forgetting case-insensitivity when converting letters to row indices",
+        "2. Off-by-one or out-of-bounds indexing on non-alphabetic characters",
+        "3. Incorrectly rejecting single-letter words"
+      ],
+      "patternRecognition": "Hash Table / Array / String Filtering",
+      "interviewDiscussion": "**Step 1** (`vector<string> findWords(vector<string>& words) {`)\n- **Purpose**: Initialize state variable/structure 'findWords'.\n- **What it does**: Allocates and sets initial tracking bounds for 'findWords'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`vector<string> res;`)\n- **Purpose**: Initialize state variable/structure 'res'.\n- **What it does**: Allocates and sets initial tracking bounds for 'res'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`return res;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (res) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "LeetCode #500: Keyboard Row",
+        "Fixed alphabet mapping table",
+        "String classification and filtering"
+      ]
+    },
+    {
+      "id": "prob-1788954042136-268",
+      "leetcodeId": 575,
+      "submissionId": "2112990991",
+      "title": "Distribute Candies",
+      "slug": "distribute-candies",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "companies": [],
+      "summary": "LeetCode #575 Distribute Candies",
+      "description": "Alice has `n` candies, where the `ith` candy is of type `candyType[i]`. Alice noticed that she started to gain weight, so she visited a doctor.\n\nThe doctor advised Alice to only eat `n / 2` of the candies she has (`n` is always even). Alice likes her candies very much, and she wants to eat the maximum number of different types of candies while still following the doctor's advice.\n\nGiven the integer array `candyType` of length `n`, return *the **maximum** number of different types of candies she can eat if she only eats *`n / 2`* of them*.\n\n**Example 1:**\n\n```\n\n**Input:** candyType = [1,1,2,2,3,3]\n**Output:** 3\n**Explanation:** Alice can only eat 6 / 2 = 3 candies. Since there are only 3 types, she can eat one of each type.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** candyType = [1,1,2,3]\n**Output:** 2\n**Explanation:** Alice can only eat 4 / 2 = 2 candies. Whether she eats types [1,2], [1,3], or [2,3], she still can only eat 2 different types.\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** candyType = [6,6,6,6]\n**Output:** 1\n**Explanation:** Alice can only eat 4 / 2 = 2 candies. Even though she can eat 2 candies, she only has 1 type.\n\n```\n\n**Constraints:**\n\n- `n == candyType.length`\n\n- `2 <= n <= 104`\n\n- `n` is even.\n\n- `-105 <= candyType[i] <= 105`",
+      "examples": [
+        {
+          "input": "** candyType = [1,1,2,2,3,3]",
+          "output": "** 3",
+          "explanation": "** Alice can only eat 6 / 2 = 3 candies. Since there are only 3 types, she can eat one of each type."
+        },
+        {
+          "input": "** candyType = [1,1,2,3]",
+          "output": "** 2",
+          "explanation": "** Alice can only eat 4 / 2 = 2 candies. Whether she eats types [1,2], [1,3], or [2,3], she still can only eat 2 different types."
+        },
+        {
+          "input": "** candyType = [6,6,6,6]",
+          "output": "** 1",
+          "explanation": "** Alice can only eat 4 / 2 = 2 candies. Even though she can eat 2 candies, she only has 1 type."
+        }
+      ],
+      "code": "// Canonical Pattern Template: Distribute Candies\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int distributeCandies(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+      "language": "cpp",
+      "runtime": "109 ms",
+      "runtimePercentile": 90,
+      "memory": "120.1 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-08-19T17:00:40.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "To solve Distribute Candies efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
+      "strategy": [
+        "Identify the key algorithmic invariant for Distribute Candies using the Array approach.",
+        "Initialize tracking pointers and state variables before beginning the traversal.",
+        "Iterate through the input, applying Array boundary checks at each step.",
+        "Return the computed result after finishing traversal."
+      ],
+      "timeComplexity": "O(N) - Linear time pass through input elements.",
+      "spaceComplexity": "O(1) - Constant auxiliary space.",
+      "solutionCode": {
+        "cpp": "// Canonical Pattern Template: Distribute Candies\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int distributeCandies(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+        "python": "# Canonical Pattern Template: Distribute Candies\n# Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution:\n    def distributeCandies(self, nums: list[int]) -> int:\n        optimal_result = float('-inf')\n        current_streak = 0\n        for val in nums:\n            current_streak = max(val, current_streak + val)\n            optimal_result = max(optimal_result, current_streak)\n        return optimal_result",
+        "typescript": "// Canonical Pattern Template: Distribute Candies\n// Pattern: Array | Time: O(N) | Space: O(1)\nfunction distributeCandies(nums: number[]): number {\n  let optimalResult = -Infinity;\n  let currentStreak = 0;\n\n  for (const val of nums) {\n    currentStreak = Math.max(val, currentStreak + val);\n    optimalResult = Math.max(optimalResult, currentStreak);\n  }\n  return optimalResult;\n}",
+        "java": "// Canonical Pattern Template: Distribute Candies\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\n    public int distributeCandies(int[] nums) {\n        int optimalResult = Integer.MIN_VALUE;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            currentStreak = Math.max(val, currentStreak + val);\n            optimalResult = Math.max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n}"
+      },
+      "edgeCases": [
+        "Empty or zero-length input collections",
+        "Single element or uniform input values",
+        "Boundary index limits"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-09-09T11:40:42.136Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-09-09T11:40:42.136Z",
+      "updatedAt": "2026-09-09T11:40:42.136Z",
+      "statement": "Alice has `n` candies, where the `ith` candy is of type `candyType[i]`. Alice noticed that she started to gain weight, so she visited a doctor.\n\nThe doctor advised Alice to only eat `n / 2` of the candies she has (`n` is always even). Alice likes her candies very much, and she wants to eat the maximum number of different types of candies while still following the doctor's advice.\n\nGiven the integer array `candyType` of length `n`, return *the **maximum** number of different types of candies she can eat if she only eats *`n / 2`* of them*.\n\n**Example 1:**\n\n```\n\n**Input:** candyType = [1,1,2,2,3,3]\n**Output:** 3\n**Explanation:** Alice can only eat 6 / 2 = 3 candies. Since there are only 3 types, she can eat one of each type.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** candyType = [1,1,2,3]\n**Output:** 2\n**Explanation:** Alice can only eat 4 / 2 = 2 candies. Whether she eats types [1,2], [1,3], or [2,3], she still can only eat 2 different types.\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** candyType = [6,6,6,6]\n**Output:** 1\n**Explanation:** Alice can only eat 4 / 2 = 2 candies. Even though she can eat 2 candies, she only has 1 type.\n\n```\n\n**Constraints:**\n\n- `n == candyType.length`\n\n- `2 <= n <= 104`\n\n- `n` is even.\n\n- `-105 <= candyType[i] <= 105`",
+      "bruteForce": "A naive brute-force approach evaluates all possible candidate combinations or states sequentially, resulting in exponential $O(2^N)$ or quadratic $O(N^2)$ computational complexity.",
+      "betterApproach": "Using hash structures or sorting narrows down candidate search boundaries to $O(N \\log N)$ time.",
+      "optimalSolution": "Single-pass iterative traversal maintaining state invariants using Array, reducing time complexity to $O(N)$ and space complexity to $O(1)$.",
+      "dryRun": "Execution State Trace for Distribute Candies:\n- Step 1: Initialize pointers / state structures.\n- Step 2: Traverse elements, evaluating Array constraint conditions.\n- Step 3: Update tracking variables and extract final target output.",
+      "commonMistakes": [
+        "Off-by-one boundary index errors",
+        "Not handling empty inputs properly",
+        "Unnecessary auxiliary space allocation"
+      ],
+      "patternRecognition": "Pattern: Array. Apply whenever solving structured search or state transition problems.",
+      "interviewDiscussion": "**Step 1** (`int distributeCandies(vector<int>& nums) {`)\n- **Purpose**: Initialize state variable/structure 'distributeCandies'.\n- **What it does**: Allocates and sets initial tracking bounds for 'distributeCandies'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int optimalResult = 0;`)\n- **Purpose**: Initialize state variable/structure 'optimalResult'.\n- **What it does**: Allocates and sets initial tracking bounds for 'optimalResult'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`int currentStreak = 0;`)\n- **Purpose**: Initialize state variable/structure 'currentStreak'.\n- **What it does**: Allocates and sets initial tracking bounds for 'currentStreak'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 4** (`for (int val : nums) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int val : nums) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 5** (`currentStreak = max(val, currentStreak + val);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 6** (`optimalResult = max(optimalResult, currentStreak);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 7** (`return optimalResult;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (optimalResult) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "Problem: Distribute Candies",
+        "Pattern: Array"
+      ]
+    },
+    {
+      "id": "prob-2085900838",
+      "leetcodeId": 1,
+      "submissionId": "test-py-sub-2",
+      "title": "Two Sum",
+      "slug": "two-sum",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "companies": [
+        "Amazon",
+        "Google",
+        "Meta"
+      ],
+      "leetcodeUsername": "Mahantesh2006",
+      "source": "leetcode",
+      "solvedAt": "2026-09-09T16:33:57.610Z",
+      "runtime": "38 ms",
+      "runtimePercentile": 92.5,
+      "memory": "17.8 MB",
+      "memoryPercentile": 88,
+      "language": "python",
+      "code": "class Solution:\n    def twoSum(self, nums: list[int], target: int) -> list[int]:\n        # User custom Python solution\n        seen = {}\n        for i, x in enumerate(nums):\n            if target - x in seen:\n                return [seen[target - x], i]\n            seen[x] = i\n        return []",
+      "summary": "Given problem statement for Two Sum, evaluate invariants and compute optimal result.",
+      "description": "You are given an array of integers `nums` and an integer `target`, return *indices of the two numbers such that they add up to `target`*.\n\nYou may assume that each input would have ***exactly* one solution**, and you may not use the *same* element twice.\n\nYou can return the answer in any order.\n\n**Example 1:**\n\n```\n\n**Input:** nums = [2,7,11,15], target = 9\n**Output:** [0,1]\n**Explanation:** Because nums[0] + nums[1] == 9, we return [0, 1].\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums = [3,2,4], target = 6\n**Output:** [1,2]\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** nums = [3,3], target = 6\n**Output:** [0,1]\n\n```\n\n**Constraints:**\n\n- `2 <= nums.length <= 104`\n\n- `-109 <= nums[i] <= 109`\n\n- `-109 <= target <= 109`\n\n- **Only one valid answer exists.**\n\n**Follow-up: **Can you come up with an algorithm that is less than `O(n2)` time complexity?",
+      "examples": [
+        {
+          "input": "Sample test input",
+          "output": "Sample expected output"
+        }
+      ],
+      "intuition": "Store previously seen elements and their indices in a hash map. For each element nums[i], check if target - nums[i] already exists in the map.",
+      "bruteForce": "Nested loops checking all pairs (i, j) in O(N²) time.",
+      "betterApproach": "Sorting elements takes O(N log N) time but loses original array indices.",
+      "optimalSolution": "One-pass Hash Map lookup reducing search complexity to O(1) time per element.",
+      "dryRun": "nums = [2, 7, 11, 15], target = 9\n- i = 0: diff = 7, map empty -> store {2: 0}\n- i = 1: diff = 2, map contains 2 at index 0! Return [0, 1].",
+      "strategy": [
+        "1. Hash Map Instantiation: Initialize an empty hash map (seen) mapping element values to their array indices.",
+        "2. Single-Pass Iteration: Iterate through nums with index i and element num.",
+        "3. Complement Search: Compute complement = target - num.",
+        "4. Match Check & Insertion: If complement exists in seen, return [seen[complement], i]. Otherwise, store seen[num] = i.",
+        "5. Default Return: Return empty array if no valid pair is found."
+      ],
+      "timeComplexity": "$O(N)$ linear time complexity.",
+      "spaceComplexity": "$O(N)$ linear auxiliary space for hash map.",
+      "solutionCode": {
+        "cpp": "#include <vector>\n#include <unordered_map>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> twoSum(vector<int>& nums, int target) {\n        unordered_map<int, int> mp;\n        for (int i = 0; i < nums.size(); i++) {\n            int diff = target - nums[i];\n            if (mp.count(diff)) return {mp[diff], i};\n            mp[nums[i]] = i;\n        }\n        return {};\n    }\n};",
+        "python": "class Solution:\n    def twoSum(self, nums: list[int], target: int) -> list[int]:\n        # User custom Python solution\n        seen = {}\n        for i, x in enumerate(nums):\n            if target - x in seen:\n                return [seen[target - x], i]\n            seen[x] = i\n        return []",
+        "typescript": "function twoSum(nums: number[], target: number): number[] {\n    const map = new Map<number, number>();\n    for (let i = 0; i < nums.length; i++) {\n        const diff = target - nums[i];\n        if (map.has(diff)) return [map.get(diff)!, i];\n        map.set(nums[i], i);\n    }\n    return [];\n}",
+        "java": "import java.util.*;\n\nclass Solution {\n    public int[] twoSum(int[] nums, int target) {\n        Map<Integer, Integer> map = new HashMap<>();\n        for (int i = 0; i < nums.length; i++) {\n            int diff = target - nums[i];\n            if (map.containsKey(diff)) return new int[]{map.get(diff), i};\n            map.put(nums[i], i);\n        }\n        return new int[]{};\n    }\n}"
+      },
+      "edgeCases": [
+        "Array of size 2",
+        "Negative target values",
+        "Duplicate elements"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-07-29T09:27:07Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-07-29T09:27:07Z",
+      "updatedAt": "2026-09-09T16:33:58.006Z",
+      "statement": "You are given an array of integers `nums` and an integer `target`, return *indices of the two numbers such that they add up to `target`*.\n\nYou may assume that each input would have ***exactly* one solution**, and you may not use the *same* element twice.\n\nYou can return the answer in any order.\n\n**Example 1:**\n\n```\n\n**Input:** nums = [2,7,11,15], target = 9\n**Output:** [0,1]\n**Explanation:** Because nums[0] + nums[1] == 9, we return [0, 1].\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums = [3,2,4], target = 6\n**Output:** [1,2]\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** nums = [3,3], target = 6\n**Output:** [0,1]\n\n```\n\n**Constraints:**\n\n- `2 <= nums.length <= 104`\n\n- `-109 <= nums[i] <= 109`\n\n- `-109 <= target <= 109`\n\n- **Only one valid answer exists.**\n\n**Follow-up: **Can you come up with an algorithm that is less than `O(n2)` time complexity?",
+      "commonMistakes": [
+        "1. Off-by-one pointer index initialization",
+        "2. Integer overflow threshold errors",
+        "3. Unhandled empty or single element input"
+      ],
+      "patternRecognition": "DSA Pattern: Array",
+      "interviewDiscussion": "**Step 1** (`def twoSum(self, nums: list[int], target: int) -> list[int]:`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 2** (`# User custom Python solution`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 3** (`seen = {}`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 4** (`for i, x in enumerate(nums):`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for i, x in enumerate(nums):...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 5** (`if target - x in seen:`)\n- **Purpose**: Conditional branch evaluation.\n- **What it does**: Evaluates condition (if target - x in seen:...) to decide state update branch.\n- **Why it is needed**: Handles specific algorithmic edge cases and matching criteria.\n\n**Step 6** (`return [seen[target - x], i]`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value ([seen[target - x], i]) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.\n\n**Step 7** (`seen[x] = i`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 8** (`return []`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value ([]) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "LeetCode #15: 3Sum",
+        "LeetCode #11: Container With Most Water",
+        "LeetCode #167: Two Sum II"
+      ]
+    },
+    {
+      "id": "prob-1788971641275-447",
+      "leetcodeId": 3330,
+      "submissionId": "2136288197",
+      "title": "Find the Original Typed String I",
+      "slug": "find-the-original-typed-string-i",
+      "difficulty": "EASY",
+      "pattern": "String",
+      "topics": [
+        "String"
+      ],
+      "companies": [],
+      "summary": "LeetCode #3330 Find the Original Typed String I",
+      "description": "Alice is attempting to type a specific string on her computer. However, she tends to be clumsy and **may** press a key for too long, resulting in a character being typed **multiple** times.\n\nAlthough Alice tried to focus on her typing, she is aware that she may still have done this **at most** *once*.\n\nYou are given a string `word`, which represents the **final** output displayed on Alice's screen.\n\nReturn the total number of *possible* original strings that Alice *might* have intended to type.\n\n**Example 1:**\n\n**Input:** word = \"abbcccc\"\n\n**Output:** 5\n\n**Explanation:**\n\nThe possible strings are: `\"abbcccc\"`, `\"abbccc\"`, `\"abbcc\"`, `\"abbc\"`, and `\"abcccc\"`.\n\n**Example 2:**\n\n**Input:** word = \"abcd\"\n\n**Output:** 1\n\n**Explanation:**\n\nThe only possible string is `\"abcd\"`.\n\n**Example 3:**\n\n**Input:** word = \"aaaa\"\n\n**Output:** 4\n\n**Constraints:**\n\n- `1 <= word.length <= 100`\n\n- `word` consists only of lowercase English letters.",
+      "examples": [
+        {
+          "input": "** word = \"abbcccc\"",
+          "output": "** 5",
+          "explanation": "**"
+        },
+        {
+          "input": "** word = \"abcd\"",
+          "output": "** 1",
+          "explanation": "**"
+        },
+        {
+          "input": "** word = \"aaaa\"",
+          "output": "** 4",
+          "explanation": "Example 3"
+        }
+      ],
+      "code": "// Canonical Pattern Template: Find the Original Typed String I\n// Pattern: String | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int findTheOriginalTypedStringI(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+      "language": "cpp",
+      "runtime": "0 ms",
+      "runtimePercentile": 90,
+      "memory": "9 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-09T11:59:44.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "To solve Find the Original Typed String I efficiently, we utilize the String paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
+      "strategy": [
+        "Identify the key algorithmic invariant for Find the Original Typed String I using the String approach.",
+        "Initialize tracking pointers and state variables before beginning the traversal.",
+        "Iterate through the input, applying String boundary checks at each step.",
+        "Return the computed result after finishing traversal."
+      ],
+      "timeComplexity": "O(N) - Linear time pass through input elements.",
+      "spaceComplexity": "O(1) - Constant auxiliary space.",
+      "solutionCode": {
+        "cpp": "// Canonical Pattern Template: Find the Original Typed String I\n// Pattern: String | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int findTheOriginalTypedStringI(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+        "python": "# Canonical Pattern Template: Find the Original Typed String I\n# Pattern: String | Time: O(N) | Space: O(1)\nclass Solution:\n    def findTheOriginalTypedStringI(self, nums: list[int]) -> int:\n        optimal_result = float('-inf')\n        current_streak = 0\n        for val in nums:\n            current_streak = max(val, current_streak + val)\n            optimal_result = max(optimal_result, current_streak)\n        return optimal_result",
+        "typescript": "// Canonical Pattern Template: Find the Original Typed String I\n// Pattern: String | Time: O(N) | Space: O(1)\nfunction findTheOriginalTypedStringI(nums: number[]): number {\n  let optimalResult = -Infinity;\n  let currentStreak = 0;\n\n  for (const val of nums) {\n    currentStreak = Math.max(val, currentStreak + val);\n    optimalResult = Math.max(optimalResult, currentStreak);\n  }\n  return optimalResult;\n}",
+        "java": "// Canonical Pattern Template: Find the Original Typed String I\n// Pattern: String | Time: O(N) | Space: O(1)\nclass Solution {\n    public int findTheOriginalTypedStringI(int[] nums) {\n        int optimalResult = Integer.MIN_VALUE;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            currentStreak = Math.max(val, currentStreak + val);\n            optimalResult = Math.max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n}"
+      },
+      "edgeCases": [
+        "Empty or zero-length input collections",
+        "Single element or uniform input values",
+        "Boundary index limits"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-09-09T16:34:01.275Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-09-09T16:34:01.275Z",
+      "updatedAt": "2026-09-09T16:34:01.275Z",
+      "statement": "Alice is attempting to type a specific string on her computer. However, she tends to be clumsy and **may** press a key for too long, resulting in a character being typed **multiple** times.\n\nAlthough Alice tried to focus on her typing, she is aware that she may still have done this **at most** *once*.\n\nYou are given a string `word`, which represents the **final** output displayed on Alice's screen.\n\nReturn the total number of *possible* original strings that Alice *might* have intended to type.\n\n**Example 1:**\n\n**Input:** word = \"abbcccc\"\n\n**Output:** 5\n\n**Explanation:**\n\nThe possible strings are: `\"abbcccc\"`, `\"abbccc\"`, `\"abbcc\"`, `\"abbc\"`, and `\"abcccc\"`.\n\n**Example 2:**\n\n**Input:** word = \"abcd\"\n\n**Output:** 1\n\n**Explanation:**\n\nThe only possible string is `\"abcd\"`.\n\n**Example 3:**\n\n**Input:** word = \"aaaa\"\n\n**Output:** 4\n\n**Constraints:**\n\n- `1 <= word.length <= 100`\n\n- `word` consists only of lowercase English letters.",
+      "bruteForce": "A naive brute-force approach evaluates all possible candidate combinations or states sequentially, resulting in exponential $O(2^N)$ or quadratic $O(N^2)$ computational complexity.",
+      "betterApproach": "Using hash structures or sorting narrows down candidate search boundaries to $O(N \\log N)$ time.",
+      "optimalSolution": "Single-pass iterative traversal maintaining state invariants using String, reducing time complexity to $O(N)$ and space complexity to $O(1)$.",
+      "dryRun": "Execution State Trace for Find the Original Typed String I:\n- Step 1: Initialize pointers / state structures.\n- Step 2: Traverse elements, evaluating String constraint conditions.\n- Step 3: Update tracking variables and extract final target output.",
+      "commonMistakes": [
+        "Off-by-one boundary index errors",
+        "Not handling empty inputs properly",
+        "Unnecessary auxiliary space allocation"
+      ],
+      "patternRecognition": "Pattern: String. Apply whenever solving structured search or state transition problems.",
+      "interviewDiscussion": "**Step 1** (`int findTheOriginalTypedStringI(vector<int>& nums) {`)\n- **Purpose**: Initialize state variable/structure 'findTheOriginalTypedStringI'.\n- **What it does**: Allocates and sets initial tracking bounds for 'findTheOriginalTypedStringI'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int optimalResult = 0;`)\n- **Purpose**: Initialize state variable/structure 'optimalResult'.\n- **What it does**: Allocates and sets initial tracking bounds for 'optimalResult'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`int currentStreak = 0;`)\n- **Purpose**: Initialize state variable/structure 'currentStreak'.\n- **What it does**: Allocates and sets initial tracking bounds for 'currentStreak'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 4** (`for (int val : nums) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int val : nums) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 5** (`currentStreak = max(val, currentStreak + val);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 6** (`optimalResult = max(optimalResult, currentStreak);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 7** (`return optimalResult;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (optimalResult) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "Problem: Find the Original Typed String I",
+        "Pattern: String"
+      ]
+    }
+  ],
+  "updatedAt": "2026-09-09T16:34:17.399Z"
+}

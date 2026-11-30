@@ -1,0 +1,352 @@
+[
+  {
+    "topic": "Sliding Window",
+    "id": 20216,
+    "title": "Sliding Window",
+    "slug": "sliding-window",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/window-sliding-technique/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20217,
+    "title": "Max Sum Subarray of size K",
+    "slug": "max-sum-subarray-of-size-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-maximum-minimum-sum-subarray-size-k/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20218,
+    "title": "Max XOR of K size",
+    "slug": "max-xor-of-k-size",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-maximum-xor-of-k-elements-in-an-array/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20219,
+    "title": "Distinct In Every Window",
+    "slug": "distinct-in-every-window",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-distinct-elements-in-every-window-of-size-k/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20220,
+    "title": "MEX Of Subarrays",
+    "slug": "mex-of-subarrays",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-mex-from-all-subarrays-of-length-k/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20221,
+    "title": "Min Swaps to group all 1's",
+    "slug": "min-swaps-to-group-all-1-s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-swaps-required-group-1s-together/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20222,
+    "title": "First negative in every window",
+    "slug": "first-negative-in-every-window",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/first-negative-integer-every-window-size-k/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20223,
+    "title": "Chocolate Distribution",
+    "slug": "chocolate-distribution",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/chocolate-distribution-problem/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20224,
+    "title": "Maximize Ones",
+    "slug": "maximize-ones",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-zeroes-to-be-flipped-so-that-number-of-consecutive-1s-is-maximized/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20225,
+    "title": "Equal substring with cost less than K",
+    "slug": "equal-substring-with-cost-less-than-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-equal-substring-with-cost-less-than-k/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20227,
+    "title": "Subarray with given sum",
+    "slug": "subarray-with-given-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-subarray-with-given-sum/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20230,
+    "title": "Minimum Window Substring",
+    "slug": "minimum-window-substring",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-smallest-window-in-a-string-containing-all-characters-of-another-string/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20231,
+    "title": "Smallest containing 0, 1 and 2",
+    "slug": "smallest-containing-0-1-and-2",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/smallest-window-containing-0-1-and-2/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20232,
+    "title": "Subarrays with k odds",
+    "slug": "subarrays-with-k-odds",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-subarrays-m-odd-numbers/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20233,
+    "title": "Subarrays Less Than K",
+    "slug": "subarrays-less-than-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-subarrays-product-less-k/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20234,
+    "title": "Substrings with all vowels",
+    "slug": "substrings-with-all-vowels",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-substrings-that-contain-all-vowels-set-2/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20235,
+    "title": "Number of Subarrays having sum less than K",
+    "slug": "number-of-subarrays-having-sum-less-than-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-subarrays-sum-less-k/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20236,
+    "title": "Count Subarrays with K Equal Value Pairs",
+    "slug": "count-subarrays-with-k-equal-value-pairs",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-subarrays-with-k-equal-value-pairs/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20237,
+    "title": "Longest substring with distinct",
+    "slug": "longest-substring-with-distinct",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/length-of-the-longest-substring-without-repeating-characters/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20238,
+    "title": "Substring character replacement",
+    "slug": "substring-character-replacement",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-length-substring-having-all-same-characters-after-k-changes/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20239,
+    "title": "Longest Substring with K Uniques",
+    "slug": "longest-substring-with-k-uniques",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-longest-substring-with-k-unique-characters-in-a-given-string/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20240,
+    "title": "Substrings with k distinct",
+    "slug": "substrings-with-k-distinct",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-of-substrings-with-exactly-k-distinct-characters/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20241,
+    "title": "Smallest with all characters",
+    "slug": "smallest-with-all-characters",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-smallest-window-in-a-string-containing-all-characters-of-another-string/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20242,
+    "title": "Smallest distinct",
+    "slug": "smallest-distinct",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/smallest-window-contains-characters-string/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20243,
+    "title": "Count Anagrams",
+    "slug": "count-anagrams",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-occurrences-of-anagrams/"
+  },
+  {
+    "topic": "Sliding Window",
+    "id": 20244,
+    "title": "Full Distinct Subarrays",
+    "slug": "full-distinct-subarrays",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-of-subarrays-having-exactly-k-distinct-elements/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20245,
+    "title": "Prefix Sum",
+    "slug": "prefix-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/understanding-prefix-sums/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20246,
+    "title": "Prefix Sum Array",
+    "slug": "prefix-sum-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/prefix-sum-array-implementation-applications-competitive-programming/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20247,
+    "title": "Prefix Sum on 2D",
+    "slug": "prefix-sum-on-2d",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/prefix-sum-2d-array/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20248,
+    "title": "Range Queries",
+    "slug": "range-queries",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/range-sum-queries-without-updates/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20249,
+    "title": "Equilibrium Index",
+    "slug": "equilibrium-index",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/equilibrium-index-of-an-array/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20250,
+    "title": "Mean of range",
+    "slug": "mean-of-range",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/mean-range-array/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20251,
+    "title": "Split array",
+    "slug": "split-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/split-array-two-equal-sum-subarrays/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20252,
+    "title": "Largest Submatrix",
+    "slug": "largest-submatrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-rectangular-sub-matrix-whose-sum-0/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20253,
+    "title": "Max sum rectangle",
+    "slug": "max-sum-rectangle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-sum-rectangle-in-a-2d-matrix/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20255,
+    "title": "Original Array",
+    "slug": "original-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-original-array-from-given-prefix-sum-array/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20256,
+    "title": "Longest Span",
+    "slug": "longest-span",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-span-sum-two-binary-arrays/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20257,
+    "title": "Diff Array",
+    "slug": "diff-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/difference-array-range-update-query-o1/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20258,
+    "title": "2D Diff",
+    "slug": "2d-diff",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/two-dimensional-difference-array/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20259,
+    "title": "Max occurring in ranges",
+    "slug": "max-occurring-in-ranges",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-occurred-integer-n-ranges/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20260,
+    "title": "Compute before Matrix",
+    "slug": "compute-before-matrix",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/compute-before-matrix/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20261,
+    "title": "Point Counts from Intervals",
+    "slug": "point-counts-from-intervals",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/computing-point-counts-from-a-set-of-intervals/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20262,
+    "title": "Subarray with 0 sum",
+    "slug": "subarray-with-0-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-if-there-is-a-subarray-with-0-sum/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20263,
+    "title": "Largest with 0 sum",
+    "slug": "largest-with-0-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-largest-subarray-with-0-sum/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20264,
+    "title": "Largest with Equal 0s and 1s",
+    "slug": "largest-with-equal-0s-and-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-subarray-with-equal-number-of-0s-and-1s/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20265,
+    "title": "Largest with sum divisible by k",
+    "slug": "largest-with-sum-divisible-by-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-subarray-sum-divisible-k/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20266,
+    "title": "Longest with Sum K",
+    "slug": "longest-with-sum-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-sub-array-sum-k/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20267,
+    "title": "Count with Sum Divisible By K",
+    "slug": "count-with-sum-divisible-by-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-sub-arrays-sum-divisible-k/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20268,
+    "title": "Count having Sum K",
+    "slug": "count-having-sum-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-subarrays-sum-exactly-equal-k/"
+  },
+  {
+    "topic": "Prefix Sum",
+    "id": 20269,
+    "title": "Count with given XOR",
+    "slug": "count-with-given-xor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-number-subarrays-given-xor/"
+  }
+]

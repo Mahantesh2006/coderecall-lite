@@ -1,0 +1,324 @@
+[
+  {
+    "topic": "Bit Manipulation",
+    "id": 20154,
+    "title": "Bitwise",
+    "slug": "bitwise",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-bitwise-algorithms-data-structures-and-algorithms-tutorial/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20155,
+    "title": "Swap without Third",
+    "slug": "swap-without-third",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/swap-two-numbers/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20156,
+    "title": "Kth Set Bit",
+    "slug": "kth-set-bit",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-whether-k-th-bit-set-not/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20157,
+    "title": "Only set bit",
+    "slug": "only-set-bit",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-position-of-the-only-set-bit/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20160,
+    "title": "Power of 4",
+    "slug": "power-of-4",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-whether-a-given-number-is-a-power-of-4-or-not/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20161,
+    "title": "Binary is palindrome",
+    "slug": "binary-is-palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-binary-representation-number-palindrome/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20162,
+    "title": "Rotate Bits",
+    "slug": "rotate-bits",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/rotate-bits-of-an-integer/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20163,
+    "title": "Swap Odd Even",
+    "slug": "swap-odd-even",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/swap-all-odd-and-even-bits/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20164,
+    "title": "Count Set",
+    "slug": "count-set",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-set-bits-in-an-integer/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20165,
+    "title": "Count Total Set",
+    "slug": "count-total-set",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-total-set-bits-in-all-numbers-from-1-to-n/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20166,
+    "title": "Iterative Power",
+    "slug": "iterative-power",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-an-iterative-olog-y-function-for-powx-y/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20167,
+    "title": "Max Consecutive 1s",
+    "slug": "max-consecutive-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-consecutive-ones-or-zeros-in-a-binary-array/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20168,
+    "title": "Missing",
+    "slug": "missing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-missing-number/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20169,
+    "title": "One Odd",
+    "slug": "one-odd",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-number-occurring-odd-number-of-times/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20170,
+    "title": "Two Odds",
+    "slug": "two-odds",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-two-numbers-with-odd-occurences-in-an-unsorted-array/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20171,
+    "title": "Palindrome Permutation",
+    "slug": "palindrome-permutation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-characters-given-string-can-rearranged-form-palindrome/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20172,
+    "title": "Missing & Repeating",
+    "slug": "missing-repeating",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-a-repeating-and-a-missing-number/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20173,
+    "title": "Unique Numbers II",
+    "slug": "unique-numbers-ii",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-two-non-repeating-elements-in-an-array-of-repeating-elements/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20174,
+    "title": "n-bit Gray Codes",
+    "slug": "n-bit-gray-codes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/generate-n-bit-gray-codes/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20175,
+    "title": "Hamming Distance",
+    "slug": "hamming-distance",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/total-hamming-distance/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20176,
+    "title": "Sum of Pair XORs",
+    "slug": "sum-of-pair-xors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-xor-pairs-array/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20177,
+    "title": "Sum of Subset XORs",
+    "slug": "sum-of-subset-xors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-xor-possible-subsets/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20178,
+    "title": "Subarray XORs",
+    "slug": "subarray-xors",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/xor-subarray-xors/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20179,
+    "title": "Is Valid Suduko",
+    "slug": "is-valid-suduko",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-given-sudoku-board-configuration-is-valid-or-not/"
+  },
+  {
+    "topic": "Bit Manipulation",
+    "id": 20181,
+    "title": "Subsequences",
+    "slug": "subsequences",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-subsequences-string/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20182,
+    "title": "Hashing",
+    "slug": "hashing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-hashing-2/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20183,
+    "title": "Linear Probing",
+    "slug": "linear-probing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implementing-hash-table-open-addressing-linear-probing-cpp/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20184,
+    "title": "Separate Chaining",
+    "slug": "separate-chaining",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/c-program-hashing-chaining/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20185,
+    "title": "Quadratic Probing",
+    "slug": "quadratic-probing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/quadratic-probing-in-hashing/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20186,
+    "title": "Distinct in Array",
+    "slug": "distinct-in-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-distinct-elements-given-integer-array/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20187,
+    "title": "Is Subset",
+    "slug": "is-subset",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-whether-an-array-is-subset-of-another-array-set-1/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20188,
+    "title": "Union",
+    "slug": "union",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/union-of-two-arrays/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20189,
+    "title": "Intersection",
+    "slug": "intersection",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/intersection-of-two-arrays/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20190,
+    "title": "2 Sum",
+    "slug": "2-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-pair-with-given-sum-exists-in-array/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20191,
+    "title": "Fizz Buzz",
+    "slug": "fizz-buzz",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/fizz-buzz-implementation/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20192,
+    "title": "Pair Sums Divisible by k",
+    "slug": "pair-sums-divisible-by-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-an-array-can-be-divided-into-pairs-whose-sum-is-divisible-by-k/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20195,
+    "title": "Count Frequencies",
+    "slug": "count-frequencies",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/counting-frequencies-of-array-elements/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20196,
+    "title": "Most Frequent",
+    "slug": "most-frequent",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/frequent-element-array/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20197,
+    "title": "Max Subsets",
+    "slug": "max-subsets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-subsets-distinct-elements/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20198,
+    "title": "Anagrams",
+    "slug": "anagrams",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-whether-two-strings-are-anagram-of-each-other/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20199,
+    "title": "Longest Consecutive Subsequence",
+    "slug": "longest-consecutive-subsequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-consecutive-subsequence/"
+  },
+  {
+    "topic": "Hashing",
+    "id": 20200,
+    "title": "Consecutive Subsequence",
+    "slug": "consecutive-subsequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/count-minimum-number-subsets-subsequences-consecutive-numbers/"
+  },
+  {
+    "topic": "Number Theory",
+    "id": 20521,
+    "title": "nCr",
+    "slug": "ncr",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-calculate-value-ncr/"
+  },
+  {
+    "topic": "Number Theory",
+    "id": 20522,
+    "title": "Euler's Totient",
+    "slug": "euler-s-totient",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/eulers-totient-function/"
+  },
+  {
+    "topic": "Number Theory",
+    "id": 20525,
+    "title": "Modular Exponentiation",
+    "slug": "modular-exponentiation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/modular-exponentiation-power-in-modular-arithmetic/"
+  },
+  {
+    "topic": "Number Theory",
+    "id": 20526,
+    "title": "Segmented Sieve",
+    "slug": "segmented-sieve",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/segmented-sieve/"
+  }
+]

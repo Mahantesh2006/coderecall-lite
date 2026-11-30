@@ -1,0 +1,398 @@
+[
+  {
+    "id": 20270,
+    "topic": "Backtracking",
+    "subcategory": "Theory",
+    "title": "Backtracking",
+    "slug": "backtracking",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-backtracking-2/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20274,
+    "topic": "Backtracking",
+    "subcategory": "Hard",
+    "title": "N Queen Problem",
+    "slug": "n-queen-problem",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/n-queen-problem-backtracking-3/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20277,
+    "topic": "Backtracking",
+    "subcategory": "Hard",
+    "title": "Knight's Tour",
+    "slug": "knight-s-tour",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/the-knights-tour-problem/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20278,
+    "topic": "Backtracking",
+    "subcategory": "Hard",
+    "title": "Palindromic Partitions",
+    "slug": "palindromic-partitions",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/given-a-string-print-all-possible-palindromic-partition/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20279,
+    "topic": "Backtracking",
+    "subcategory": "Hard",
+    "title": "M-Coloring",
+    "slug": "m-coloring",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/m-coloring-problem/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20422,
+    "topic": "Graph",
+    "subcategory": "Theory",
+    "title": "Graph Representation",
+    "slug": "graph-representation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/graph-and-its-representations/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20423,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "BFS",
+    "slug": "bfs",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/breadth-first-search-or-bfs-for-a-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20424,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "DFSl",
+    "slug": "dfsl",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/depth-first-search-or-dfs-for-a-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20426,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "Islands",
+    "slug": "islands",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-number-of-islands-using-dfs/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20427,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "Connected Components in an Undirected Graph",
+    "slug": "connected-components-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/connected-components-in-an-undirected-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20428,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "Cycle in an Undirected graph",
+    "slug": "cycle-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-undirected-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20429,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "Cycle in a Directed",
+    "slug": "cycle-in-a-directed",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-in-a-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20430,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "Bipartite",
+    "slug": "bipartite",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/bipartite-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20432,
+    "topic": "Graph",
+    "subcategory": "BFS/DFS Traversal",
+    "title": "Remove Invalid Parentheses",
+    "slug": "remove-invalid-parentheses",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-invalid-parentheses/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20433,
+    "topic": "Graph",
+    "subcategory": "Topological Sorting",
+    "title": "Topological Sorting",
+    "slug": "topological-sorting",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/topological-sorting/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20434,
+    "topic": "Graph",
+    "subcategory": "Topological Sorting",
+    "title": "Course Schedule I",
+    "slug": "course-schedule-i",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20437,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Dijkstra",
+    "slug": "dijkstra",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/dijkstras-shortest-path-algorithm-greedy-algo-7/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20438,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Floyd Warshall",
+    "slug": "floyd-warshall",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/floyd-warshall-algorithm-dp-16/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20439,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Bellman\u2013Ford",
+    "slug": "bellman-ford",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/bellman-ford-algorithm-dp-23/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20440,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Minimizing Infection Time in a Directed Graph",
+    "slug": "minimizing-infection-time-in-a-directed-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimizing-infection-time-in-a-directed-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20441,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Shortest path with one curved edge in an undirected Graph",
+    "slug": "shortest-path-with-one-curved-edge-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/shortest-path-with-one-curved-edge-in-an-undirected-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20442,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Minimum Cost Path",
+    "slug": "minimum-cost-path",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-path-left-right-bottom-moves-allowed/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20443,
+    "topic": "Graph",
+    "subcategory": "Shortest Path",
+    "title": "Shortest cycle in an undirected graph",
+    "slug": "shortest-cycle-in-an-undirected-graph",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/shortest-cycle-in-an-undirected-unweighted-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20444,
+    "topic": "Graph",
+    "subcategory": "Multi-Source BFS",
+    "title": "Distance of nearest 1",
+    "slug": "distance-of-nearest-1",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/distance-nearest-cell-1-binary-matrix/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20445,
+    "topic": "Graph",
+    "subcategory": "Multi-Source BFS",
+    "title": "Unlock the Lock",
+    "slug": "unlock-the-lock",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/unlock-the-lock/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20447,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Prim",
+    "slug": "prim",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/prims-minimum-spanning-tree-mst-greedy-algo-5/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20449,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Kruskal",
+    "slug": "kruskal",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kruskals-minimum-spanning-tree-algorithm-greedy-algo-2/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20450,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Detect Cycle using DSU",
+    "slug": "detect-cycle-using-dsu",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-cycle-in-graph-using-dsu/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20451,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Total Spanning Trees",
+    "slug": "total-spanning-trees",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/total-number-spanning-trees-graph/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20452,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Job Sequencing",
+    "slug": "job-sequencing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/job-sequencing-problem-using-disjoint-set/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20453,
+    "topic": "Graph",
+    "subcategory": "MST/DSU",
+    "title": "Number of connected components",
+    "slug": "number-of-connected-components",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-of-connected-components-of-a-graph-using-disjoint-set-union/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20454,
+    "topic": "Greedy",
+    "subcategory": "Theory",
+    "title": "Greedy",
+    "slug": "greedy",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-greedy-algorithm-data-structures-and-algorithm-tutorials/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20457,
+    "topic": "Greedy",
+    "subcategory": "Easy",
+    "title": "Min and Max Costs to buy all",
+    "slug": "min-and-max-costs-to-buy-all",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-maximum-amount-buy-n-candies/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20458,
+    "topic": "Greedy",
+    "subcategory": "Easy",
+    "title": "Smallest Subset Greater Sum",
+    "slug": "smallest-subset-greater-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/smallest-subset-sum-greater-elements/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20459,
+    "topic": "Greedy",
+    "subcategory": "Easy",
+    "title": "Min Notes with Given Sum",
+    "slug": "min-notes-with-given-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-number-currency-notes-sum-upto-given-amount/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20460,
+    "topic": "Greedy",
+    "subcategory": "Medium",
+    "title": "Activity Selection",
+    "slug": "activity-selection",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/activity-selection-problem-greedy-algo-1/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20461,
+    "topic": "Greedy",
+    "subcategory": "Medium",
+    "title": "Huffman Coding",
+    "slug": "huffman-coding",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/huffman-coding-greedy-algo-3/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20463,
+    "topic": "Greedy",
+    "subcategory": "Medium",
+    "title": "Job Sequencing",
+    "slug": "job-sequencing",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/job-sequencing-problem/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20466,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Stable Marriage",
+    "slug": "stable-marriage",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/stable-marriage-problem/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20467,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Minimize the Max Height Diff",
+    "slug": "minimize-the-max-height-diff",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-the-maximum-difference-between-the-heights/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20468,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "No two adjacent are same",
+    "slug": "no-two-adjacent-are-same",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/rearrange-characters-string-no-two-adjacent/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20469,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Minimize cash flow",
+    "slug": "minimize-cash-flow",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimize-cash-flow-among-given-set-friends-borrowed-money/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20470,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Min time to finish all jobs with given constraints",
+    "slug": "min-time-to-finish-all-jobs-with-given-constraints",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-minimum-time-to-finish-all-jobs-with-given-constraints/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20471,
+    "topic": "Greedy",
+    "subcategory": "Hard",
+    "title": "Min Cost to cut into squares",
+    "slug": "min-cost-to-cut-into-squares",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-cost-cut-board-squares/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  }
+]

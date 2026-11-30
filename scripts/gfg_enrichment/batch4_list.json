@@ -1,0 +1,387 @@
+[
+  {
+    "topic": "Linked-list",
+    "id": 20280,
+    "title": "Linked-list",
+    "slug": "linked-list",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-linked-list-data-structure/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20281,
+    "title": "Singly",
+    "slug": "singly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/singly-linked-list-tutorial/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20282,
+    "title": "Doubly",
+    "slug": "doubly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/doubly-linked-list/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20283,
+    "title": "Circular",
+    "slug": "circular",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/circular-linked-list/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20284,
+    "title": "Reverse Singly",
+    "slug": "reverse-singly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-a-linked-list/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20285,
+    "title": "Reverse a Doubly",
+    "slug": "reverse-a-doubly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-a-doubly-linked-list/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20286,
+    "title": "Reverse in Groups (K-group reversal)",
+    "slug": "reverse-in-groups-k-group-reversal",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-a-linked-list-in-groups-of-given-size-iterative-approach/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20288,
+    "title": "Middle",
+    "slug": "middle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-c-function-to-print-the-middle-of-the-linked-list/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20289,
+    "title": "Remove Nth from End",
+    "slug": "remove-nth-from-end",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-nth-node-from-end-of-the-linked-list/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20290,
+    "title": "Check Palindrome",
+    "slug": "check-palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/function-to-check-if-a-singly-linked-list-is-palindrome/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20291,
+    "title": "Detect Cycle",
+    "slug": "detect-cycle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-loop-in-a-linked-list/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20292,
+    "title": "Length of Loop",
+    "slug": "length-of-loop",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-length-of-loop-in-linked-list/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20293,
+    "title": "Intersection of Y Shaped",
+    "slug": "intersection-of-y-shaped",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-function-to-get-the-intersection-point-of-two-linked-lists/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20298,
+    "title": "Browser History",
+    "slug": "browser-history",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/design-custom-browser-history-based-on-given-operations/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20299,
+    "title": "Twitter",
+    "slug": "twitter",
+    "articleUrl": "https://www.geeksforgeeks.org/interview-experiences/design-twitter-a-system-design-interview-question/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20302,
+    "title": "Flattening",
+    "slug": "flattening",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/flatten-a-multi-level-linked-list-set-2-depth-wise/"
+  },
+  {
+    "topic": "Linked-list",
+    "id": 20303,
+    "title": "Clone with Random Pointer",
+    "slug": "clone-with-random-pointer",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/a-linked-list-with-next-and-arbit-pointer/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20304,
+    "title": "Stack",
+    "slug": "stack",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-stack-data-structure-and-algorithm-tutorials/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20307,
+    "title": "Check for balanced",
+    "slug": "check-for-balanced",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-for-balanced-parentheses-in-an-expression/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20308,
+    "title": "Evaluation of Postfix Expression",
+    "slug": "evaluation-of-postfix-expression",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/evaluation-of-postfix-expression/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20309,
+    "title": "Infix Evaluation",
+    "slug": "infix-evaluation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/expression-evaluation/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20311,
+    "title": "Redundant Brackets",
+    "slug": "redundant-brackets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/expression-contains-redundant-bracket-not/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20312,
+    "title": "Longest Valid",
+    "slug": "longest-valid",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/length-of-the-longest-valid-substring/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20313,
+    "title": "Score of Balanced",
+    "slug": "score-of-balanced",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/calculate-score-of-parentheses-from-a-given-string/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20314,
+    "title": "Stack using Queues",
+    "slug": "stack-using-queues",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implement-stack-using-queue/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20315,
+    "title": "Two stacks in an array",
+    "slug": "two-stacks-in-an-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implement-two-stacks-in-an-array/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20316,
+    "title": "K Stacks in an Array",
+    "slug": "k-stacks-in-an-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/efficiently-implement-k-stacks-single-array/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20317,
+    "title": "Stack that supports getMin()",
+    "slug": "stack-that-supports-getmin",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/design-a-stack-that-supports-getmin-in-o1-time-and-o1-extra-space/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20318,
+    "title": "Lowest by removing k digits",
+    "slug": "lowest-by-removing-k-digits",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/build-lowest-number-by-removing-n-digits-from-a-given-number/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20321,
+    "title": "Buildings Facing Sun",
+    "slug": "buildings-facing-sun",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-buildings-facing-sun/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20322,
+    "title": "Previous Smaller Element",
+    "slug": "previous-smaller-element",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-nearest-smaller-numbers-on-left-side-in-an-array/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20324,
+    "title": "Max of 1s",
+    "slug": "max-of-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-size-rectangle-binary-sub-matrix-1s/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20325,
+    "title": "Max of Mins of every window size",
+    "slug": "max-of-mins-of-every-window-size",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-maximum-of-minimums-for-every-window-size-in-a-given-array/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20327,
+    "title": "Subarray Range Sum",
+    "slug": "subarray-range-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-of-subarray-ranges-1/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20328,
+    "title": "Replace Adjacent Opposite",
+    "slug": "replace-adjacent-opposite",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reduce-array-by-replacing-adjacent-opposite-sign-pairs-with-their-absolute-maximum/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20329,
+    "title": "Longest Subarray Length",
+    "slug": "longest-subarray-length",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-subarray-length/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20330,
+    "title": "Decode String",
+    "slug": "decode-string",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/decode-string-recursively-encoded-count-followed-substring/"
+  },
+  {
+    "topic": "Stack",
+    "id": 20331,
+    "title": "Check Redundant Brackets",
+    "slug": "check-redundant-brackets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/expression-contains-redundant-bracket-not/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20332,
+    "title": "Queue",
+    "slug": "queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-queue-data-structure-and-algorithm-tutorials/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20333,
+    "title": "Circular Queue",
+    "slug": "circular-queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-circular-queue/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20334,
+    "title": "Queue using Stacks",
+    "slug": "queue-using-stacks",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/queue-using-stacks/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20335,
+    "title": "FIFO Page Replacement",
+    "slug": "fifo-page-replacement",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-page-replacement-algorithms-set-2-fifo/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20336,
+    "title": "Reverse a Queue",
+    "slug": "reverse-a-queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reversing-a-queue/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20337,
+    "title": "Reverse First K",
+    "slug": "reverse-first-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reversing-first-k-elements-queue/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20338,
+    "title": "Interleave Queue",
+    "slug": "interleave-queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/interleave-first-half-queue-second-half/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20339,
+    "title": "K Queues in an array",
+    "slug": "k-queues-in-an-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/efficiently-implement-k-queues-single-array/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20340,
+    "title": "First non-repeating in a stream",
+    "slug": "first-non-repeating-in-a-stream",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-first-non-repeating-character-stream-characters/"
+  },
+  {
+    "topic": "Queue",
+    "id": 20341,
+    "title": "Min Knight steps for target",
+    "slug": "min-knight-steps-for-target",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-steps-reach-target-knight/"
+  },
+  {
+    "topic": "Deque",
+    "id": 20342,
+    "title": "Deque",
+    "slug": "deque",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/deque-data-structure/"
+  },
+  {
+    "topic": "Deque",
+    "id": 20343,
+    "title": "Circular Array Implementation",
+    "slug": "circular-array-implementation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implementation-deque-using-circular-array/"
+  },
+  {
+    "topic": "Deque",
+    "id": 20344,
+    "title": "Lexicographically largest permutation",
+    "slug": "lexicographically-largest-permutation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lexicographically-largest-permutation-by-sequentially-inserting-array-elements-at-ends/"
+  },
+  {
+    "topic": "Deque",
+    "id": 20345,
+    "title": "Nth term of given recurrence relation",
+    "slug": "nth-term-of-given-recurrence-relation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/nth-term-of-given-recurrence-relation-having-each-term-equal-to-the-product-of-previous-k-terms/"
+  },
+  {
+    "topic": "Deque",
+    "id": 20346,
+    "title": "Generate Bitonic Sequence",
+    "slug": "generate-bitonic-sequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/generate-bitonic-sequence-of-length-n-from-integers-in-a-given-range/"
+  },
+  {
+    "topic": "Deque",
+    "id": 20348,
+    "title": "Longest Subarray with Difference \u2264 X",
+    "slug": "longest-subarray-with-difference-x",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-subarray-in-which-absolute-difference-between-any-two-element-is-not-greater-than-x/"
+  },
+  {
+    "topic": "Deque",
+    "id": 20349,
+    "title": "Max Subarray Length with K Increments",
+    "slug": "max-subarray-length-with-k-increments",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-length-of-subarray-of-equal-elements-by-performing-at-most-k-increment-operations/"
+  }
+]

@@ -1,0 +1,623 @@
+[
+  {
+    "id": 20351,
+    "topic": "Binary Tree",
+    "subcategory": "Theory",
+    "title": "Binary Tree",
+    "slug": "binary-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-tree-data-structure/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20352,
+    "topic": "Binary Tree",
+    "subcategory": "Theory",
+    "title": "Inorder",
+    "slug": "inorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inorder-traversal-of-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20353,
+    "topic": "Binary Tree",
+    "subcategory": "Theory",
+    "title": "Preorder",
+    "slug": "preorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/preorder-traversal-of-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20354,
+    "topic": "Binary Tree",
+    "subcategory": "Theory",
+    "title": "Postorder",
+    "slug": "postorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/postorder-traversal-of-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20355,
+    "topic": "Binary Tree",
+    "subcategory": "Theory",
+    "title": "Level Order",
+    "slug": "level-order",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/level-order-tree-traversal/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20356,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Size of Tree",
+    "slug": "size-of-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-c-program-to-calculate-size-of-a-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20357,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Depth of Tree",
+    "slug": "depth-of-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-maximum-depth-or-height-of-a-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20358,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Max Width",
+    "slug": "max-width",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-width-of-a-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20359,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Balance Check",
+    "slug": "balance-check",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/how-to-determine-if-a-binary-tree-is-balanced/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20360,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Identical Trees",
+    "slug": "identical-trees",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-c-code-to-determine-if-two-trees-are-identical/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20361,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Mirror Tree",
+    "slug": "mirror-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-two-trees-are-mirror/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20362,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Sum Tree",
+    "slug": "sum-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-a-given-binary-tree-is-sumtree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20363,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Left View",
+    "slug": "left-view",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-left-view-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20364,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Right View",
+    "slug": "right-view",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-right-view-binary-tree-2/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20365,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Path Sum",
+    "slug": "path-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/root-to-leaf-path-sum-equal-to-a-given-number/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20366,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Max Path Sum",
+    "slug": "max-path-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-maximum-path-sum-in-a-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20367,
+    "topic": "Binary Tree",
+    "subcategory": "Easy",
+    "title": "Serialize and Deserialize",
+    "slug": "serialize-and-deserialize",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/serialize-deserialize-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20368,
+    "topic": "Binary Tree",
+    "subcategory": "Iterative Traversals",
+    "title": "Inorder",
+    "slug": "inorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inorder-tree-traversal-without-recursion/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20369,
+    "topic": "Binary Tree",
+    "subcategory": "Iterative Traversals",
+    "title": "Preorder",
+    "slug": "preorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/iterative-preorder-traversal/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20370,
+    "topic": "Binary Tree",
+    "subcategory": "Iterative Traversals",
+    "title": "Postorder",
+    "slug": "postorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/iterative-postorder-traversal-using-stack/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20371,
+    "topic": "Binary Tree",
+    "subcategory": "Iterative Traversals",
+    "title": "Morris Inorder",
+    "slug": "morris-inorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inorder-tree-traversal-without-recursion-and-without-stack/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20372,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Longest Sum",
+    "slug": "longest-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-nodes-longest-path-root-leaf-node/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20373,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Diameter",
+    "slug": "diameter",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/diameter-of-a-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20375,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Tree from Preorder and Inorder",
+    "slug": "tree-from-preorder-and-inorder",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/construct-tree-from-given-inorder-and-preorder-traversal/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20376,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Leaf at Same Level",
+    "slug": "leaf-at-same-level",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-leaves-level/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20377,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Connect at Same Level",
+    "slug": "connect-at-same-level",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/connect-nodes-at-same-level/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20378,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Nodes without siblings",
+    "slug": "nodes-without-siblings",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-nodes-dont-sibling-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20379,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Invert Tree",
+    "slug": "invert-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-an-efficient-c-function-to-convert-a-tree-into-its-mirror-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20380,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Flatten Tree",
+    "slug": "flatten-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/flatten-a-binary-tree-into-linked-list/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20381,
+    "topic": "Binary Tree",
+    "subcategory": "Medium",
+    "title": "Max Diff Node & Ancestor",
+    "slug": "max-diff-node-ancestor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-difference-between-node-and-its-ancestor-in-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20382,
+    "topic": "Binary Tree",
+    "subcategory": "Horizontal Distance Based",
+    "title": "Vertical Traversal",
+    "slug": "vertical-traversal",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/vertical-order-traversal-of-binary-tree-using-map/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20383,
+    "topic": "Binary Tree",
+    "subcategory": "Horizontal Distance Based",
+    "title": "Bottom View",
+    "slug": "bottom-view",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/bottom-view-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20384,
+    "topic": "Binary Tree",
+    "subcategory": "Horizontal Distance Based",
+    "title": "Top View",
+    "slug": "top-view",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-nodes-top-view-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20386,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "Spiral Level Order",
+    "slug": "spiral-level-order",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/level-order-traversal-in-spiral-form/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20387,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "LCA",
+    "slug": "lca",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lowest-common-ancestor-binary-tree-set-1/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20388,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "Distance K",
+    "slug": "distance-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/print-nodes-distance-k-given-node-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20389,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "Distributed Candies",
+    "slug": "distributed-candies",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/distribute-candies-in-a-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20390,
+    "topic": "Binary Tree",
+    "subcategory": "Hard",
+    "title": "Subtree",
+    "slug": "subtree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-if-a-binary-tree-is-subtree-of-another-binary-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20391,
+    "topic": "Binary Search Tree",
+    "subcategory": "Theory",
+    "title": "Binary Search Tree",
+    "slug": "binary-search-tree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-binary-search-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nclass Solution {\npublic:\n    int search(const vector<int>& arr, int target) {\n        int "
+  },
+  {
+    "id": 20392,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Search",
+    "slug": "search",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/binary-search-tree-set-1-search-and-insertion/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nclass Solution {\npublic:\n    int search(const vector<int>& arr, int target) {\n        int "
+  },
+  {
+    "id": 20393,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Insert",
+    "slug": "insert",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/insertion-in-binary-search-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20394,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Delete",
+    "slug": "delete",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/deletion-in-binary-search-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20395,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Ceil",
+    "slug": "ceil",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/floor-and-ceil-from-a-bst/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20396,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Floor",
+    "slug": "floor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/floor-in-binary-search-tree-bst/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20397,
+    "topic": "Binary Search Tree",
+    "subcategory": "Operations",
+    "title": "Predecessor and Successor",
+    "slug": "predecessor-and-successor",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/inorder-predecessor-successor-given-key-bst/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20398,
+    "topic": "Binary Search Tree",
+    "subcategory": "Traversal",
+    "title": "Kth Smallest Element",
+    "slug": "kth-smallest-element",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-k-th-smallest-element-in-bst-order-statistics-in-bst/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20399,
+    "topic": "Binary Search Tree",
+    "subcategory": "Traversal",
+    "title": "2 Sum in BST",
+    "slug": "2-sum-in-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-pair-given-sum-bst/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20400,
+    "topic": "Binary Search Tree",
+    "subcategory": "Construction",
+    "title": "Sorted Array to BST",
+    "slug": "sorted-array-to-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sorted-array-to-balanced-bst/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20401,
+    "topic": "Binary Search Tree",
+    "subcategory": "Construction",
+    "title": "Merge two BSTs",
+    "slug": "merge-two-bsts",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/merge-two-bsts-with-limited-extra-space/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20402,
+    "topic": "Binary Search Tree",
+    "subcategory": "Property",
+    "title": "Validate BST",
+    "slug": "validate-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/a-program-to-check-if-a-binary-tree-is-bst-or-not/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20403,
+    "topic": "Binary Search Tree",
+    "subcategory": "Property",
+    "title": "LCA",
+    "slug": "lca",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lowest-common-ancestor-in-a-binary-search-tree/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20404,
+    "topic": "Binary Search Tree",
+    "subcategory": "Property",
+    "title": "Recover BST",
+    "slug": "recover-bst",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/fix-two-swapped-nodes-of-bst/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20405,
+    "topic": "Binary Search Tree",
+    "subcategory": "Property",
+    "title": "Largest BST Subtree",
+    "slug": "largest-bst-subtree",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/largest-bst-binary-tree-set-2/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20406,
+    "topic": "Heap",
+    "subcategory": "Theory",
+    "title": "Heap",
+    "slug": "heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/binary-heap/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20407,
+    "topic": "Heap",
+    "subcategory": "Easy",
+    "title": "Check for Heap",
+    "slug": "check-for-heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/how-to-check-if-a-given-array-represents-a-binary-heap/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20408,
+    "topic": "Heap",
+    "subcategory": "Easy",
+    "title": "Heap Sort",
+    "slug": "heap-sort",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/heap-sort/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20409,
+    "topic": "Heap",
+    "subcategory": "Easy",
+    "title": "kth Largest",
+    "slug": "kth-largest",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kth-largest-element-in-an-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20410,
+    "topic": "Heap",
+    "subcategory": "Easy",
+    "title": "K Largests",
+    "slug": "k-largests",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/k-largestor-smallest-elements-in-an-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20411,
+    "topic": "Heap",
+    "subcategory": "Easy",
+    "title": "Height of a Heap",
+    "slug": "height-of-a-heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/height-complete-binary-tree-heap-n-nodes/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20412,
+    "topic": "Heap",
+    "subcategory": "Medium",
+    "title": "Connect n ropes",
+    "slug": "connect-n-ropes",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/connect-n-ropes-minimum-cost/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20413,
+    "topic": "Heap",
+    "subcategory": "Medium",
+    "title": "Nearly Sorted",
+    "slug": "nearly-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/nearly-sorted-algorithm/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20414,
+    "topic": "Heap",
+    "subcategory": "Medium",
+    "title": "BST to Min Heap",
+    "slug": "bst-to-min-heap",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/convert-bst-min-heap/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20415,
+    "topic": "Heap",
+    "subcategory": "Medium",
+    "title": "K Max sum combinations",
+    "slug": "k-max-sum-combinations",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/k-maximum-sum-combinations-two-arrays/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20416,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "Median in a stream",
+    "slug": "median-in-a-stream",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/median-of-stream-of-integers-running-integers/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20417,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "K\u2019th largest in a stream",
+    "slug": "k-th-largest-in-a-stream",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/kth-largest-element-in-a-stream/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20418,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "Merge k sorted",
+    "slug": "merge-k-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/merge-k-sorted-arrays/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20419,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "Range Covering K Sorted Lists",
+    "slug": "range-covering-k-sorted-lists",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-smallest-range-containing-elements-from-k-lists/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20420,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "The Skyline Problem",
+    "slug": "the-skyline-problem",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/the-skyline-problem-using-divide-and-conquer-algorithm/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20421,
+    "topic": "Heap",
+    "subcategory": "Hard",
+    "title": "Sort by Frequency",
+    "slug": "sort-by-frequency",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-elements-by-frequency/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  }
+]

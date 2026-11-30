@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+scratch/
+# Private Interview Notes & Study Guides
+docs/
+__pycache__/
+*.pyc

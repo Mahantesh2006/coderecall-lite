@@ -1,0 +1,86 @@
+// Prisma schema for CodeRecall (hereVision)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Difficulty {
+  EASY
+  MEDIUM
+  HARD
+}
+
+enum Status {
+  NEW
+  AGAIN
+  HARD
+  GOOD
+  EASY
+}
+
+model Problem {
+  id                  String     @id @default(cuid())
+  leetcodeId          Int        @unique
+  submissionId        String?    @unique
+  title               String
+  slug                String     @unique
+  difficulty          Difficulty
+  pattern             String     // e.g., "Two Pointers", "Sliding Window", "Dynamic Programming"
+  summary             String     @db.Text
+  description         String?    @db.Text
+  topics              String[]   // e.g. ["Array", "Hash Table"]
+  companies           String[]   // e.g. ["Amazon", "Google"]
+  examples            Json       // Array of { input: string, output: string, explanation?: string }
+  
+  // Submission Metadata
+  language            String?    // e.g. "python", "typescript", "java", "cpp"
+  code                String?    @db.Text
+  runtime             String?    // e.g. "45 ms"
+  runtimePercentile   Float?     // e.g. 89.5
+  memory              String?    // e.g. "16.4 MB"
+  memoryPercentile    Float?     // e.g. 74.2
+  solvedAt            DateTime   @default(now())
+  source              String     @default("leetcode")
+  leetcodeUsername    String?
+  
+  // AI Breakdown Fields
+  intuition           String     @db.Text
+  bruteForce          String?    @db.Text
+  betterApproach      String?    @db.Text
+  optimalSolution     String?    @db.Text
+  dryRun              String?    @db.Text
+  strategy            String[]
+  timeComplexity      String
+  spaceComplexity     String
+  solutionCode        Json       // { python: "...", typescript: "...", java: "...", cpp: "..." }
+  commonMistakes      String[]
+  edgeCases           String[]
+  interviewDiscussion String?    @db.Text
+  keyLearningPoints   String[]
+  patternRecognition  String?    @db.Text
+  
+  // Spaced Repetition (SM-2) Fields
+  interval            Int        @default(1)
+  repetition          Int        @default(0)
+  efactor             Float      @default(2.5)
+  nextReview          DateTime   @default(now())
+  status              Status     @default(NEW)
+  recallScore         Float      @default(100.0)
+  reviewHistory       Json       @default("[]")
+  
+  createdAt           DateTime   @default(now())
+  updatedAt           DateTime   @updatedAt
+}
+
+model Pattern {
+  id            String    @id @default(cuid())
+  name          String    @unique
+  parentPattern String?
+  description   String?
+  createdAt     DateTime  @default(now())
+}

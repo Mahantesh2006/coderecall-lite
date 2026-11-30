@@ -1,0 +1,533 @@
+[
+  {
+    "id": 20280,
+    "topic": "Linked-list",
+    "subcategory": "Theory",
+    "title": "Linked-list",
+    "slug": "linked-list",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-linked-list-data-structure/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20281,
+    "topic": "Linked-list",
+    "subcategory": "Theory",
+    "title": "Singly",
+    "slug": "singly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/singly-linked-list-tutorial/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20282,
+    "topic": "Linked-list",
+    "subcategory": "Theory",
+    "title": "Doubly",
+    "slug": "doubly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/doubly-linked-list/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20283,
+    "topic": "Linked-list",
+    "subcategory": "Theory",
+    "title": "Circular",
+    "slug": "circular",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/circular-linked-list/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20284,
+    "topic": "Linked-list",
+    "subcategory": "Reversal Pattern",
+    "title": "Reverse Singly",
+    "slug": "reverse-singly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-a-linked-list/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20285,
+    "topic": "Linked-list",
+    "subcategory": "Reversal Pattern",
+    "title": "Reverse a Doubly",
+    "slug": "reverse-a-doubly",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-a-doubly-linked-list/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20286,
+    "topic": "Linked-list",
+    "subcategory": "Reversal Pattern",
+    "title": "Reverse in Groups (K-group reversal)",
+    "slug": "reverse-in-groups-k-group-reversal",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reverse-a-linked-list-in-groups-of-given-size-iterative-approach/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20288,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Middle",
+    "slug": "middle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-c-function-to-print-the-middle-of-the-linked-list/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20289,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Remove Nth from End",
+    "slug": "remove-nth-from-end",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/remove-nth-node-from-end-of-the-linked-list/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20290,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Check Palindrome",
+    "slug": "check-palindrome",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/function-to-check-if-a-singly-linked-list-is-palindrome/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20291,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Detect Cycle",
+    "slug": "detect-cycle",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/detect-loop-in-a-linked-list/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20292,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Length of Loop",
+    "slug": "length-of-loop",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-length-of-loop-in-linked-list/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20293,
+    "topic": "Linked-list",
+    "subcategory": "Fast & Slow Pointer",
+    "title": "Intersection of Y Shaped",
+    "slug": "intersection-of-y-shaped",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/write-a-function-to-get-the-intersection-point-of-two-linked-lists/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20294,
+    "topic": "Linked-list",
+    "subcategory": "Sorting & Merging Pattern",
+    "title": "Sort 0s, 1s, 2s",
+    "slug": "sort-0s-1s-2s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-linked-list-0s-1s-2s-changing-links/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20297,
+    "topic": "Linked-list",
+    "subcategory": "Sorting & Merging Pattern",
+    "title": "Merge K Sorted",
+    "slug": "merge-k-sorted",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/merge-k-sorted-linked-lists/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20298,
+    "topic": "Linked-list",
+    "subcategory": "Design",
+    "title": "Browser History",
+    "slug": "browser-history",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/design-custom-browser-history-based-on-given-operations/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20299,
+    "topic": "Linked-list",
+    "subcategory": "Design",
+    "title": "Twitter",
+    "slug": "twitter",
+    "articleUrl": "https://www.geeksforgeeks.org/interview-experiences/design-twitter-a-system-design-interview-question/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20302,
+    "topic": "Linked-list",
+    "subcategory": "Hard",
+    "title": "Flattening",
+    "slug": "flattening",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/flatten-a-multi-level-linked-list-set-2-depth-wise/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20303,
+    "topic": "Linked-list",
+    "subcategory": "Hard",
+    "title": "Clone with Random Pointer",
+    "slug": "clone-with-random-pointer",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/a-linked-list-with-next-and-arbit-pointer/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20304,
+    "topic": "Stack",
+    "subcategory": "Theory",
+    "title": "Stack",
+    "slug": "stack",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-stack-data-structure-and-algorithm-tutorials/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20306,
+    "topic": "Stack",
+    "subcategory": "Operations",
+    "title": "Sort",
+    "slug": "sort",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sort-a-stack-using-recursion/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  },
+  {
+    "id": 20307,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Check for balanced",
+    "slug": "check-for-balanced",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/check-for-balanced-parentheses-in-an-expression/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20308,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Evaluation of Postfix Expression",
+    "slug": "evaluation-of-postfix-expression",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/evaluation-of-postfix-expression/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20309,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Infix Evaluation",
+    "slug": "infix-evaluation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/expression-evaluation/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20311,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Redundant Brackets",
+    "slug": "redundant-brackets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/expression-contains-redundant-bracket-not/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20312,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Longest Valid",
+    "slug": "longest-valid",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/length-of-the-longest-valid-substring/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20313,
+    "topic": "Stack",
+    "subcategory": "Expression",
+    "title": "Score of Balanced",
+    "slug": "score-of-balanced",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/calculate-score-of-parentheses-from-a-given-string/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20314,
+    "topic": "Stack",
+    "subcategory": "Design",
+    "title": "Stack using Queues",
+    "slug": "stack-using-queues",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implement-stack-using-queue/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20315,
+    "topic": "Stack",
+    "subcategory": "Design",
+    "title": "Two stacks in an array",
+    "slug": "two-stacks-in-an-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implement-two-stacks-in-an-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20316,
+    "topic": "Stack",
+    "subcategory": "Design",
+    "title": "K Stacks in an Array",
+    "slug": "k-stacks-in-an-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/efficiently-implement-k-stacks-single-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20317,
+    "topic": "Stack",
+    "subcategory": "Design",
+    "title": "Stack that supports getMin()",
+    "slug": "stack-that-supports-getmin",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/design-a-stack-that-supports-getmin-in-o1-time-and-o1-extra-space/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20318,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Lowest by removing k digits",
+    "slug": "lowest-by-removing-k-digits",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/build-lowest-number-by-removing-n-digits-from-a-given-number/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20321,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Buildings Facing Sun",
+    "slug": "buildings-facing-sun",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/number-buildings-facing-sun/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20322,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Previous Smaller Element",
+    "slug": "previous-smaller-element",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-nearest-smaller-numbers-on-left-side-in-an-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20324,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Max of 1s",
+    "slug": "max-of-1s",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximum-size-rectangle-binary-sub-matrix-1s/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20325,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Max of Mins of every window size",
+    "slug": "max-of-mins-of-every-window-size",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-the-maximum-of-minimums-for-every-window-size-in-a-given-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20327,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Subarray Range Sum",
+    "slug": "subarray-range-sum",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/sum-of-subarray-ranges-1/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20328,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Replace Adjacent Opposite",
+    "slug": "replace-adjacent-opposite",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reduce-array-by-replacing-adjacent-opposite-sign-pairs-with-their-absolute-maximum/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20329,
+    "topic": "Stack",
+    "subcategory": "Monotonic Stack",
+    "title": "Longest Subarray Length",
+    "slug": "longest-subarray-length",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-subarray-length/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20330,
+    "topic": "Stack",
+    "subcategory": "String Simulation",
+    "title": "Decode String",
+    "slug": "decode-string",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/decode-string-recursively-encoded-count-followed-substring/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20331,
+    "topic": "Stack",
+    "subcategory": "String Simulation",
+    "title": "Check Redundant Brackets",
+    "slug": "check-redundant-brackets",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/expression-contains-redundant-bracket-not/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20332,
+    "topic": "Queue",
+    "subcategory": "Theory",
+    "title": "Queue",
+    "slug": "queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-queue-data-structure-and-algorithm-tutorials/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20333,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "Circular Queue",
+    "slug": "circular-queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/introduction-to-circular-queue/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20334,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "Queue using Stacks",
+    "slug": "queue-using-stacks",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/queue-using-stacks/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20335,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "FIFO Page Replacement",
+    "slug": "fifo-page-replacement",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/program-page-replacement-algorithms-set-2-fifo/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20336,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "Reverse a Queue",
+    "slug": "reverse-a-queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reversing-a-queue/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20337,
+    "topic": "Queue",
+    "subcategory": "Easy",
+    "title": "Reverse First K",
+    "slug": "reverse-first-k",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/reversing-first-k-elements-queue/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20338,
+    "topic": "Queue",
+    "subcategory": "Medium",
+    "title": "Interleave Queue",
+    "slug": "interleave-queue",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/interleave-first-half-queue-second-half/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20339,
+    "topic": "Queue",
+    "subcategory": "Medium",
+    "title": "K Queues in an array",
+    "slug": "k-queues-in-an-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/efficiently-implement-k-queues-single-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20340,
+    "topic": "Queue",
+    "subcategory": "Medium",
+    "title": "First non-repeating in a stream",
+    "slug": "first-non-repeating-in-a-stream",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/find-first-non-repeating-character-stream-characters/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20341,
+    "topic": "Queue",
+    "subcategory": "Medium",
+    "title": "Min Knight steps for target",
+    "slug": "min-knight-steps-for-target",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-steps-reach-target-knight/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20342,
+    "topic": "Deque",
+    "subcategory": "Theory",
+    "title": "Deque",
+    "slug": "deque",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/deque-data-structure/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20343,
+    "topic": "Deque",
+    "subcategory": "Easy",
+    "title": "Circular Array Implementation",
+    "slug": "circular-array-implementation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/implementation-deque-using-circular-array/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20344,
+    "topic": "Deque",
+    "subcategory": "Medium",
+    "title": "Lexicographically largest permutation",
+    "slug": "lexicographically-largest-permutation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/lexicographically-largest-permutation-by-sequentially-inserting-array-elements-at-ends/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20345,
+    "topic": "Deque",
+    "subcategory": "Medium",
+    "title": "Nth term of given recurrence relation",
+    "slug": "nth-term-of-given-recurrence-relation",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/nth-term-of-given-recurrence-relation-having-each-term-equal-to-the-product-of-previous-k-terms/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20346,
+    "topic": "Deque",
+    "subcategory": "Medium",
+    "title": "Generate Bitonic Sequence",
+    "slug": "generate-bitonic-sequence",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/generate-bitonic-sequence-of-length-n-from-integers-in-a-given-range/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20348,
+    "topic": "Deque",
+    "subcategory": "Hard",
+    "title": "Longest Subarray with Difference \u2264 X",
+    "slug": "longest-subarray-with-difference-x",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/longest-subarray-in-which-absolute-difference-between-any-two-element-is-not-greater-than-x/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20349,
+    "topic": "Deque",
+    "subcategory": "Hard",
+    "title": "Max Subarray Length with K Increments",
+    "slug": "max-subarray-length-with-k-increments",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/maximize-length-of-subarray-of-equal-elements-by-performing-at-most-k-increment-operations/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    // Optimal algorithmic"
+  },
+  {
+    "id": 20350,
+    "topic": "Deque",
+    "subcategory": "Hard",
+    "title": "Min Deques to Sort Array",
+    "slug": "min-deques-to-sort-array",
+    "articleUrl": "https://www.geeksforgeeks.org/dsa/minimum-number-of-deques-required-to-make-the-array-sorted/",
+    "codeSnippet": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nclass Solution {\npublic:\n    void sortArray(vector<int>& arr) {\n     "
+  }
+]
