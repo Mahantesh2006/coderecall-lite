@@ -239,7 +239,8 @@ export async function getAllProblems(options?: { bypassCache?: boolean }): Promi
   let result: Problem[] = [];
   if (isDatabaseConfigured()) {
     try {
-      await ensureTablesExist();
+      const ok = await ensureTablesExist();
+      if (!ok) throw new Error('Database tables not ready');
       const records = await prisma.problem.findMany({ orderBy: { solvedAt: 'desc' } });
       if (records.length > 0) {
         // Asynchronously cleanse database records if any had synthetic hallucinated code
@@ -254,7 +255,9 @@ export async function getAllProblems(options?: { bypassCache?: boolean }): Promi
         result = records.map(toAppProblem).map(sanitizeProblem);
       }
     } catch (err) {
-      console.error('[db] Prisma getAllProblems failed, falling back to memory store:', err);
+      console.warn('[db] Prisma getAllProblems failed, operating in memory/client store:', err);
+      const { markDatabaseFailed } = await import('./prisma');
+      markDatabaseFailed();
     }
   }
 
@@ -316,7 +319,8 @@ export async function findExistingSubmission(
 ): Promise<Problem | undefined> {
   if (isDatabaseConfigured()) {
     try {
-      await ensureTablesExist();
+      const ok = await ensureTablesExist();
+      if (!ok) throw new Error('Database tables not ready or database unreachable');
       const cleanSlug = slug ? slug.toLowerCase().trim() : undefined;
       const validLeetcodeId = leetcodeId && leetcodeId > 0 ? leetcodeId : undefined;
 
@@ -341,7 +345,9 @@ export async function findExistingSubmission(
       });
       if (record) return sanitizeProblem(toAppProblem(record));
     } catch (err) {
-      console.error('[db] Prisma findExistingSubmission failed, falling back to memory store:', err);
+      console.warn('[db] Prisma findExistingSubmission failed, operating in memory/client store:', err);
+      const { markDatabaseFailed } = await import('./prisma');
+      markDatabaseFailed();
     }
   }
   const mem = problemStore.findExistingSubmission(submissionId, leetcodeId, slug);
@@ -519,7 +525,8 @@ export async function addProblem(
 
   if (isDatabaseConfigured()) {
     try {
-      await ensureTablesExist();
+      const ok = await ensureTablesExist();
+      if (!ok) throw new Error('Database tables not ready or database unreachable');
       const createData = buildCreatePayload(body);
       const targetSlug = (body.slug || body.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')).toLowerCase().trim();
 
@@ -602,7 +609,9 @@ export async function addProblem(
       triggerGitHubSync(saved, githubToken, githubRepo);
       return saved;
     } catch (err) {
-      console.error('[db] Prisma addProblem failed, falling back to memory store:', err);
+      console.warn('[db] Prisma addProblem failed, operating in memory/client store:', err);
+      const { markDatabaseFailed } = await import('./prisma');
+      markDatabaseFailed();
     }
   }
   const saved = problemStore.addProblem(body);

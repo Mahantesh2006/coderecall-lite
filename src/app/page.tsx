@@ -22,31 +22,53 @@ export default function DashboardPage() {
 
   // Load problems from API & Local storage
   const loadData = useCallback(async () => {
+    let serverProblems: Problem[] = [];
     try {
       const res = await fetch('/api/problems');
       if (res.ok) {
         const json = await res.json();
         if (json.success && Array.isArray(json.data)) {
-          // Keep strictly LeetCode synced problems
-          const syncedOnly = json.data
+          serverProblems = json.data
             .map(enhanceProblemWithKnownSolution)
             .filter((p: Problem) => p.source === 'leetcode' || p.submissionId || p.leetcodeUsername);
-          
-          setProblems(syncedOnly);
-          setIsLoading(false);
-          return;
+          if (serverProblems.length > 0) {
+            problemStore.recordSubmissions(serverProblems);
+          }
         }
       }
     } catch (err) {
       console.warn('[DashboardPage] API load warning, falling back to local store:', err);
     }
 
-    // Fallback to local store
+    // Always merge server problems with client localStorage so data is NEVER lost!
     const local = problemStore.getProblems()
       .map(enhanceProblemWithKnownSolution)
       .filter((p) => p.source === 'leetcode' || p.submissionId || p.leetcodeUsername);
 
-    setProblems(local);
+    const mergedMap = new Map<string, Problem>();
+    for (const p of serverProblems) {
+      const key = (p.slug || String(p.leetcodeId)).toLowerCase().trim();
+      mergedMap.set(key, p);
+    }
+    for (const p of local) {
+      const key = (p.slug || String(p.leetcodeId)).toLowerCase().trim();
+      if (!mergedMap.has(key)) {
+        mergedMap.set(key, p);
+      } else {
+        const existing = mergedMap.get(key)!;
+        if ((!existing.code || existing.code.length < 10) && p.code && p.code.length >= 10) {
+          mergedMap.set(key, p);
+        }
+      }
+    }
+
+    const finalProblems = Array.from(mergedMap.values()).sort((a, b) => {
+      const aTime = new Date(a.solvedAt || a.createdAt || a.updatedAt || 0).getTime();
+      const bTime = new Date(b.solvedAt || b.createdAt || b.updatedAt || 0).getTime();
+      return bTime - aTime;
+    });
+
+    setProblems(finalProblems);
     setIsLoading(false);
   }, []);
 

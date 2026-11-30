@@ -2,9 +2,16 @@ import { PrismaClient } from '@prisma/client';
 
 const globalForPrisma = globalThis as unknown as { prisma: PrismaClient | undefined };
 
+let dbFailedPermanently = false;
+
 export function isDatabaseConfigured(): boolean {
+  if (dbFailedPermanently) return false;
   const url = process.env.DATABASE_URL?.trim();
   return Boolean(url && url.length > 0 && !url.includes('your_database_url'));
+}
+
+export function markDatabaseFailed() {
+  dbFailedPermanently = true;
 }
 
 function getPrismaClient(): PrismaClient {
@@ -32,6 +39,7 @@ function getPrismaClient(): PrismaClient {
     return client;
   } catch (err) {
     console.warn('[prisma] Failed to initialize PrismaClient:', err);
+    markDatabaseFailed();
     return {} as PrismaClient;
   }
 }
@@ -48,102 +56,104 @@ export const prisma = new Proxy({} as PrismaClient, {
 });
 
 let tablesInitAttempted = false;
+let tablesInitSuccessful = false;
 
 export async function ensureTablesExist(): Promise<boolean> {
   if (!isDatabaseConfigured()) return false;
-  if (tablesInitAttempted) return true;
+  if (tablesInitAttempted) return tablesInitSuccessful;
+
+  tablesInitAttempted = true;
 
   try {
-    // 1. Difficulty Enum
-    await prisma.$executeRawUnsafe(`
-      DO $$ BEGIN
-          CREATE TYPE "Difficulty" AS ENUM ('EASY', 'MEDIUM', 'HARD');
-      EXCEPTION WHEN duplicate_object THEN null;
-      END $$;
-    `).catch(() => null);
+    // 3-second hard timeout to protect against dead/paused Supabase database instances
+    const timeoutPromise = new Promise<never>((_, reject) =>
+      setTimeout(() => reject(new Error('Database connection timed out (3s limit)')), 3000)
+    );
 
-    // 2. Status Enum
-    await prisma.$executeRawUnsafe(`
-      DO $$ BEGIN
-          CREATE TYPE "Status" AS ENUM ('NEW', 'AGAIN', 'HARD', 'GOOD', 'EASY');
-      EXCEPTION WHEN duplicate_object THEN null;
-      END $$;
-    `).catch(() => null);
+    const initWork = (async () => {
+      // 1. Difficulty Enum
+      await prisma.$executeRawUnsafe(`
+        DO $$ BEGIN
+            CREATE TYPE "Difficulty" AS ENUM ('EASY', 'MEDIUM', 'HARD');
+        EXCEPTION WHEN duplicate_object THEN null;
+        END $$;
+      `).catch(() => null);
 
-    // 3. Problem Table
-    await prisma.$executeRawUnsafe(`
-      CREATE TABLE IF NOT EXISTS "Problem" (
-          "id" TEXT NOT NULL,
-          "leetcodeId" INTEGER NOT NULL,
-          "submissionId" TEXT,
-          "title" TEXT NOT NULL,
-          "slug" TEXT NOT NULL,
-          "difficulty" "Difficulty" NOT NULL,
-          "pattern" TEXT NOT NULL,
-          "summary" TEXT NOT NULL,
-          "description" TEXT,
-          "topics" TEXT[],
-          "companies" TEXT[],
-          "examples" JSONB NOT NULL,
-          "language" TEXT,
-          "code" TEXT,
-          "runtime" TEXT,
-          "runtimePercentile" DOUBLE PRECISION,
-          "memory" TEXT,
-          "memoryPercentile" DOUBLE PRECISION,
-          "solvedAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
-          "source" TEXT NOT NULL DEFAULT 'leetcode',
-          "leetcodeUsername" TEXT,
-          "intuition" TEXT NOT NULL,
-          "bruteForce" TEXT,
-          "betterApproach" TEXT,
-          "optimalSolution" TEXT,
-          "dryRun" TEXT,
-          "strategy" TEXT[],
-          "timeComplexity" TEXT NOT NULL,
-          "spaceComplexity" TEXT NOT NULL,
-          "solutionCode" JSONB NOT NULL,
-          "commonMistakes" TEXT[],
-          "edgeCases" TEXT[],
-          "interviewDiscussion" TEXT,
-          "keyLearningPoints" TEXT[],
-          "patternRecognition" TEXT,
-          "interval" INTEGER NOT NULL DEFAULT 1,
-          "repetition" INTEGER NOT NULL DEFAULT 0,
-          "efactor" DOUBLE PRECISION NOT NULL DEFAULT 2.5,
-          "nextReview" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
-          "status" "Status" NOT NULL DEFAULT 'NEW',
-          "recallScore" DOUBLE PRECISION NOT NULL DEFAULT 100.0,
-          "reviewHistory" JSONB NOT NULL DEFAULT '[]',
-          "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
-          "updatedAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
-          CONSTRAINT "Problem_pkey" PRIMARY KEY ("id")
-      );
-    `);
+      // 2. Status Enum
+      await prisma.$executeRawUnsafe(`
+        DO $$ BEGIN
+            CREATE TYPE "Status" AS ENUM ('NEW', 'AGAIN', 'HARD', 'GOOD', 'EASY');
+        EXCEPTION WHEN duplicate_object THEN null;
+        END $$;
+      `).catch(() => null);
 
-    // 4. Problem Indexes
-    await prisma.$executeRawUnsafe(`CREATE UNIQUE INDEX IF NOT EXISTS "Problem_leetcodeId_key" ON "Problem"("leetcodeId");`).catch(() => null);
-    await prisma.$executeRawUnsafe(`CREATE UNIQUE INDEX IF NOT EXISTS "Problem_submissionId_key" ON "Problem"("submissionId");`).catch(() => null);
-    await prisma.$executeRawUnsafe(`CREATE UNIQUE INDEX IF NOT EXISTS "Problem_slug_key" ON "Problem"("slug");`).catch(() => null);
+      // 3. Problem Table
+      await prisma.$executeRawUnsafe(`
+        CREATE TABLE IF NOT EXISTS "Problem" (
+            "id" TEXT NOT NULL,
+            "leetcodeId" INTEGER NOT NULL,
+            "submissionId" TEXT,
+            "title" TEXT NOT NULL,
+            "slug" TEXT NOT NULL,
+            "difficulty" "Difficulty" NOT NULL,
+            "pattern" TEXT NOT NULL,
+            "summary" TEXT NOT NULL,
+            "description" TEXT,
+            "topics" TEXT[],
+            "companies" TEXT[],
+            "examples" JSONB NOT NULL,
+            "language" TEXT,
+            "code" TEXT,
+            "runtime" TEXT,
+            "runtimePercentile" DOUBLE PRECISION,
+            "memory" TEXT,
+            "memoryPercentile" DOUBLE PRECISION,
+            "solvedAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+            "source" TEXT NOT NULL DEFAULT 'leetcode',
+            "leetcodeUsername" TEXT,
+            "intuition" TEXT NOT NULL,
+            "bruteForce" TEXT,
+            "betterApproach" TEXT,
+            "optimalSolution" TEXT,
+            "dryRun" TEXT,
+            "strategy" TEXT[],
+            "timeComplexity" TEXT NOT NULL,
+            "spaceComplexity" TEXT NOT NULL,
+            "solutionCode" JSONB NOT NULL,
+            "commonMistakes" TEXT[],
+            "edgeCases" TEXT[],
+            "interviewDiscussion" TEXT,
+            "keyLearningPoints" TEXT[],
+            "patternRecognition" TEXT,
+            "interval" INTEGER NOT NULL DEFAULT 1,
+            "repetition" INTEGER NOT NULL DEFAULT 0,
+            "efactor" DOUBLE PRECISION NOT NULL DEFAULT 2.5,
+            "nextReview" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+            "status" "Status" NOT NULL DEFAULT 'NEW',
+            "recallScore" DOUBLE PRECISION NOT NULL DEFAULT 100.0,
+            "reviewHistory" JSONB NOT NULL DEFAULT '[]',
+            "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+            "updatedAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+            CONSTRAINT "Problem_pkey" PRIMARY KEY ("id")
+        );
+      `);
 
-    // 5. Pattern Table & Index
-    await prisma.$executeRawUnsafe(`
-      CREATE TABLE IF NOT EXISTS "Pattern" (
-          "id" TEXT NOT NULL,
-          "name" TEXT NOT NULL,
-          "parentPattern" TEXT,
-          "description" TEXT,
-          "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
-          CONSTRAINT "Pattern_pkey" PRIMARY KEY ("id")
-      );
-    `).catch(() => null);
+      // 4. Problem Indexes
+      await prisma.$executeRawUnsafe(`CREATE UNIQUE INDEX IF NOT EXISTS "Problem_leetcodeId_key" ON "Problem"("leetcodeId");`).catch(() => null);
+      await prisma.$executeRawUnsafe(`CREATE UNIQUE INDEX IF NOT EXISTS "Problem_submissionId_key" ON "Problem"("submissionId");`).catch(() => null);
+      await prisma.$executeRawUnsafe(`CREATE UNIQUE INDEX IF NOT EXISTS "Problem_slug_key" ON "Problem"("slug");`).catch(() => null);
 
-    await prisma.$executeRawUnsafe(`CREATE UNIQUE INDEX IF NOT EXISTS "Pattern_name_key" ON "Pattern"("name");`).catch(() => null);
+      return true;
+    })();
 
-    tablesInitAttempted = true;
+    await Promise.race([initWork, timeoutPromise]);
+    tablesInitSuccessful = true;
     return true;
-  } catch (err) {
-    console.warn('[prisma] Automatic table creation warning:', err);
+  } catch (err: unknown) {
+    const msg = err instanceof Error ? err.message : String(err);
+    console.warn('[prisma] Database unavailable or timed out, operating in memory/client mode:', msg);
+    tablesInitSuccessful = false;
+    markDatabaseFailed();
     return false;
   }
 }
