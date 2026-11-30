@@ -72,12 +72,21 @@ export default function DashboardPage() {
 
       const data = await res.json();
       if (data.success) {
-        const count = data.syncedCount ?? data.problems?.length ?? 0;
+        if (Array.isArray(data.problems) && data.problems.length > 0) {
+          problemStore.recordSubmissions(data.problems);
+          const syncedOnly = data.problems
+            .map(enhanceProblemWithKnownSolution)
+            .filter((p: Problem) => p.source === 'leetcode' || p.submissionId || p.leetcodeUsername);
+          setProblems(syncedOnly);
+        } else {
+          await loadData();
+        }
+
+        const count = (data.imported || 0) + (data.updated || 0) || (Array.isArray(data.problems) ? data.problems.length : 0);
         setSyncStatus({
           message: `Successfully synchronized ${count} problems for ${username}!`,
           ok: true,
         });
-        await loadData();
       } else {
         setSyncStatus({
           message: data.error || 'Failed to sync with LeetCode. Check username or cookies.',
