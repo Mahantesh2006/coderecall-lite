@@ -23,12 +23,12 @@ export async function POST(request: Request) {
     const body = await request.json();
     const username = (body.username || process.env.LEETCODE_USERNAME || 'Mahantesh2006').trim();
     const oldUsername = body.oldUsername?.trim();
-    const limit = Math.min(Number(body.limit) || 20, 500);
+    const leetcodeSession = body.leetcodeSession?.trim() || process.env.LEETCODE_SESSION?.trim() || undefined;
+    const leetcodeCsrf = body.leetcodeCsrf?.trim() || process.env.LEETCODE_CSRF?.trim() || undefined;
+    const limit = Math.min(Number(body.limit) || (leetcodeSession ? 200 : 50), 500);
     const sinceTimestamp = body.sinceTimestamp || body.cursor;
     const githubToken = body.githubToken;
     const githubRepo = body.githubRepo;
-    const leetcodeSession = body.leetcodeSession?.trim() || undefined;
-    const leetcodeCsrf = body.leetcodeCsrf?.trim() || undefined;
     const offset = Number(body.offset) || 0;
     console.log('[api/leetcode/sync] Initiating sync:', { username, limit, offset, sinceTimestamp, githubRepo, hasSession: !!leetcodeSession });
 
