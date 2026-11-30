@@ -36,8 +36,10 @@ export async function GET(request: Request) {
 
   if (autoSync === 'true') {
     try {
-      const syncUser = process.env.LEETCODE_USERNAME || 'Mahantesh2006';
-      await syncFromLeetCode(syncUser, { limit: 50 });
+      const syncUser = process.env.LEETCODE_USERNAME;
+      if (syncUser) {
+        await syncFromLeetCode(syncUser, { limit: 50 });
+      }
     } catch (err) {
       console.warn('[api/problems] Background LeetCode auto-sync warning:', err);
     }

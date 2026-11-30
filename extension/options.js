@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   webhookUrlInput.value = settings.webhookUrl || 'https://code-recall-one.vercel.app/api/problems';
   autoSyncWebhookCheckbox.checked = settings.autoSyncWebhook !== false;
-  githubRepoInput.value = settings.githubRepo || 'Mahantesh2006/CodeRecall';
+  githubRepoInput.value = settings.githubRepo || 'your-username/your-repo';
   githubTokenInput.value = settings.githubToken || '';
   autoSyncGitHubCheckbox.checked = !!settings.autoSyncGitHub;
 

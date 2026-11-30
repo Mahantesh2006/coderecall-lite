@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         browserAPI.runtime.sendMessage({ action: 'GET_EXTENSION_STATUS' }, res => resolve(res || {}));
       });
 
-      const username = response.username || 'Mahantesh2006';
+      const username = response.username || 'user';
       userNameEl.textContent = username;
       userAvatarEl.textContent = username.charAt(0).toUpperCase();
 

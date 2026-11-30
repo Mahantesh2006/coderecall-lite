@@ -137,7 +137,7 @@ async function syncToWebhook(submission, webhookUrlOverride) {
       memoryPercentile: submission.memoryPercentile || 82.1,
       solvedAt: submission.solvedAt || new Date().toISOString(),
       source: 'leetcode',
-      leetcodeUsername: submission.leetcodeUsername || 'Mahantesh2006',
+      leetcodeUsername: submission.leetcodeUsername || 'user',
       examples: [{ input: 'LeetCode Test Input', output: 'Expected Result' }],
       intuition: submission.intuition || undefined,
       strategy: submission.strategy || undefined,
@@ -157,7 +157,7 @@ async function syncToWebhook(submission, webhookUrlOverride) {
       })(),
       edgeCases: ['Standard LeetCode constraints', 'Boundary inputs'],
       githubToken: storageData.settings?.githubToken,
-      githubRepo: storageData.settings?.githubRepo || 'Mahantesh2006/CodeRecall'
+      githubRepo: storageData.settings?.githubRepo || 'your-username/your-repo'
     };
 
     let lastError = null;
@@ -212,7 +212,7 @@ async function syncToGitHub(submission, settingsOverride) {
 * **Pattern / Category:** ${submission.pattern || submission.topics?.join(', ')}
 * **LeetCode URL:** ${submission.url || `https://leetcode.com/problems/${submission.slug}`}
 * **Date Solved:** ${submission.solvedAt || new Date().toISOString()}
-* **User:** ${submission.leetcodeUsername || 'Mahantesh2006'}
+* **User:** ${submission.leetcodeUsername || 'user'}
 
 ## Performance Statistics
 * **Runtime:** ${submission.runtime || 'N/A'} (Beats ${submission.runtimePercentile || 90}%)
@@ -349,7 +349,7 @@ async function getExtensionStatus() {
 
   return {
     connected: true,
-    username: lastSub?.leetcodeUsername || 'Mahantesh2006',
+    username: lastSub?.leetcodeUsername || 'user',
     totalSubmissions: submissions.length,
     todayCount,
     lastSyncedProblem: storageData.lastSyncedProblem || lastSub?.title || 'None yet',

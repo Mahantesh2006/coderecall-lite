@@ -55,7 +55,7 @@
       "memoryPercentile": 90,
       "solvedAt": "2026-09-08T02:08:00.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "The directory structure follows Last-In-First-Out (LIFO) stack behavior: entering child directories increases directory nesting level, while \"../\" retreats to the parent level. Since we only care about the final distance to the main root folder rather than individual directory names, we can simulate the stack with a single integer depth counter.",
       "strategy": [
         "1. Initialize an integer depth counter depth = 0 representing the distance from the main folder.",
@@ -163,7 +163,7 @@
       "memoryPercentile": 68.3,
       "solvedAt": "2026-09-08T01:30:00.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "Use a stack or dynamic array to maintain valid recorded round scores. For each operation: push parsed integers; for '+' push the sum of the last two scores; for 'D' double the last score; for 'C' pop the last score. Finally, return the sum of all valid scores in the stack.",
       "strategy": [
         "1. Initialize a dynamic array or stack to hold the valid game scores.",
@@ -223,7 +223,7 @@
       "memoryPercentile": 36.04,
       "solvedAt": "2026-09-08T01:09:00.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "If there is initially no path from (0, 0) to (m - 1, n - 1), the matrix is already disconnected, so return true. Otherwise, if there is a path, any single cell flip that disconnects the matrix must be an articulation bottleneck present in EVERY valid path. We can detect this with a two-pass DFS traversal: on the first DFS pass, we mark all visited intermediate path cells as 0 (blocking that path). We then reset the source (0, 0) and target (m - 1, n - 1) back to 1 and run a second DFS pass. If the second DFS pass cannot reach the destination, it proves all available disjoint paths passed through that single shared bottleneck cell, so flipping it disconnects the matrix!",
       "strategy": [
         "1. First DFS Pass: Traverse from (0, 0) to (m - 1, n - 1) moving only down (i + 1) or right (j + 1).",
@@ -314,7 +314,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-07T19:19:25.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "Reduce the 2D problem to 1D: compute prefix sums along each row. Then, for each pair of columns (c1, c2), calculate the row segment sums and apply the classic 1D \"Subarray Sum Equals K\" hash map technique.",
       "strategy": [
         "1. Row Prefix Sums: Replace each element matrix[i][j] with the prefix sum of row i up to column j.",
@@ -402,7 +402,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-06T20:53:32.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "Instead of merging the two arrays in O(M + N) time, we can perform binary search on the partition of the smaller array. We divide both arrays into left and right halves such that the total number of elements on the left equals the total on the right (or +1 for odd lengths), and every element on the left is <= every element on the right.",
       "strategy": [
         "1. Ensure nums1 is the smaller array (if not, swap arguments so binary search runs on the shorter array).",
@@ -495,7 +495,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-08-19T18:24:14.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "Every element in the same column must be equal to the element above and below it, meaning each column is uniform. Every adjacent column must have different values. We simply traverse each cell and verify the down and right neighbor conditions.",
       "strategy": [
         "1. Loop i from 0 to m - 1 and j from 0 to n - 1.",
@@ -579,7 +579,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-09T16:33:58.407Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "Since the array is sorted, comparing the target with the middle element halves the search interval in each iteration. If the target is less than the middle element, it must lie in the left half; otherwise in the right half.",
       "strategy": [
         "1. Initialize two pointers: left = 0 and right = nums.length - 1.",
@@ -672,7 +672,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-09T16:33:58.007Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "A positive integer n is a power of three if and only if repeatedly dividing by 3 eventually yields 1 without any remainder. Alternatively, in integer limits, the maximum power of 3 that fits in a signed 32-bit integer is 3^19 = 1162261467, which is divisible by any smaller power of 3.",
       "strategy": [
         "1. Check if n > 0 (powers of 3 must be strictly positive).",
@@ -752,7 +752,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-09T16:33:56.915Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "Each word must consist of characters that all belong to the same keyboard row. We can map each letter to its keyboard row index (0, 1, or 2). A word is valid if and only if all of its characters map to the same row index as its first character.",
       "strategy": [
         "1. Map each letter from 'a' through 'z' to its row index (1 for \"qwertyuiop\", 2 for \"asdfghjkl\", 3 for \"zxcvbnm\").",
@@ -840,7 +840,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-08-19T17:00:40.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "To solve Distribute Candies efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
       "strategy": [
         "Identify the key algorithmic invariant for Distribute Candies using the Array approach.",
@@ -904,7 +904,7 @@
         "Google",
         "Meta"
       ],
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "source": "leetcode",
       "solvedAt": "2026-09-09T16:33:57.610Z",
       "runtime": "38 ms",
@@ -1008,7 +1008,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-09T11:59:44.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "To solve Find the Original Typed String I efficiently, we utilize the String paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
       "strategy": [
         "Identify the key algorithmic invariant for Find the Original Typed String I using the String approach.",
@@ -1092,7 +1092,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-12T18:10:03.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "Record initial color `initColor = image[sr][sc]`. If `initColor == color`, return early to prevent infinite recursion. Otherwise, launch a depth-first search updating `image[r][c] = color` and exploring 4 neighbors (up, down, left, right).",
       "strategy": [
         "1. Check boundary base cases: row/col within bounds and `image[r][c] == initColor`.",
@@ -1192,7 +1192,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-23T13:15:50.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "To solve Running Sum of 1d Array efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
       "strategy": [
         "Identify the key algorithmic invariant for Running Sum of 1d Array using the Array approach.",
@@ -1274,7 +1274,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-11T19:36:46.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "To solve Find Numbers with Even Number of Digits efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
       "strategy": [
         "Identify the key algorithmic invariant for Find Numbers with Even Number of Digits using the Array approach.",
@@ -1364,7 +1364,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-11T19:35:23.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "To solve Finding 3-Digit Even Numbers efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
       "strategy": [
         "Identify the key algorithmic invariant for Finding 3-Digit Even Numbers using the Array approach.",
@@ -1453,7 +1453,7 @@
       "memoryPercentile": 85,
       "solvedAt": "2026-09-11T19:01:27.000Z",
       "source": "leetcode",
-      "leetcodeUsername": "Mahantesh2006",
+      "leetcodeUsername": "user",
       "intuition": "To solve Unique 3-Digit Even Numbers efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
       "strategy": [
         "Identify the key algorithmic invariant for Unique 3-Digit Even Numbers using the Array approach.",

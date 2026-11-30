@@ -15,10 +15,24 @@ import { Loader2 } from 'lucide-react';
 export default function DashboardPage() {
   const [problems, setProblems] = useState<Problem[]>([]);
   const [isLoading, setIsLoading] = useState(true);
-  const [username, setUsername] = useState('Mahantesh2006');
+  const [username, setUsername] = useState('');
   const [selectedProblem, setSelectedProblem] = useState<Problem | null>(null);
   const [isSyncing, setIsSyncing] = useState(false);
   const [syncStatus, setSyncStatus] = useState<{ message: string; ok: boolean | null } | null>(null);
+
+  useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const savedUser = localStorage.getItem('leetcodesync_username') || '';
+      if (savedUser) setUsername(savedUser);
+    }
+  }, []);
+
+  const handleUsernameChange = (newVal: string) => {
+    setUsername(newVal);
+    if (typeof window !== 'undefined') {
+      localStorage.setItem('leetcodesync_username', newVal.trim());
+    }
+  };
 
   // Load problems from API & Local storage
   const loadData = useCallback(async () => {
@@ -150,7 +164,7 @@ export default function DashboardPage() {
       {/* Clean Navbar */}
       <CleanNavbar
         username={username}
-        onUsernameChange={setUsername}
+        onUsernameChange={handleUsernameChange}
         onSync={handleSync}
         isSyncing={isSyncing}
         syncStatus={syncStatus}

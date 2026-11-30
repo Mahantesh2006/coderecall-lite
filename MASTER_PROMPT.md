@@ -1,7 +1,7 @@
 # MISSION: Transform CodeRecall (hereVision) into a Full-Stack Vercel-Deployable Web Application & Detailed Active Recall Engine
 
 ## 1. PROJECT OBJECTIVE
-Convert the existing extension-based codebase (`Mahantesh2006/CodeRecall`) into a standalone, full-stack Next.js web application hosted on Vercel. 
+Convert the existing extension-based codebase into a standalone, full-stack Next.js web application hosted on Vercel. 
 
 The web app must feature:
 1. **Knowledge Telemetry Dashboard** (Desktop UI): Total solved, due today, retention rate, active patterns, and a searchable/filterable library of ALL LeetCode DSA problems.

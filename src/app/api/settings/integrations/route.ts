@@ -4,8 +4,8 @@ import { getIntegrationStats } from '@/lib/db';
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
-  const username = process.env.LEETCODE_USERNAME || 'Mahantesh2006';
-  const repo = process.env.GITHUB_REPO || 'coderecall-solutions';
+  const username = process.env.LEETCODE_USERNAME || 'user';
+  const repo = process.env.GITHUB_REPO || 'leetcode-solutions';
   const integrations = await getIntegrationStats(username);
 
   return NextResponse.json({

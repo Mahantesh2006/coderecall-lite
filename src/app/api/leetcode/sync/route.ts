@@ -21,7 +21,10 @@ export async function OPTIONS() {
 export async function POST(request: Request) {
   try {
     const body = await request.json();
-    const username = (body.username || process.env.LEETCODE_USERNAME || 'Mahantesh2006').trim();
+    const username = (body.username || process.env.LEETCODE_USERNAME || '').trim();
+    if (!username) {
+      return NextResponse.json({ success: false, error: 'LeetCode username is required' }, { status: 400, headers: corsHeaders() });
+    }
     const oldUsername = body.oldUsername?.trim();
     const leetcodeSession = body.leetcodeSession?.trim() || process.env.LEETCODE_SESSION?.trim() || undefined;
     const leetcodeCsrf = body.leetcodeCsrf?.trim() || process.env.LEETCODE_CSRF?.trim() || undefined;
@@ -54,7 +57,10 @@ export async function POST(request: Request) {
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
-  const username = searchParams.get('username') || process.env.LEETCODE_USERNAME || 'Mahantesh2006';
+  const username = (searchParams.get('username') || process.env.LEETCODE_USERNAME || '').trim();
+  if (!username) {
+    return NextResponse.json({ success: false, error: 'Username is required' }, { status: 400, headers: corsHeaders() });
+  }
 
   try {
     const { fetchLeetCodeProfile } = await import('@/lib/leetcode');

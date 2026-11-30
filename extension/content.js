@@ -122,7 +122,7 @@
         if (user?.username) return user.username;
       }
     } catch (e) {}
-    return 'Mahantesh2006';
+    return 'user';
   }
 
   function normalizeText(value) {

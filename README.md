@@ -77,7 +77,7 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Mahantesh2006/coderecall-lite.git
+git clone https://github.com/your-username/coderecall-lite.git
 cd coderecall-lite
 ```
 
@@ -98,7 +98,7 @@ Configure your variables:
 DATABASE_URL="postgresql://user:password@host:6543/postgres?pgbouncer=true"
 
 # Default LeetCode profile handle
-LEETCODE_USERNAME="Mahantesh2006"
+LEETCODE_USERNAME="your_leetcode_username"
 
 # Optional: Google Gemini API Key for AI explanations
 GEMINI_API_KEY="your-gemini-api-key"

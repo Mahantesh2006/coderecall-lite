@@ -22,7 +22,7 @@ try {
     const [k, ...rest] = line.split('=');
     const v = rest.join('=').trim().replace(/^['"]|['"]$/g, '');
     if (k?.trim() === 'GITHUB_TOKEN' && !token) token = v;
-    if (k?.trim() === 'GITHUB_REPO'  && repo === 'Mahantesh2006/CodeRecall') repo = v || repo;
+    if (k?.trim() === 'GITHUB_REPO'  && repo === 'your-username/your-repo') repo = v || repo;
   }
 } catch { /* no .env.local */ }
 

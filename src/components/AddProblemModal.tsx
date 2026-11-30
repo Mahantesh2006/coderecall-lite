@@ -113,7 +113,7 @@ export const AddProblemModal: React.FC<AddProblemModalProps> = ({
                   method: 'POST',
                   headers: { 'Content-Type': 'application/json' },
                   body: JSON.stringify({
-                    username: storedUsername || process.env.NEXT_PUBLIC_LEETCODE_USERNAME || 'Mahantesh2006',
+                    username: storedUsername || process.env.NEXT_PUBLIC_LEETCODE_USERNAME || '',
                     limit: 100,
                     githubToken: storedToken || undefined,
                     githubRepo: storedRepo || undefined,

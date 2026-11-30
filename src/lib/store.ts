@@ -158,7 +158,7 @@ class MemoryStore {
         memoryPercentile: problemData.memoryPercentile || 85.0,
         solvedAt: problemData.solvedAt || new Date().toISOString(),
         source: problemData.source || 'leetcode',
-        leetcodeUsername: problemData.leetcodeUsername || process.env.NEXT_PUBLIC_LEETCODE_USERNAME || 'Mahantesh2006',
+        leetcodeUsername: problemData.leetcodeUsername || process.env.NEXT_PUBLIC_LEETCODE_USERNAME || undefined,
         intuition: problemData.intuition || '',
         strategy: problemData.strategy || [],
         timeComplexity: problemData.timeComplexity || '$O(N)$',

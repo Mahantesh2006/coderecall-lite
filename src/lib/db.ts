@@ -180,7 +180,7 @@ function buildCreatePayload(body: Partial<Problem> & { title: string; leetcodeId
     memoryPercentile: body.memoryPercentile ?? null,
     solvedAt: body.solvedAt ? new Date(body.solvedAt) : new Date(),
     source: body.source || 'leetcode',
-    leetcodeUsername: body.leetcodeUsername ?? (process.env.LEETCODE_USERNAME || 'Mahantesh2006'),
+    leetcodeUsername: body.leetcodeUsername ?? (process.env.LEETCODE_USERNAME || null),
     intuition: body.intuition || `Accepted submission for ${body.title}`,
     bruteForce: body.bruteForce ?? null,
     betterApproach: body.betterApproach ?? null,
@@ -990,7 +990,7 @@ export async function getIntegrationStats(username?: string) {
   const problems = await getAllProblems();
   const leetcodeProblems = problems.filter((p) => (p.source === 'leetcode' || p.leetcodeUsername) && p.leetcodeUsername && p.leetcodeUsername !== 'developer');
   const envUser = process.env.LEETCODE_USERNAME?.trim();
-  const effectiveUsername = username || envUser || leetcodeProblems[0]?.leetcodeUsername || 'Mahantesh2006';
+  const effectiveUsername = username || envUser || leetcodeProblems[0]?.leetcodeUsername || 'user';
   const userProblems = problems.filter((p) => p.leetcodeUsername === effectiveUsername);
 
   return {
