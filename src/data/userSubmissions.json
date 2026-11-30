@@ -12,7 +12,12 @@
     "median-of-two-sorted-arrays": "class Solution {\npublic:\n    double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {\n        if (nums1.size() > nums2.size())\n            return findMedianSortedArrays(nums2, nums1);\n\n        int m = nums1.size();\n        int n = nums2.size();\n\n        int left = 0, right = m;\n\n        while (left <= right) {\n            int partitionX = left + (right - left) / 2;\n            int partitionY = (m + n + 1) / 2 - partitionX;\n\n            int maxLeftX = (partitionX == 0) ? INT_MIN : nums1[partitionX - 1];\n            int minRightX = (partitionX == m) ? INT_MAX : nums1[partitionX];\n\n            int maxLeftY = (partitionY == 0) ? INT_MIN : nums2[partitionY - 1];\n            int minRightY = (partitionY == n) ? INT_MAX : nums2[partitionY];\n\n            if (maxLeftX <= minRightY && maxLeftY <= minRightX) {\n                if ((m + n) % 2 == 0) {\n                    return (max(maxLeftX, maxLeftY) + \n                            min(minRightX, minRightY)) / 2.0;\n                } else {\n                    return max(maxLeftX, maxLeftY);\n                }\n            }\n            else if (maxLeftX > minRightY) {\n                right = partitionX - 1;\n            }\n            else {\n                left = partitionX + 1;\n            }\n        }\n\n        return 0.0;\n    }\n};",
     "distribute-candies": "// Canonical Pattern Template: Distribute Candies\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int distributeCandies(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
     "two-sum": "class Solution:\n    def twoSum(self, nums: list[int], target: int) -> list[int]:\n        # User custom Python solution\n        seen = {}\n        for i, x in enumerate(nums):\n            if target - x in seen:\n                return [seen[target - x], i]\n            seen[x] = i\n        return []",
-    "find-the-original-typed-string-i": "// Canonical Pattern Template: Find the Original Typed String I\n// Pattern: String | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int findTheOriginalTypedStringI(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};"
+    "find-the-original-typed-string-i": "// Canonical Pattern Template: Find the Original Typed String I\n// Pattern: String | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int findTheOriginalTypedStringI(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+    "flood-fill": "class Solution {\npublic:\n    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {\n        int initColor = image[sr][sc];\n        if (initColor != color) {\n            dfs(image, sr, sc, initColor, color);\n        }\n        return image;\n    }\n    \n    void dfs(vector<vector<int>>& image, int r, int c, int initColor, int newColor) {\n        if (r < 0 || r >= image.size() || c < 0 || c >= image[0].size() || image[r][c] != initColor) {\n            return;\n        }\n        image[r][c] = newColor;\n        dfs(image, r + 1, c, initColor, newColor);\n        dfs(image, r - 1, c, initColor, newColor);\n        dfs(image, r, c + 1, initColor, newColor);\n        dfs(image, r, c - 1, initColor, newColor);\n    }\n};",
+    "running-sum-of-1d-array": "// Canonical Pattern Template: Running Sum of 1d Array\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int runningSumOf1dArray(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+    "find-numbers-with-even-number-of-digits": "// Canonical Pattern Template: Find Numbers with Even Number of Digits\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int findNumbersWithEvenNumberOfDigits(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+    "finding-3-digit-even-numbers": "// Canonical Pattern Template: Finding 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int finding3DigitEvenNumbers(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+    "unique-3-digit-even-numbers": "// Canonical Pattern Template: Unique 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int unique3DigitEvenNumbers(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};"
   },
   "submissions": [
     {
@@ -1049,7 +1054,452 @@
         "Problem: Find the Original Typed String I",
         "Pattern: String"
       ]
+    },
+    {
+      "id": "prob-1796053842229-395",
+      "leetcodeId": 733,
+      "submissionId": "2139888156",
+      "title": "Flood Fill",
+      "slug": "flood-fill",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Matrix"
+      ],
+      "companies": [],
+      "summary": "LeetCode #733 Flood Fill",
+      "description": "You are given an image represented by an `m x n` grid of integers `image`, where `image[i][j]` represents the pixel value of the image. You are also given three integers `sr`, `sc`, and `color`. Your task is to perform a **flood fill** on the image starting from the pixel `image[sr][sc]`.\n\nTo perform a **flood fill**:\n\n- Begin with the starting pixel and change its color to `color`.\n\n- Perform the same process for each pixel that is **directly adjacent** (pixels that share a side with the original pixel, either horizontally or vertically) and shares the **same color** as the starting pixel.\n\n- Keep **repeating** this process by checking neighboring pixels of the *updated* pixels and modifying their color if it matches the original color of the starting pixel.\n\n- The process **stops** when there are **no more** adjacent pixels of the original color to update.\n\nReturn the **modified** image after performing the flood fill.\n\n**Example 1:**\n\n**Input:** image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2\n\n**Output:** [[2,2,2],[2,2,0],[2,0,1]]\n\n**Explanation:**\n\nFrom the center of the image with position `(sr, sc) = (1, 1)` (i.e., the red pixel), all pixels connected by a path of the same color as the starting pixel (i.e., the blue pixels) are colored with the new color.\n\nNote the bottom corner is **not** colored 2, because it is not horizontally or vertically connected to the starting pixel.\n\n**Example 2:**\n\n**Input:** image = [[0,0,0],[0,0,0]], sr = 0, sc = 0, color = 0\n\n**Output:** [[0,0,0],[0,0,0]]\n\n**Explanation:**\n\nThe starting pixel is already colored with 0, which is the same as the target color. Therefore, no changes are made to the image.\n\n**Constraints:**\n\n- `m == image.length`\n\n- `n == image[i].length`\n\n- `1 <= m, n <= 50`\n\n- `0 <= image[i][j], color < 216`\n\n- `0 <= sr < m`\n\n- `0 <= sc < n`",
+      "examples": [
+        {
+          "input": "image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2",
+          "output": "[[2,2,2],[2,2,0],[2,0,1]]",
+          "explanation": "From the center (1,1), all 4-directionally connected 1s are replaced with 2."
+        },
+        {
+          "input": "image = [[0,0,0],[0,0,0]], sr = 0, sc = 0, color = 0",
+          "output": "[[0,0,0],[0,0,0]]",
+          "explanation": "Original color is already equal to target color, no change."
+        }
+      ],
+      "code": "class Solution {\npublic:\n    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {\n        int initColor = image[sr][sc];\n        if (initColor != color) {\n            dfs(image, sr, sc, initColor, color);\n        }\n        return image;\n    }\n    \n    void dfs(vector<vector<int>>& image, int r, int c, int initColor, int newColor) {\n        if (r < 0 || r >= image.size() || c < 0 || c >= image[0].size() || image[r][c] != initColor) {\n            return;\n        }\n        image[r][c] = newColor;\n        dfs(image, r + 1, c, initColor, newColor);\n        dfs(image, r - 1, c, initColor, newColor);\n        dfs(image, r, c + 1, initColor, newColor);\n        dfs(image, r, c - 1, initColor, newColor);\n    }\n};",
+      "language": "cpp",
+      "runtime": "0 ms",
+      "runtimePercentile": 90,
+      "memory": "18.6 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-12T18:10:03.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "Record initial color `initColor = image[sr][sc]`. If `initColor == color`, return early to prevent infinite recursion. Otherwise, launch a depth-first search updating `image[r][c] = color` and exploring 4 neighbors (up, down, left, right).",
+      "strategy": [
+        "1. Check boundary base cases: row/col within bounds and `image[r][c] == initColor`.",
+        "2. Set `image[r][c] = color`.",
+        "3. Recurse for 4 cardinal directions: `(r+1, c)`, `(r-1, c)`, `(r, c+1)`, `(r, c-1)`."
+      ],
+      "timeComplexity": "O(M * N) — Every pixel is visited at most once.",
+      "spaceComplexity": "O(M * N) — Recursion stack worst-case depth.",
+      "solutionCode": {
+        "cpp": "class Solution {\npublic:\n    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {\n        int initColor = image[sr][sc];\n        if (initColor != color) {\n            dfs(image, sr, sc, initColor, color);\n        }\n        return image;\n    }\n    \n    void dfs(vector<vector<int>>& image, int r, int c, int initColor, int newColor) {\n        if (r < 0 || r >= image.size() || c < 0 || c >= image[0].size() || image[r][c] != initColor) {\n            return;\n        }\n        image[r][c] = newColor;\n        dfs(image, r + 1, c, initColor, newColor);\n        dfs(image, r - 1, c, initColor, newColor);\n        dfs(image, r, c + 1, initColor, newColor);\n        dfs(image, r, c - 1, initColor, newColor);\n    }\n};",
+        "python": "class Solution:\n    def floodFill(self, image: list[list[int]], sr: int, sc: int, color: int) -> list[list[int]]:\n        init_color = image[sr][sc]\n        if init_color == color:\n            return image\n        m, n = len(image), len(image[0])\n        def dfs(r, c):\n            if r < 0 or r >= m or c < 0 or c >= n or image[r][c] != init_color:\n                return\n            image[r][c] = color\n            dfs(r + 1, c)\n            dfs(r - 1, c)\n            dfs(r, c + 1)\n            dfs(r, c - 1)\n        dfs(sr, sc)\n        return image",
+        "typescript": "function floodFill(image: number[][], sr: number, sc: number, color: number): number[][] {\n    const initColor = image[sr][sc];\n    if (initColor === color) return image;\n    const m = image.length, n = image[0].length;\n    function dfs(r: number, c: number) {\n        if (r < 0 || r >= m || c < 0 || c >= n || image[r][c] !== initColor) return;\n        image[r][c] = color;\n        dfs(r + 1, c);\n        dfs(r - 1, c);\n        dfs(r, c + 1);\n        dfs(r, c - 1);\n    }\n    dfs(sr, sc);\n    return image;\n}",
+        "java": "class Solution {\n    public int[][] floodFill(int[][] image, int sr, int sc, int color) {\n        int initColor = image[sr][sc];\n        if (initColor != color) dfs(image, sr, sc, initColor, color);\n        return image;\n    }\n    void dfs(int[][] image, int r, int c, int initColor, int newColor) {\n        if (r < 0 || r >= image.length || c < 0 || c >= image[0].length || image[r][c] != initColor) return;\n        image[r][c] = newColor;\n        dfs(image, r + 1, c, initColor, newColor);\n        dfs(image, r - 1, c, initColor, newColor);\n        dfs(image, r, c + 1, initColor, newColor);\n        dfs(image, r, c - 1, initColor, newColor);\n    }\n}"
+      },
+      "edgeCases": [
+        "Empty or single element inputs",
+        "Duplicate values and extreme bounds"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-11-30T15:50:42.229Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-11-30T15:50:42.229Z",
+      "updatedAt": "2026-11-30T15:50:42.229Z",
+      "statement": "You are given an image represented by an `m x n` grid of integers `image`, where `image[i][j]` represents the pixel value of the image. You are also given three integers `sr`, `sc`, and `color`. Your task is to perform a **flood fill** on the image starting from the pixel `image[sr][sc]`.\n\nTo perform a **flood fill**:\n\n- Begin with the starting pixel and change its color to `color`.\n\n- Perform the same process for each pixel that is **directly adjacent** (pixels that share a side with the original pixel, either horizontally or vertically) and shares the **same color** as the starting pixel.\n\n- Keep **repeating** this process by checking neighboring pixels of the *updated* pixels and modifying their color if it matches the original color of the starting pixel.\n\n- The process **stops** when there are **no more** adjacent pixels of the original color to update.\n\nReturn the **modified** image after performing the flood fill.\n\n**Example 1:**\n\n**Input:** image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2\n\n**Output:** [[2,2,2],[2,2,0],[2,0,1]]\n\n**Explanation:**\n\nFrom the center of the image with position `(sr, sc) = (1, 1)` (i.e., the red pixel), all pixels connected by a path of the same color as the starting pixel (i.e., the blue pixels) are colored with the new color.\n\nNote the bottom corner is **not** colored 2, because it is not horizontally or vertically connected to the starting pixel.\n\n**Example 2:**\n\n**Input:** image = [[0,0,0],[0,0,0]], sr = 0, sc = 0, color = 0\n\n**Output:** [[0,0,0],[0,0,0]]\n\n**Explanation:**\n\nThe starting pixel is already colored with 0, which is the same as the target color. Therefore, no changes are made to the image.\n\n**Constraints:**\n\n- `m == image.length`\n\n- `n == image[i].length`\n\n- `1 <= m, n <= 50`\n\n- `0 <= image[i][j], color < 216`\n\n- `0 <= sr < m`\n\n- `0 <= sc < n`",
+      "optimalSolution": "Record initial color `initColor = image[sr][sc]`. If `initColor == color`, return early to prevent infinite recursion. Otherwise, launch a depth-first search updating `image[r][c] = color` and exploring 4 neighbors (up, down, left, right).\n\nAlgorithm Steps:\n1. Check boundary base cases: row/col within bounds and `image[r][c] == initColor`.\n2. Set `image[r][c] = color`.\n3. Recurse for 4 cardinal directions: `(r+1, c)`, `(r-1, c)`, `(r, c+1)`, `(r, c-1)`.\n\nComplexity: Time: O(M * N) — Every pixel is visited at most once. | Space: O(M * N) — Recursion stack worst-case depth.",
+      "approaches": [
+        {
+          "id": "approach-0",
+          "name": "4-Directional DFS / BFS Flood Fill",
+          "type": "Optimal Approach",
+          "tag": "OPTIMAL",
+          "intuition": "Record initial color `initColor = image[sr][sc]`. If `initColor == color`, return early to prevent infinite recursion. Otherwise, launch a depth-first search updating `image[r][c] = color` and exploring 4 neighbors (up, down, left, right).",
+          "algorithmSteps": [
+            "1. Check boundary base cases: row/col within bounds and `image[r][c] == initColor`.",
+            "2. Set `image[r][c] = color`.",
+            "3. Recurse for 4 cardinal directions: `(r+1, c)`, `(r-1, c)`, `(r, c+1)`, `(r, c-1)`."
+          ],
+          "timeComplexity": "O(M * N) — Every pixel is visited at most once.",
+          "spaceComplexity": "O(M * N) — Recursion stack worst-case depth.",
+          "code": {
+            "cpp": "class Solution {\npublic:\n    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {\n        int initColor = image[sr][sc];\n        if (initColor != color) {\n            dfs(image, sr, sc, initColor, color);\n        }\n        return image;\n    }\n    \n    void dfs(vector<vector<int>>& image, int r, int c, int initColor, int newColor) {\n        if (r < 0 || r >= image.size() || c < 0 || c >= image[0].size() || image[r][c] != initColor) {\n            return;\n        }\n        image[r][c] = newColor;\n        dfs(image, r + 1, c, initColor, newColor);\n        dfs(image, r - 1, c, initColor, newColor);\n        dfs(image, r, c + 1, initColor, newColor);\n        dfs(image, r, c - 1, initColor, newColor);\n    }\n};",
+            "java": "class Solution {\n    public int[][] floodFill(int[][] image, int sr, int sc, int color) {\n        int initColor = image[sr][sc];\n        if (initColor != color) dfs(image, sr, sc, initColor, color);\n        return image;\n    }\n    void dfs(int[][] image, int r, int c, int initColor, int newColor) {\n        if (r < 0 || r >= image.length || c < 0 || c >= image[0].length || image[r][c] != initColor) return;\n        image[r][c] = newColor;\n        dfs(image, r + 1, c, initColor, newColor);\n        dfs(image, r - 1, c, initColor, newColor);\n        dfs(image, r, c + 1, initColor, newColor);\n        dfs(image, r, c - 1, initColor, newColor);\n    }\n}",
+            "python": "class Solution:\n    def floodFill(self, image: list[list[int]], sr: int, sc: int, color: int) -> list[list[int]]:\n        init_color = image[sr][sc]\n        if init_color == color:\n            return image\n        m, n = len(image), len(image[0])\n        def dfs(r, c):\n            if r < 0 or r >= m or c < 0 or c >= n or image[r][c] != init_color:\n                return\n            image[r][c] = color\n            dfs(r + 1, c)\n            dfs(r - 1, c)\n            dfs(r, c + 1)\n            dfs(r, c - 1)\n        dfs(sr, sc)\n        return image",
+            "typescript": "function floodFill(image: number[][], sr: number, sc: number, color: number): number[][] {\n    const initColor = image[sr][sc];\n    if (initColor === color) return image;\n    const m = image.length, n = image[0].length;\n    function dfs(r: number, c: number) {\n        if (r < 0 || r >= m || c < 0 || c >= n || image[r][c] !== initColor) return;\n        image[r][c] = color;\n        dfs(r + 1, c);\n        dfs(r - 1, c);\n        dfs(r, c + 1);\n        dfs(r, c - 1);\n    }\n    dfs(sr, sc);\n    return image;\n}"
+          }
+        }
+      ],
+      "optimalSolutionCode": {
+        "cpp": "class Solution {\npublic:\n    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {\n        int initColor = image[sr][sc];\n        if (initColor != color) {\n            dfs(image, sr, sc, initColor, color);\n        }\n        return image;\n    }\n    \n    void dfs(vector<vector<int>>& image, int r, int c, int initColor, int newColor) {\n        if (r < 0 || r >= image.size() || c < 0 || c >= image[0].size() || image[r][c] != initColor) {\n            return;\n        }\n        image[r][c] = newColor;\n        dfs(image, r + 1, c, initColor, newColor);\n        dfs(image, r - 1, c, initColor, newColor);\n        dfs(image, r, c + 1, initColor, newColor);\n        dfs(image, r, c - 1, initColor, newColor);\n    }\n};",
+        "java": "class Solution {\n    public int[][] floodFill(int[][] image, int sr, int sc, int color) {\n        int initColor = image[sr][sc];\n        if (initColor != color) dfs(image, sr, sc, initColor, color);\n        return image;\n    }\n    void dfs(int[][] image, int r, int c, int initColor, int newColor) {\n        if (r < 0 || r >= image.length || c < 0 || c >= image[0].length || image[r][c] != initColor) return;\n        image[r][c] = newColor;\n        dfs(image, r + 1, c, initColor, newColor);\n        dfs(image, r - 1, c, initColor, newColor);\n        dfs(image, r, c + 1, initColor, newColor);\n        dfs(image, r, c - 1, initColor, newColor);\n    }\n}",
+        "python": "class Solution:\n    def floodFill(self, image: list[list[int]], sr: int, sc: int, color: int) -> list[list[int]]:\n        init_color = image[sr][sc]\n        if init_color == color:\n            return image\n        m, n = len(image), len(image[0])\n        def dfs(r, c):\n            if r < 0 or r >= m or c < 0 or c >= n or image[r][c] != init_color:\n                return\n            image[r][c] = color\n            dfs(r + 1, c)\n            dfs(r - 1, c)\n            dfs(r, c + 1)\n            dfs(r, c - 1)\n        dfs(sr, sc)\n        return image",
+        "typescript": "function floodFill(image: number[][], sr: number, sc: number, color: number): number[][] {\n    const initColor = image[sr][sc];\n    if (initColor === color) return image;\n    const m = image.length, n = image[0].length;\n    function dfs(r: number, c: number) {\n        if (r < 0 || r >= m || c < 0 || c >= n || image[r][c] !== initColor) return;\n        image[r][c] = color;\n        dfs(r + 1, c);\n        dfs(r - 1, c);\n        dfs(r, c + 1);\n        dfs(r, c - 1);\n    }\n    dfs(sr, sc);\n    return image;\n}"
+      },
+      "dryRun": "Input: image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2\n- Step 1: Start at (1, 1). initColor = image[1][1] = 1. Since initColor != color (1 != 2), proceed with DFS.\n- Step 2: Fill cell (1, 1): image[1][1] becomes 2.\n- Step 3: Explore Up (0, 1): image[0][1] == 1 -> fill with 2.\n  - Branch Left (0, 0): image[0][0] == 1 -> fill with 2.\n  - Branch Right (0, 2): image[0][2] == 1 -> fill with 2.\n- Step 4: Explore Down (2, 1): image[2][1] == 0 (differs from initColor 1) -> backtrack.\n- Step 5: Explore Left (1, 0): image[1][0] == 1 -> fill with 2.\n  - Branch Down (2, 0): image[2][0] == 1 -> fill with 2.\n- Step 6: Explore Right (1, 2): image[1][2] == 0 (differs from initColor 1) -> backtrack.\n- Note: Pixel at (2, 2) is disconnected because its neighbors are 0, so it remains 1.\nOutput: [[2,2,2],[2,2,0],[2,0,1]]"
+    },
+    {
+      "id": "prob-1796053842258-472",
+      "leetcodeId": 1480,
+      "submissionId": "2150901157",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Prefix Sum"
+      ],
+      "companies": [],
+      "summary": "LeetCode #1480 Running Sum of 1d Array",
+      "description": "Given an array `nums`. We define a running sum of an array as `runningSum[i] = sum(nums[0]&hellip;nums[i])`.\n\nReturn the running sum of `nums`.\n\n**Example 1:**\n\n```\n\n**Input:** nums = [1,2,3,4]\n**Output:** [1,3,6,10]\n**Explanation:** Running sum is obtained as follows: [1, 1+2, 1+2+3, 1+2+3+4].\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums = [1,1,1,1,1]\n**Output:** [1,2,3,4,5]\n**Explanation:** Running sum is obtained as follows: [1, 1+1, 1+1+1, 1+1+1+1, 1+1+1+1+1].\n```\n\n**Example 3:**\n\n```\n\n**Input:** nums = [3,1,2,10,1]\n**Output:** [3,4,6,16,17]\n\n```\n\n**Constraints:**\n\n- `1 <= nums.length <= 1000`\n\n- `-10^6 <= nums[i] <= 10^6`",
+      "examples": [
+        {
+          "input": "** nums = [1,2,3,4]",
+          "output": "** [1,3,6,10]",
+          "explanation": "** Running sum is obtained as follows: [1, 1+2, 1+2+3, 1+2+3+4]."
+        },
+        {
+          "input": "** nums = [1,1,1,1,1]",
+          "output": "** [1,2,3,4,5]",
+          "explanation": "** Running sum is obtained as follows: [1, 1+1, 1+1+1, 1+1+1+1, 1+1+1+1+1]."
+        },
+        {
+          "input": "** nums = [3,1,2,10,1]",
+          "output": "** [3,4,6,16,17]",
+          "explanation": "Example 3"
+        }
+      ],
+      "code": "// Canonical Pattern Template: Running Sum of 1d Array\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int runningSumOf1dArray(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+      "language": "cpp",
+      "runtime": "0 ms",
+      "runtimePercentile": 90,
+      "memory": "12.7 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-23T13:15:50.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "To solve Running Sum of 1d Array efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
+      "strategy": [
+        "Identify the key algorithmic invariant for Running Sum of 1d Array using the Array approach.",
+        "Initialize tracking pointers and state variables before beginning the traversal.",
+        "Iterate through the input, applying Array boundary checks at each step.",
+        "Return the computed result after finishing traversal."
+      ],
+      "timeComplexity": "O(N) - Linear time pass through input elements.",
+      "spaceComplexity": "O(1) - Constant auxiliary space.",
+      "solutionCode": {
+        "cpp": "// Canonical Pattern Template: Running Sum of 1d Array\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int runningSumOf1dArray(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+        "python": "# Canonical Pattern Template: Running Sum of 1d Array\n# Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution:\n    def runningSumOf1dArray(self, nums: list[int]) -> int:\n        optimal_result = float('-inf')\n        current_streak = 0\n        for val in nums:\n            current_streak = max(val, current_streak + val)\n            optimal_result = max(optimal_result, current_streak)\n        return optimal_result",
+        "typescript": "// Canonical Pattern Template: Running Sum of 1d Array\n// Pattern: Array | Time: O(N) | Space: O(1)\nfunction runningSumOf1dArray(nums: number[]): number {\n  let optimalResult = -Infinity;\n  let currentStreak = 0;\n\n  for (const val of nums) {\n    currentStreak = Math.max(val, currentStreak + val);\n    optimalResult = Math.max(optimalResult, currentStreak);\n  }\n  return optimalResult;\n}",
+        "java": "// Canonical Pattern Template: Running Sum of 1d Array\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\n    public int runningSumOf1dArray(int[] nums) {\n        int optimalResult = Integer.MIN_VALUE;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            currentStreak = Math.max(val, currentStreak + val);\n            optimalResult = Math.max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n}"
+      },
+      "edgeCases": [
+        "Empty or zero-length input collections",
+        "Single element or uniform input values",
+        "Boundary index limits"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-11-30T15:50:42.259Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-11-30T15:50:42.259Z",
+      "updatedAt": "2026-11-30T15:50:42.259Z",
+      "statement": "Given an array `nums`. We define a running sum of an array as `runningSum[i] = sum(nums[0]&hellip;nums[i])`.\n\nReturn the running sum of `nums`.\n\n**Example 1:**\n\n```\n\n**Input:** nums = [1,2,3,4]\n**Output:** [1,3,6,10]\n**Explanation:** Running sum is obtained as follows: [1, 1+2, 1+2+3, 1+2+3+4].\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums = [1,1,1,1,1]\n**Output:** [1,2,3,4,5]\n**Explanation:** Running sum is obtained as follows: [1, 1+1, 1+1+1, 1+1+1+1, 1+1+1+1+1].\n```\n\n**Example 3:**\n\n```\n\n**Input:** nums = [3,1,2,10,1]\n**Output:** [3,4,6,16,17]\n\n```\n\n**Constraints:**\n\n- `1 <= nums.length <= 1000`\n\n- `-10^6 <= nums[i] <= 10^6`",
+      "bruteForce": "A naive brute-force approach evaluates all possible candidate combinations or states sequentially, resulting in exponential $O(2^N)$ or quadratic $O(N^2)$ computational complexity.",
+      "betterApproach": "Using hash structures or sorting narrows down candidate search boundaries to $O(N \\log N)$ time.",
+      "optimalSolution": "Single-pass iterative traversal maintaining state invariants using Array, reducing time complexity to $O(N)$ and space complexity to $O(1)$.",
+      "dryRun": "Execution State Trace for Running Sum of 1d Array:\n- Step 1: Initialize pointers / state structures.\n- Step 2: Traverse elements, evaluating Array constraint conditions.\n- Step 3: Update tracking variables and extract final target output.",
+      "commonMistakes": [
+        "Off-by-one boundary index errors",
+        "Not handling empty inputs properly",
+        "Unnecessary auxiliary space allocation"
+      ],
+      "patternRecognition": "Pattern: Array. Apply whenever solving structured search or state transition problems.",
+      "interviewDiscussion": "**Step 1** (`int runningSumOf1dArray(vector<int>& nums) {`)\n- **Purpose**: Initialize state variable/structure 'runningSumOf1dArray'.\n- **What it does**: Allocates and sets initial tracking bounds for 'runningSumOf1dArray'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int optimalResult = 0;`)\n- **Purpose**: Initialize state variable/structure 'optimalResult'.\n- **What it does**: Allocates and sets initial tracking bounds for 'optimalResult'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`int currentStreak = 0;`)\n- **Purpose**: Initialize state variable/structure 'currentStreak'.\n- **What it does**: Allocates and sets initial tracking bounds for 'currentStreak'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 4** (`for (int val : nums) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int val : nums) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 5** (`currentStreak = max(val, currentStreak + val);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 6** (`optimalResult = max(optimalResult, currentStreak);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 7** (`return optimalResult;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (optimalResult) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "Problem: Running Sum of 1d Array",
+        "Pattern: Array"
+      ]
+    },
+    {
+      "id": "prob-1796053842286-968",
+      "leetcodeId": 1295,
+      "submissionId": "2138926385",
+      "title": "Find Numbers with Even Number of Digits",
+      "slug": "find-numbers-with-even-number-of-digits",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "companies": [],
+      "summary": "LeetCode #1295 Find Numbers with Even Number of Digits",
+      "description": "Given an array `nums` of integers, return how many of them contain an **even number** of digits.\n\n**Example 1:**\n\n```\n\n**Input:** nums = [12,345,2,6,7896]\n**Output:** 2\n**Explanation:\n**12 contains 2 digits (even number of digits).\n345 contains 3 digits (odd number of digits).\n2 contains 1 digit (odd number of digits).\n6 contains 1 digit (odd number of digits).\n7896 contains 4 digits (even number of digits).\nTherefore only 12 and 7896 contain an even number of digits.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums = [555,901,482,1771]\n**Output:** 1\n**Explanation: **\nOnly 1771 contains an even number of digits.\n\n```\n\n**Constraints:**\n\n- `1 <= nums.length <= 500`\n\n- `1 <= nums[i] <= 105`",
+      "examples": [
+        {
+          "input": "** nums = [12,345,2,6,7896]",
+          "output": "** 2",
+          "explanation": "**12 contains 2 digits (even number of digits)."
+        },
+        {
+          "input": "** nums = [555,901,482,1771]",
+          "output": "** 1",
+          "explanation": "**"
+        }
+      ],
+      "code": "// Canonical Pattern Template: Find Numbers with Even Number of Digits\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int findNumbersWithEvenNumberOfDigits(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+      "language": "cpp",
+      "runtime": "0 ms",
+      "runtimePercentile": 90,
+      "memory": "13.4 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-11T19:36:46.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "To solve Find Numbers with Even Number of Digits efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
+      "strategy": [
+        "Identify the key algorithmic invariant for Find Numbers with Even Number of Digits using the Array approach.",
+        "Initialize tracking pointers and state variables before beginning the traversal.",
+        "Iterate through the input, applying Array boundary checks at each step.",
+        "Return the computed result after finishing traversal."
+      ],
+      "timeComplexity": "O(N) - Linear time pass through input elements.",
+      "spaceComplexity": "O(1) - Constant auxiliary space.",
+      "solutionCode": {
+        "cpp": "// Canonical Pattern Template: Find Numbers with Even Number of Digits\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int findNumbersWithEvenNumberOfDigits(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+        "python": "# Canonical Pattern Template: Find Numbers with Even Number of Digits\n# Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution:\n    def findNumbersWithEvenNumberOfDigits(self, nums: list[int]) -> int:\n        optimal_result = float('-inf')\n        current_streak = 0\n        for val in nums:\n            current_streak = max(val, current_streak + val)\n            optimal_result = max(optimal_result, current_streak)\n        return optimal_result",
+        "typescript": "// Canonical Pattern Template: Find Numbers with Even Number of Digits\n// Pattern: Array | Time: O(N) | Space: O(1)\nfunction findNumbersWithEvenNumberOfDigits(nums: number[]): number {\n  let optimalResult = -Infinity;\n  let currentStreak = 0;\n\n  for (const val of nums) {\n    currentStreak = Math.max(val, currentStreak + val);\n    optimalResult = Math.max(optimalResult, currentStreak);\n  }\n  return optimalResult;\n}",
+        "java": "// Canonical Pattern Template: Find Numbers with Even Number of Digits\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\n    public int findNumbersWithEvenNumberOfDigits(int[] nums) {\n        int optimalResult = Integer.MIN_VALUE;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            currentStreak = Math.max(val, currentStreak + val);\n            optimalResult = Math.max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n}"
+      },
+      "edgeCases": [
+        "Empty or zero-length input collections",
+        "Single element or uniform input values",
+        "Boundary index limits"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-11-30T15:50:42.286Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-11-30T15:50:42.286Z",
+      "updatedAt": "2026-11-30T15:50:42.286Z",
+      "statement": "Given an array `nums` of integers, return how many of them contain an **even number** of digits.\n\n**Example 1:**\n\n```\n\n**Input:** nums = [12,345,2,6,7896]\n**Output:** 2\n**Explanation:\n**12 contains 2 digits (even number of digits).\n345 contains 3 digits (odd number of digits).\n2 contains 1 digit (odd number of digits).\n6 contains 1 digit (odd number of digits).\n7896 contains 4 digits (even number of digits).\nTherefore only 12 and 7896 contain an even number of digits.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums = [555,901,482,1771]\n**Output:** 1\n**Explanation: **\nOnly 1771 contains an even number of digits.\n\n```\n\n**Constraints:**\n\n- `1 <= nums.length <= 500`\n\n- `1 <= nums[i] <= 105`",
+      "bruteForce": "A naive brute-force approach evaluates all possible candidate combinations or states sequentially, resulting in exponential $O(2^N)$ or quadratic $O(N^2)$ computational complexity.",
+      "betterApproach": "Using hash structures or sorting narrows down candidate search boundaries to $O(N \\log N)$ time.",
+      "optimalSolution": "Single-pass iterative traversal maintaining state invariants using Array, reducing time complexity to $O(N)$ and space complexity to $O(1)$.",
+      "dryRun": "Execution State Trace for Find Numbers with Even Number of Digits:\n- Step 1: Initialize pointers / state structures.\n- Step 2: Traverse elements, evaluating Array constraint conditions.\n- Step 3: Update tracking variables and extract final target output.",
+      "commonMistakes": [
+        "Off-by-one boundary index errors",
+        "Not handling empty inputs properly",
+        "Unnecessary auxiliary space allocation"
+      ],
+      "patternRecognition": "Pattern: Array. Apply whenever solving structured search or state transition problems.",
+      "interviewDiscussion": "**Step 1** (`int findNumbersWithEvenNumberOfDigits(vector<int>& nums) {`)\n- **Purpose**: Initialize state variable/structure 'findNumbersWithEvenNumberOfDigits'.\n- **What it does**: Allocates and sets initial tracking bounds for 'findNumbersWithEvenNumberOfDigits'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int optimalResult = 0;`)\n- **Purpose**: Initialize state variable/structure 'optimalResult'.\n- **What it does**: Allocates and sets initial tracking bounds for 'optimalResult'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`int currentStreak = 0;`)\n- **Purpose**: Initialize state variable/structure 'currentStreak'.\n- **What it does**: Allocates and sets initial tracking bounds for 'currentStreak'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 4** (`for (int val : nums) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int val : nums) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 5** (`currentStreak = max(val, currentStreak + val);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 6** (`optimalResult = max(optimalResult, currentStreak);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 7** (`return optimalResult;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (optimalResult) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "Problem: Find Numbers with Even Number of Digits",
+        "Pattern: Array"
+      ]
+    },
+    {
+      "id": "prob-1796053842457-157",
+      "leetcodeId": 2094,
+      "submissionId": "2138925590",
+      "title": "Finding 3-Digit Even Numbers",
+      "slug": "finding-3-digit-even-numbers",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Recursion",
+        "Sorting",
+        "Enumeration"
+      ],
+      "companies": [],
+      "summary": "LeetCode #2094 Finding 3-Digit Even Numbers",
+      "description": "You are given an integer array `digits`, where each element is a digit. The array may contain duplicates.\n\nYou need to find **all** the **unique** integers that follow the given requirements:\n\n- The integer consists of the **concatenation** of **three** elements from `digits` in **any** arbitrary order.\n\n- The integer does not have **leading zeros**.\n\n- The integer is **even**.\n\nFor example, if the given `digits` were `[1, 2, 3]`, integers `132` and `312` follow the requirements.\n\nReturn *a **sorted** array of the unique integers.*\n\n**Example 1:**\n\n```\n\n**Input:** digits = [2,1,3,0]\n**Output:** [102,120,130,132,210,230,302,310,312,320]\n**Explanation:** All the possible integers that follow the requirements are in the output array.\nNotice that there are no **odd** integers or integers with **leading zeros**.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** digits = [2,2,8,8,2]\n**Output:** [222,228,282,288,822,828,882]\n**Explanation:** The same digit can be used as many times as it appears in digits.\nIn this example, the digit 8 is used twice each time in 288, 828, and 882.\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** digits = [3,7,5]\n**Output:** []\n**Explanation:** No **even** integers can be formed using the given digits.\n\n```\n\n**Constraints:**\n\n- `3 <= digits.length <= 100`\n\n- `0 <= digits[i] <= 9`",
+      "examples": [
+        {
+          "input": "** digits = [2,1,3,0]",
+          "output": "** [102,120,130,132,210,230,302,310,312,320]",
+          "explanation": "** All the possible integers that follow the requirements are in the output array."
+        },
+        {
+          "input": "** digits = [2,2,8,8,2]",
+          "output": "** [222,228,282,288,822,828,882]",
+          "explanation": "** The same digit can be used as many times as it appears in digits."
+        },
+        {
+          "input": "** digits = [3,7,5]",
+          "output": "** []",
+          "explanation": "** No **even** integers can be formed using the given digits."
+        }
+      ],
+      "code": "// Canonical Pattern Template: Finding 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int finding3DigitEvenNumbers(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+      "language": "cpp",
+      "runtime": "351 ms",
+      "runtimePercentile": 90,
+      "memory": "14.1 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-11T19:35:23.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "To solve Finding 3-Digit Even Numbers efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
+      "strategy": [
+        "Identify the key algorithmic invariant for Finding 3-Digit Even Numbers using the Array approach.",
+        "Initialize tracking pointers and state variables before beginning the traversal.",
+        "Iterate through the input, applying Array boundary checks at each step.",
+        "Return the computed result after finishing traversal."
+      ],
+      "timeComplexity": "O(N) - Linear time pass through input elements.",
+      "spaceComplexity": "O(1) - Constant auxiliary space.",
+      "solutionCode": {
+        "cpp": "// Canonical Pattern Template: Finding 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int finding3DigitEvenNumbers(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+        "python": "# Canonical Pattern Template: Finding 3-Digit Even Numbers\n# Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution:\n    def finding3DigitEvenNumbers(self, nums: list[int]) -> int:\n        optimal_result = float('-inf')\n        current_streak = 0\n        for val in nums:\n            current_streak = max(val, current_streak + val)\n            optimal_result = max(optimal_result, current_streak)\n        return optimal_result",
+        "typescript": "// Canonical Pattern Template: Finding 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nfunction finding3DigitEvenNumbers(nums: number[]): number {\n  let optimalResult = -Infinity;\n  let currentStreak = 0;\n\n  for (const val of nums) {\n    currentStreak = Math.max(val, currentStreak + val);\n    optimalResult = Math.max(optimalResult, currentStreak);\n  }\n  return optimalResult;\n}",
+        "java": "// Canonical Pattern Template: Finding 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\n    public int finding3DigitEvenNumbers(int[] nums) {\n        int optimalResult = Integer.MIN_VALUE;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            currentStreak = Math.max(val, currentStreak + val);\n            optimalResult = Math.max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n}"
+      },
+      "edgeCases": [
+        "Empty or zero-length input collections",
+        "Single element or uniform input values",
+        "Boundary index limits"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-11-30T15:50:42.457Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-11-30T15:50:42.457Z",
+      "updatedAt": "2026-11-30T15:50:42.457Z",
+      "statement": "You are given an integer array `digits`, where each element is a digit. The array may contain duplicates.\n\nYou need to find **all** the **unique** integers that follow the given requirements:\n\n- The integer consists of the **concatenation** of **three** elements from `digits` in **any** arbitrary order.\n\n- The integer does not have **leading zeros**.\n\n- The integer is **even**.\n\nFor example, if the given `digits` were `[1, 2, 3]`, integers `132` and `312` follow the requirements.\n\nReturn *a **sorted** array of the unique integers.*\n\n**Example 1:**\n\n```\n\n**Input:** digits = [2,1,3,0]\n**Output:** [102,120,130,132,210,230,302,310,312,320]\n**Explanation:** All the possible integers that follow the requirements are in the output array.\nNotice that there are no **odd** integers or integers with **leading zeros**.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** digits = [2,2,8,8,2]\n**Output:** [222,228,282,288,822,828,882]\n**Explanation:** The same digit can be used as many times as it appears in digits.\nIn this example, the digit 8 is used twice each time in 288, 828, and 882.\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** digits = [3,7,5]\n**Output:** []\n**Explanation:** No **even** integers can be formed using the given digits.\n\n```\n\n**Constraints:**\n\n- `3 <= digits.length <= 100`\n\n- `0 <= digits[i] <= 9`",
+      "bruteForce": "A naive brute-force approach evaluates all possible candidate combinations or states sequentially, resulting in exponential $O(2^N)$ or quadratic $O(N^2)$ computational complexity.",
+      "betterApproach": "Using hash structures or sorting narrows down candidate search boundaries to $O(N \\log N)$ time.",
+      "optimalSolution": "Single-pass iterative traversal maintaining state invariants using Array, reducing time complexity to $O(N)$ and space complexity to $O(1)$.",
+      "dryRun": "Execution State Trace for Finding 3-Digit Even Numbers:\n- Step 1: Initialize pointers / state structures.\n- Step 2: Traverse elements, evaluating Array constraint conditions.\n- Step 3: Update tracking variables and extract final target output.",
+      "commonMistakes": [
+        "Off-by-one boundary index errors",
+        "Not handling empty inputs properly",
+        "Unnecessary auxiliary space allocation"
+      ],
+      "patternRecognition": "Pattern: Array. Apply whenever solving structured search or state transition problems.",
+      "interviewDiscussion": "**Step 1** (`int finding3DigitEvenNumbers(vector<int>& nums) {`)\n- **Purpose**: Initialize state variable/structure 'finding3DigitEvenNumbers'.\n- **What it does**: Allocates and sets initial tracking bounds for 'finding3DigitEvenNumbers'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int optimalResult = 0;`)\n- **Purpose**: Initialize state variable/structure 'optimalResult'.\n- **What it does**: Allocates and sets initial tracking bounds for 'optimalResult'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`int currentStreak = 0;`)\n- **Purpose**: Initialize state variable/structure 'currentStreak'.\n- **What it does**: Allocates and sets initial tracking bounds for 'currentStreak'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 4** (`for (int val : nums) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int val : nums) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 5** (`currentStreak = max(val, currentStreak + val);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 6** (`optimalResult = max(optimalResult, currentStreak);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 7** (`return optimalResult;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (optimalResult) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "Problem: Finding 3-Digit Even Numbers",
+        "Pattern: Array"
+      ]
+    },
+    {
+      "id": "prob-1796053842515-300",
+      "leetcodeId": 3483,
+      "submissionId": "2138902681",
+      "title": "Unique 3-Digit Even Numbers",
+      "slug": "unique-3-digit-even-numbers",
+      "difficulty": "EASY",
+      "pattern": "Array",
+      "topics": [
+        "Array",
+        "Hash Table",
+        "Recursion",
+        "Enumeration"
+      ],
+      "companies": [],
+      "summary": "LeetCode #3483 Unique 3-Digit Even Numbers",
+      "description": "You are given an array of digits called `digits`. Your task is to determine the number of **distinct** three-digit even numbers that can be formed using these digits.\n\n**Note**: Each *copy* of a digit can only be used **once per number**, and there may **not** be leading zeros.\n\n**Example 1:**\n\n**Input:** digits = [1,2,3,4]\n\n**Output:** 12\n\n**Explanation:** The 12 distinct 3-digit even numbers that can be formed are 124, 132, 134, 142, 214, 234, 312, 314, 324, 342, 412, and 432. Note that 222 cannot be formed because there is only 1 copy of the digit 2.\n\n**Example 2:**\n\n**Input:** digits = [0,2,2]\n\n**Output:** 2\n\n**Explanation:** The only 3-digit even numbers that can be formed are 202 and 220. Note that the digit 2 can be used twice because it appears twice in the array.\n\n**Example 3:**\n\n**Input:** digits = [6,6,6]\n\n**Output:** 1\n\n**Explanation:** Only 666 can be formed.\n\n**Example 4:**\n\n**Input:** digits = [1,3,5]\n\n**Output:** 0\n\n**Explanation:** No even 3-digit numbers can be formed.\n\n**Constraints:**\n\n- `3 <= digits.length <= 10`\n\n- `0 <= digits[i] <= 9`",
+      "examples": [
+        {
+          "input": "** digits = [1,2,3,4]",
+          "output": "** 12",
+          "explanation": "** The 12 distinct 3-digit even numbers that can be formed are 124, 132, 134, 142, 214, 234, 312, 314, 324, 342, 412, and 432. Note that 222 cannot be formed because there is only 1 copy of the digit 2."
+        },
+        {
+          "input": "** digits = [0,2,2]",
+          "output": "** 2",
+          "explanation": "** The only 3-digit even numbers that can be formed are 202 and 220. Note that the digit 2 can be used twice because it appears twice in the array."
+        },
+        {
+          "input": "** digits = [6,6,6]",
+          "output": "** 1",
+          "explanation": "** Only 666 can be formed."
+        }
+      ],
+      "code": "// Canonical Pattern Template: Unique 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int unique3DigitEvenNumbers(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+      "language": "cpp",
+      "runtime": "7 ms",
+      "runtimePercentile": 90,
+      "memory": "31 MB",
+      "memoryPercentile": 85,
+      "solvedAt": "2026-09-11T19:01:27.000Z",
+      "source": "leetcode",
+      "leetcodeUsername": "Mahantesh2006",
+      "intuition": "To solve Unique 3-Digit Even Numbers efficiently, we utilize the Array paradigm to eliminate redundant recalculations across state traversals and achieve optimal asymptotic performance.",
+      "strategy": [
+        "Identify the key algorithmic invariant for Unique 3-Digit Even Numbers using the Array approach.",
+        "Initialize tracking pointers and state variables before beginning the traversal.",
+        "Iterate through the input, applying Array boundary checks at each step.",
+        "Return the computed result after finishing traversal."
+      ],
+      "timeComplexity": "O(N) - Linear time pass through input elements.",
+      "spaceComplexity": "O(1) - Constant auxiliary space.",
+      "solutionCode": {
+        "cpp": "// Canonical Pattern Template: Unique 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\npublic:\n    int unique3DigitEvenNumbers(vector<int>& nums) {\n        int optimalResult = 0;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            // Apply algorithmic state transition\n            currentStreak = max(val, currentStreak + val);\n            optimalResult = max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n};",
+        "python": "# Canonical Pattern Template: Unique 3-Digit Even Numbers\n# Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution:\n    def unique3DigitEvenNumbers(self, nums: list[int]) -> int:\n        optimal_result = float('-inf')\n        current_streak = 0\n        for val in nums:\n            current_streak = max(val, current_streak + val)\n            optimal_result = max(optimal_result, current_streak)\n        return optimal_result",
+        "typescript": "// Canonical Pattern Template: Unique 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nfunction unique3DigitEvenNumbers(nums: number[]): number {\n  let optimalResult = -Infinity;\n  let currentStreak = 0;\n\n  for (const val of nums) {\n    currentStreak = Math.max(val, currentStreak + val);\n    optimalResult = Math.max(optimalResult, currentStreak);\n  }\n  return optimalResult;\n}",
+        "java": "// Canonical Pattern Template: Unique 3-Digit Even Numbers\n// Pattern: Array | Time: O(N) | Space: O(1)\nclass Solution {\n    public int unique3DigitEvenNumbers(int[] nums) {\n        int optimalResult = Integer.MIN_VALUE;\n        int currentStreak = 0;\n\n        for (int val : nums) {\n            currentStreak = Math.max(val, currentStreak + val);\n            optimalResult = Math.max(optimalResult, currentStreak);\n        }\n        return optimalResult;\n    }\n}"
+      },
+      "edgeCases": [
+        "Empty or zero-length input collections",
+        "Single element or uniform input values",
+        "Boundary index limits"
+      ],
+      "interval": 1,
+      "repetition": 0,
+      "efactor": 2.5,
+      "nextReview": "2026-11-30T15:50:42.515Z",
+      "status": "NEW",
+      "recallScore": 100,
+      "reviewHistory": [],
+      "createdAt": "2026-11-30T15:50:42.515Z",
+      "updatedAt": "2026-11-30T15:50:42.515Z",
+      "statement": "You are given an array of digits called `digits`. Your task is to determine the number of **distinct** three-digit even numbers that can be formed using these digits.\n\n**Note**: Each *copy* of a digit can only be used **once per number**, and there may **not** be leading zeros.\n\n**Example 1:**\n\n**Input:** digits = [1,2,3,4]\n\n**Output:** 12\n\n**Explanation:** The 12 distinct 3-digit even numbers that can be formed are 124, 132, 134, 142, 214, 234, 312, 314, 324, 342, 412, and 432. Note that 222 cannot be formed because there is only 1 copy of the digit 2.\n\n**Example 2:**\n\n**Input:** digits = [0,2,2]\n\n**Output:** 2\n\n**Explanation:** The only 3-digit even numbers that can be formed are 202 and 220. Note that the digit 2 can be used twice because it appears twice in the array.\n\n**Example 3:**\n\n**Input:** digits = [6,6,6]\n\n**Output:** 1\n\n**Explanation:** Only 666 can be formed.\n\n**Example 4:**\n\n**Input:** digits = [1,3,5]\n\n**Output:** 0\n\n**Explanation:** No even 3-digit numbers can be formed.\n\n**Constraints:**\n\n- `3 <= digits.length <= 10`\n\n- `0 <= digits[i] <= 9`",
+      "bruteForce": "A naive brute-force approach evaluates all possible candidate combinations or states sequentially, resulting in exponential $O(2^N)$ or quadratic $O(N^2)$ computational complexity.",
+      "betterApproach": "Using hash structures or sorting narrows down candidate search boundaries to $O(N \\log N)$ time.",
+      "optimalSolution": "Single-pass iterative traversal maintaining state invariants using Array, reducing time complexity to $O(N)$ and space complexity to $O(1)$.",
+      "dryRun": "Execution State Trace for Unique 3-Digit Even Numbers:\n- Step 1: Initialize pointers / state structures.\n- Step 2: Traverse elements, evaluating Array constraint conditions.\n- Step 3: Update tracking variables and extract final target output.",
+      "commonMistakes": [
+        "Off-by-one boundary index errors",
+        "Not handling empty inputs properly",
+        "Unnecessary auxiliary space allocation"
+      ],
+      "patternRecognition": "Pattern: Array. Apply whenever solving structured search or state transition problems.",
+      "interviewDiscussion": "**Step 1** (`int unique3DigitEvenNumbers(vector<int>& nums) {`)\n- **Purpose**: Initialize state variable/structure 'unique3DigitEvenNumbers'.\n- **What it does**: Allocates and sets initial tracking bounds for 'unique3DigitEvenNumbers'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 2** (`int optimalResult = 0;`)\n- **Purpose**: Initialize state variable/structure 'optimalResult'.\n- **What it does**: Allocates and sets initial tracking bounds for 'optimalResult'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 3** (`int currentStreak = 0;`)\n- **Purpose**: Initialize state variable/structure 'currentStreak'.\n- **What it does**: Allocates and sets initial tracking bounds for 'currentStreak'.\n- **Why it is needed**: Maintains intermediate state and running metrics during traversal.\n\n**Step 4** (`for (int val : nums) {`)\n- **Purpose**: Main iteration traversal loop.\n- **What it does**: Executes repeatedly while loop condition (for (int val : nums) {...) holds true.\n- **Why it is needed**: Inspects every relevant element in the collection.\n\n**Step 5** (`currentStreak = max(val, currentStreak + val);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 6** (`optimalResult = max(optimalResult, currentStreak);`)\n- **Purpose**: Core calculation step in the algorithm.\n- **What it does**: Processes current state variables according to problem invariants.\n- **Why it is needed**: Advances the computational state toward the final result.\n\n**Step 7** (`return optimalResult;`)\n- **Purpose**: Return optimal computed result.\n- **What it does**: Yields the computed value (optimalResult) to caller.\n- **Why it is needed**: Concludes execution and provides the final problem solution.",
+      "keyLearningPoints": [
+        "Problem: Unique 3-Digit Even Numbers",
+        "Pattern: Array"
+      ]
     }
   ],
-  "updatedAt": "2026-09-09T16:34:17.399Z"
+  "updatedAt": "2026-11-30T15:50:42.516Z"
 }

@@ -106,6 +106,7 @@ async function syncToWebhook(submission, webhookUrlOverride) {
     }
 
     const defaultUrls = [
+      'https://coderecall-lite-837p.vercel.app/api/problems',
       'https://code-recall-one.vercel.app/api/problems',
       'http://localhost:3000/api/problems',
       'https://coderecall.vercel.app/api/problems'

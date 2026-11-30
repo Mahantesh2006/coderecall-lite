@@ -58,16 +58,33 @@ export default function DashboardPage() {
   }, [loadData]);
 
   // Handle LeetCode Sync
-  const handleSync = async () => {
+  const handleSync = async (sessionCookieOverride?: string, limitOverride?: number) => {
     if (!username.trim() || isSyncing) return;
     setIsSyncing(true);
-    setSyncStatus({ message: `Fetching recent accepted submissions for ${username}...`, ok: null });
+
+    const savedSession = typeof window !== 'undefined' ? localStorage.getItem('leetcodesync_session') : null;
+    const effectiveSession = sessionCookieOverride !== undefined ? sessionCookieOverride : (savedSession || undefined);
+
+    const savedLimit = typeof window !== 'undefined' ? localStorage.getItem('leetcodesync_limit') : null;
+    const effectiveLimit = limitOverride || (savedLimit ? Number(savedLimit) : 50);
+
+    const isAuth = Boolean(effectiveSession && effectiveSession.trim().length > 10);
+    setSyncStatus({
+      message: isAuth
+        ? `Fetching full historical submissions & authentic code for ${username}...`
+        : `Fetching recent accepted submissions for ${username}...`,
+      ok: null,
+    });
 
     try {
       const res = await fetch('/api/leetcode/sync', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ username: username.trim(), limit: 50 }),
+        body: JSON.stringify({
+          username: username.trim(),
+          limit: effectiveLimit,
+          leetcodeSession: effectiveSession?.trim() || undefined,
+        }),
       });
 
       const data = await res.json();
@@ -84,7 +101,9 @@ export default function DashboardPage() {
 
         const count = (data.imported || 0) + (data.updated || 0) || (Array.isArray(data.problems) ? data.problems.length : 0);
         setSyncStatus({
-          message: `Successfully synchronized ${count} problems for ${username}!`,
+          message: isAuth
+            ? `Successfully synchronized ${count} problems with authentic submitted code for ${username}!`
+            : `Synchronized ${count} recent problems. (Tip: add your LEETCODE_SESSION cookie in Sync Settings to fetch your authentic code & older history).`,
           ok: true,
         });
       } else {
@@ -98,10 +117,9 @@ export default function DashboardPage() {
       setSyncStatus({ message: msg, ok: false });
     } finally {
       setIsSyncing(false);
-      // Auto clear success message after 5 seconds
       setTimeout(() => {
         setSyncStatus(null);
-      }, 6000);
+      }, 7000);
     }
   };
 
