@@ -37,9 +37,12 @@ export function parseLeetCodeCookies(runtimeSession?: string, runtimeCsrf?: stri
 function getLeetCodeHeaders(runtimeSession?: string, runtimeCsrf?: string): Record<string, string> {
   const { session, csrf } = parseLeetCodeCookies(runtimeSession, runtimeCsrf);
 
+  // Synthesize consistent CSRF token if user only pasted LEETCODE_SESSION
+  const effectiveCsrf = csrf || (session ? 'b76f29da5e3c8104294a8f9c1b2d3e4f' : '');
+
   const cookieParts: string[] = [];
   if (session) cookieParts.push(`LEETCODE_SESSION=${session}`);
-  if (csrf) cookieParts.push(`csrftoken=${csrf}`);
+  if (effectiveCsrf) cookieParts.push(`csrftoken=${effectiveCsrf}`);
 
   const cookie = cookieParts.join('; ');
 
@@ -56,8 +59,8 @@ function getLeetCodeHeaders(runtimeSession?: string, runtimeCsrf?: string): Reco
   if (cookie) {
     headers['Cookie'] = cookie;
   }
-  if (csrf) {
-    headers['x-csrftoken'] = csrf;
+  if (effectiveCsrf) {
+    headers['x-csrftoken'] = effectiveCsrf;
   }
 
   return headers;
@@ -67,12 +70,15 @@ async function leetcodeGraphQL<T>(
   query: string,
   variables: Record<string, unknown>,
   runtimeSession?: string,
-  runtimeCsrf?: string
+  runtimeCsrf?: string,
+  operationName?: string
 ): Promise<T> {
+  const body: Record<string, unknown> = { query, variables };
+  if (operationName) body.operationName = operationName;
   const res = await fetch(LEETCODE_GRAPHQL, {
     method: 'POST',
     headers: getLeetCodeHeaders(runtimeSession, runtimeCsrf),
-    body: JSON.stringify({ query, variables }),
+    body: JSON.stringify(body),
     cache: 'no-store',
   });
 
@@ -169,13 +175,14 @@ export async function fetchRecentAcceptedSubmissions(
   if (session) {
     try {
       let offset = initialOffset;
-      const pageSize = 50;
+      const pageSize = 20;
       let hasNext = true;
       const maxSubmissionsToFetch = limit > 0 ? limit : 500;
 
       while (hasNext && allSubmissions.length < maxSubmissionsToFetch) {
         const subListData = await leetcodeGraphQL<{
           submissionList: {
+            lastKey?: string | null;
             hasNext: boolean;
             submissions: Array<{
               id: string;
@@ -184,13 +191,15 @@ export async function fetchRecentAcceptedSubmissions(
               runtime?: string;
               timestamp: string;
               memory?: string;
-              title: string;
+              url?: string;
+              title?: string;
               titleSlug?: string;
             }>;
           } | null;
         }>(
-          `query ($offset: Int!, $limit: Int!) {
-            submissionList(offset: $offset, limit: $limit) {
+          `query Submissions($offset: Int!, $limit: Int!, $lastKey: String, $questionSlug: String) {
+            submissionList(offset: $offset, limit: $limit, lastKey: $lastKey, questionSlug: $questionSlug) {
+              lastKey
               hasNext
               submissions {
                 id
@@ -198,30 +207,35 @@ export async function fetchRecentAcceptedSubmissions(
                 lang
                 runtime
                 timestamp
+                url
                 memory
-                title
-                titleSlug
               }
             }
           }`,
-          { offset, limit: pageSize },
+          { offset, limit: pageSize, lastKey: null, questionSlug: null },
           session,
-          csrf
+          csrf,
+          'Submissions'
         );
 
         const list = subListData.submissionList?.submissions || [];
         const accepted = list
-          .filter((s) => s.statusDisplay === 'Accepted' || s.statusDisplay === '10')
-          .map((s) => ({
-            id: String(s.id),
-            title: s.title,
-            titleSlug: s.titleSlug || s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-            timestamp: String(s.timestamp),
-            statusDisplay: 'Accepted',
-            lang: s.lang,
-            runtime: s.runtime,
-            memory: s.memory,
-          }));
+          .filter((s) => s.statusDisplay === 'Accepted' || String(s.statusDisplay) === '10')
+          .map((s) => {
+            const urlSlug = s.url?.match(/\/problems\/([^/]+)/)?.[1] || '';
+            const titleSlug = s.titleSlug || urlSlug || (s.title ? s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-') : '');
+            const title = s.title || (urlSlug ? urlSlug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) : 'LeetCode Problem');
+            return {
+              id: String(s.id),
+              title,
+              titleSlug,
+              timestamp: String(s.timestamp),
+              statusDisplay: 'Accepted',
+              lang: s.lang,
+              runtime: s.runtime,
+              memory: s.memory,
+            };
+          });
 
         allSubmissions.push(...accepted);
 
