@@ -11,8 +11,9 @@
   "host_permissions": [
     "https://leetcode.com/*",
     "https://*.leetcode.com/*",
-    "https://code-recall-one.vercel.app/*",
-    "https://coderecall.vercel.app/*",
+    "https://*.vercel.app/*",
+    "http://localhost/*",
+    "http://localhost:3000/*",
     "https://api.github.com/*"
   ],
   "background": {
