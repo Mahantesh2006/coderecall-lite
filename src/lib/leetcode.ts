@@ -171,8 +171,80 @@ export async function fetchRecentAcceptedSubmissions(
   const allSubmissions: LeetCodeSubmission[] = [];
   const minTs = sinceTimestamp ? (Number(sinceTimestamp) > 1e11 ? Math.floor(Number(sinceTimestamp) / 1000) : Number(sinceTimestamp)) : 0;
 
-  // 1. If session cookie is available, try paginated submissionList for full historical retrieval
+  // 1. If session cookie is available, query problemsetQuestionList with status: "AC" for full catalog of solved problems
   if (session) {
+    try {
+      let skip = 0;
+      const acPageSize = 100;
+      let totalAc = 0;
+      const acQuestions: LeetCodeSubmission[] = [];
+
+      do {
+        const pListData = await leetcodeGraphQL<{
+          problemsetQuestionList: {
+            total: number;
+            questions: Array<{
+              frontendQuestionId: string;
+              title: string;
+              titleSlug: string;
+              difficulty: string;
+              status: string;
+            }>;
+          } | null;
+        }>(
+          `query problemsetQuestionList($categorySlug: String, $limit: Int, $skip: Int, $filters: QuestionListFilterInput) {
+            problemsetQuestionList: questionList(
+              categorySlug: $categorySlug
+              limit: $limit
+              skip: $skip
+              filters: $filters
+            ) {
+              total: totalNum
+              questions: data {
+                frontendQuestionId: questionFrontendId
+                title
+                titleSlug
+                difficulty
+                status
+              }
+            }
+          }`,
+          {
+            categorySlug: '',
+            skip,
+            limit: acPageSize,
+            filters: { status: 'AC' },
+          },
+          session,
+          csrf,
+          'problemsetQuestionList'
+        );
+
+        const qList = pListData.problemsetQuestionList?.questions || [];
+        totalAc = pListData.problemsetQuestionList?.total || 0;
+
+        for (const q of qList) {
+          acQuestions.push({
+            id: `sub-lc-${q.frontendQuestionId}`,
+            title: q.title,
+            titleSlug: q.titleSlug,
+            timestamp: String(Math.floor(Date.now() / 1000)),
+            statusDisplay: 'Accepted',
+            lang: 'cpp',
+          });
+        }
+
+        skip += acPageSize;
+      } while (acQuestions.length < totalAc && acQuestions.length < (limit > 0 ? limit : 500));
+
+      if (acQuestions.length > 0) {
+        console.log(`[leetcode] Successfully retrieved ${acQuestions.length} solved problems via problemsetQuestionList (Total: ${totalAc})`);
+        allSubmissions.push(...acQuestions);
+      }
+    } catch (err) {
+      console.warn('[leetcode] problemsetQuestionList query error:', err);
+    }
+
     try {
       let offset = initialOffset;
       const pageSize = 20;
@@ -251,10 +323,14 @@ export async function fetchRecentAcceptedSubmissions(
       }
 
       if (allSubmissions.length > 0) {
-        // Sort strictly newest timestamp & ID descending
-        allSubmissions.sort(
-          (a, b) => (Number(b.timestamp) - Number(a.timestamp)) || (Number(b.id) - Number(a.id))
-        );
+        // Sort so real submissions with numeric IDs take priority over catalog items, then newest first
+        allSubmissions.sort((a, b) => {
+          const aIsReal = !String(a.id).startsWith('sub-lc-');
+          const bIsReal = !String(b.id).startsWith('sub-lc-');
+          if (aIsReal && !bIsReal) return -1;
+          if (!aIsReal && bIsReal) return 1;
+          return (Number(b.timestamp) - Number(a.timestamp)) || (Number(b.id) - Number(a.id));
+        });
 
         const filtered = minTs > 0 ? allSubmissions.filter((s) => Number(s.timestamp) > minTs) : allSubmissions;
 
